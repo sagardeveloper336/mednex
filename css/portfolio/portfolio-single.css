@@ -1,0 +1,46 @@
+/*
+ * Portfolio — single (detail) page.
+ * Loaded only on singular pt-portfolio views.
+ */
+
+.mednex-portfolio-single-thumb {
+	margin-bottom: 32px;
+	border-radius: 20px;
+	overflow: hidden;
+}
+
+.mednex-portfolio-single-thumb img {
+	width: 100%;
+	height: auto;
+	display: block;
+}
+
+.mednex-portfolio-single-title {
+	margin: 0 0 20px;
+}
+
+.mednex-portfolio-single-meta {
+    display: flex;
+    justify-content: space-between;
+    gap: 0;
+    list-style: none;
+    margin: 0 0 60px;
+    padding: 30px 30px;
+    background: var(--mednex-color-global);
+    border-radius: 10px;
+}
+
+.mednex-portfolio-single-meta li {
+	font-size: 0.95em;
+}
+
+.mednex-portfolio-single-meta-label {
+	display: block;
+	margin-bottom: 4px;
+	font-weight: 600;
+	color: var(--mednex-color-heading);
+}
+
+.mednex-portfolio-single-content {
+	margin-top: 8px;
+}

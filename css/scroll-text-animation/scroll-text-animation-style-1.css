@@ -1,0 +1,49 @@
+/*
+ * Scroll Text Animation — Style 1.
+ * Loaded only when this style is selected on the widget.
+ *
+ * js/scroll-text-animation.js adds `.is-active` to `.mednex-scroll-text-word-inner`
+ * word by word as the block scrolls through the viewport. Colors and the dim
+ * opacity come from Elementor controls as custom properties on the wrapper.
+ */
+
+.mednex-scroll-text {
+	--mednex-scroll-text-active-color: #081b38;
+	--mednex-scroll-text-dim-color: #8a8a8a;
+	--mednex-scroll-text-dim-opacity: 1;
+	--mednex-scroll-text-duration: 0.5s;
+}
+
+.mednex-scroll-text .mednex-scroll-text-eyebrow {
+	display: block;
+	font-size: 0.85em;
+	font-weight: 600;
+	letter-spacing: 0.08em;
+	text-transform: uppercase;
+	margin-bottom: 16px;
+	color: var(--mednex-color-global);
+}
+
+.mednex-scroll-text .mednex-scroll-text-body {
+	margin: 0;
+	color: var(--mednex-scroll-text-active-color);
+}
+
+.mednex-scroll-text .mednex-scroll-text-word-inner {
+	color: var(--mednex-scroll-text-dim-color);
+	opacity: var(--mednex-scroll-text-dim-opacity);
+	transition:
+		color var(--mednex-scroll-text-duration) ease,
+		opacity var(--mednex-scroll-text-duration) ease;
+}
+
+.mednex-scroll-text .mednex-scroll-text-word-inner.is-active {
+	color: var(--mednex-scroll-text-active-color);
+	opacity: 1;
+}
+
+@media (prefers-reduced-motion: reduce) {
+	.mednex-scroll-text .mednex-scroll-text-word-inner {
+		transition: none;
+	}
+}

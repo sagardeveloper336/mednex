@@ -1,0 +1,128 @@
+/*
+ * Client Logo Carousel — Style 1 (Framed Cards).
+ * Loaded only when this style is selected on the widget.
+ */
+
+.mednex-client-logo-style-1 .mednex-client-logo-header {
+	margin-bottom: 32px;
+}
+
+.mednex-client-logo-style-1 .mednex-client-logo-eyebrow {
+	display: block;
+	font-size: 0.85em;
+	font-weight: 600;
+	letter-spacing: 0.08em;
+	text-transform: uppercase;
+	margin-bottom: 8px;
+	color: var(--mednex-color-global);
+}
+
+.mednex-client-logo-style-1 .mednex-client-logo-heading {
+	margin: 0;
+}
+
+.mednex-client-logo-style-1 .swiper-slide {
+	height: auto;
+	display: flex;
+}
+
+.mednex-client-logo-style-1 .client-logos-grid {
+	display: grid;
+	grid-template-columns: repeat(var(--mednex-columns, 4), 1fr);
+	gap: 24px;
+}
+
+.mednex-client-logo-style-1 .client-logo-grid-item {
+	display: flex;
+}
+
+@media (max-width: 1024px) {
+	.mednex-client-logo-style-1 .client-logos-grid {
+		grid-template-columns: repeat(var(--mednex-columns-tablet, 3), 1fr);
+	}
+}
+
+@media (max-width: 767px) {
+	.mednex-client-logo-style-1 .client-logos-grid {
+		grid-template-columns: repeat(var(--mednex-columns-mobile, 2), 1fr);
+	}
+}
+
+.mednex-client-logo-style-1 .mednex-logo-card {
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	width: 100%;
+	padding: 28px;
+	background-color: var(--mednex-color-white);
+	border: 1px solid rgba(var(--mednex-color-dark-rgb), 0.08);
+	border-radius: 16px;
+	box-shadow: 0 10px 40px rgba(var(--mednex-color-dark-rgb), 0.06);
+	transition: box-shadow 0.3s ease, border-color 0.3s ease;
+}
+
+.mednex-client-logo-style-1 .mednex-logo-card:hover {
+	border-color: rgba(var(--mednex-color-dark-rgb), 0.15);
+	box-shadow: 0 14px 44px rgba(var(--mednex-color-dark-rgb), 0.1);
+}
+
+@media (max-width: 767px) {
+	.mednex-client-logo-style-1 .mednex-logo-card {
+		padding: 20px;
+	}
+}
+
+.mednex-client-logo-style-1 .mednex-logo-link {
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	width: 100%;
+}
+
+.mednex-client-logo-style-1 .mednex-logo-figure {
+	position: relative;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	height: 60px;
+	width: 100%;
+	overflow: hidden;
+}
+
+.mednex-client-logo-style-1 .mednex-logo-image {
+	max-width: 100%;
+	max-height: 100%;
+	width: auto;
+	height: auto;
+	object-fit: contain;
+	transition: transform 0.4s ease;
+}
+
+.mednex-client-logo-style-1 .mednex-logo-image--base {
+	transform: translateY(0%);
+}
+
+.mednex-client-logo-style-1 .mednex-logo-image--hover {
+	position: absolute;
+	inset: 0;
+	margin: auto;
+	transform: translateY(-100%);
+}
+
+.mednex-client-logo-style-1 .mednex-logo-card:hover .mednex-logo-image--base {
+	transform: translateY(100%);
+}
+
+.mednex-client-logo-style-1 .mednex-logo-card:hover .mednex-logo-image--hover {
+	transform: translateY(0%);
+}
+
+.mednex-client-logo-style-1.is-grayscale .mednex-logo-image--base {
+	filter: grayscale(100%);
+	opacity: 0.6;
+}
+
+.mednex-client-logo-style-1.is-grayscale .mednex-logo-card:hover .mednex-logo-image--base {
+	filter: grayscale(0%);
+	opacity: 1;
+}

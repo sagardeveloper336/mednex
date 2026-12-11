@@ -1,0 +1,119 @@
+/*
+ * Services Carousel — Style 1 (Cards).
+ * Loaded only when this style is selected on the widget.
+ */
+
+.mednex-services-style-1 .mednex-services-header {
+	margin-bottom: 32px;
+}
+
+.mednex-services-style-1 .mednex-services-eyebrow {
+	display: block;
+	font-size: 0.85em;
+	font-weight: 600;
+	letter-spacing: 0.08em;
+	text-transform: uppercase;
+	margin-bottom: 8px;
+	color: var(--mednex-color-global);
+}
+
+.mednex-services-style-1 .mednex-services-heading {
+	margin: 0;
+}
+
+.mednex-services-style-1 .mednex-services-desc {
+	margin-top: 12px;
+}
+
+.mednex-services-style-1 .swiper-slide {
+	height: auto;
+	display: flex;
+}
+
+.mednex-services-style-1 .services-grid {
+	display: grid;
+	grid-template-columns: repeat(var(--mednex-columns, 3), 1fr);
+	gap: 24px;
+}
+
+.mednex-services-style-1 .services-grid-item {
+	display: flex;
+}
+
+@media (max-width: 1024px) {
+	.mednex-services-style-1 .services-grid {
+		grid-template-columns: repeat(var(--mednex-columns-tablet, 2), 1fr);
+	}
+}
+
+@media (max-width: 767px) {
+	.mednex-services-style-1 .services-grid {
+		grid-template-columns: repeat(var(--mednex-columns-mobile, 1), 1fr);
+	}
+}
+
+.mednex-services-style-1 .mednex-service-card {
+	display: flex;
+	flex-direction: column;
+	gap: 14px;
+	width: 100%;
+	padding: 24px;
+	background-color: var(--mednex-color-white);
+	border-radius: 12px 100px 100px 100px;
+	box-shadow: 0 10px 40px rgba(var(--mednex-color-dark-rgb), 0.08);
+}
+
+.mednex-services-style-1 .mednex-service-image {
+	display: block;
+	margin-bottom: 6px;
+	border-radius: 50%;
+	overflow: hidden;
+}
+
+.mednex-services-style-1 .mednex-service-image img {
+	width: 100%;
+	height: auto;
+	display: block;
+	object-fit: cover;
+	transition: transform 0.3s ease-in-out;
+}
+
+.mednex-services-style-1 .mednex-service-card:hover .mednex-service-image img {
+	transform: scale(1.04);
+}
+
+.mednex-services-style-1 .mednex-service-category {
+	display: block;
+	font-size: 0.8em;
+	font-weight: 600;
+	letter-spacing: 0.04em;
+	text-transform: uppercase;
+	color: var(--mednex-color-global);
+}
+
+.mednex-services-style-1 .mednex-service-category a {
+	color: inherit;
+}
+
+.mednex-services-style-1 .mednex-service-title {
+	margin: 0;
+	font-size: 1.375em;
+}
+
+.mednex-services-style-1 .mednex-service-description {
+	line-height: 1.7;
+	opacity: 0.85;
+}
+
+.mednex-services-style-1 .mednex-service-link {
+	margin-top: auto;
+	padding-top: 8px;
+	font-weight: 600;
+	color: var(--mednex-color-heading);
+	text-decoration: none;
+}
+
+.mednex-services-style-1 .mednex-service-link:hover {
+	color: var(--mednex-color-link-hover);
+	text-decoration: underline;
+}

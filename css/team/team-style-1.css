@@ -1,0 +1,134 @@
+/*
+ * Team Carousel — Style 1 (Cards).
+ * Loaded only when this style is selected on the widget.
+ */
+
+.mednex-team-style-1 .mednex-team-header {
+	margin-bottom: 32px;
+}
+
+.mednex-team-style-1 .mednex-team-eyebrow {
+	display: block;
+	font-size: 0.85em;
+	font-weight: 600;
+	letter-spacing: 0.08em;
+	text-transform: uppercase;
+	margin-bottom: 8px;
+	color: var(--mednex-color-global);
+}
+
+.mednex-team-style-1 .mednex-team-heading {
+	margin: 0;
+}
+
+.mednex-team-style-1 .mednex-team-desc {
+	margin-top: 12px;
+}
+
+.mednex-team-style-1 .swiper-slide {
+	height: auto;
+	display: flex;
+}
+
+.mednex-team-style-1 .team-grid {
+	display: grid;
+	grid-template-columns: repeat(var(--mednex-columns, 4), 1fr);
+	gap: 24px;
+}
+
+.mednex-team-style-1 .team-grid-item {
+	display: flex;
+}
+
+@media (max-width: 1024px) {
+	.mednex-team-style-1 .team-grid {
+		grid-template-columns: repeat(var(--mednex-columns-tablet, 2), 1fr);
+	}
+}
+
+@media (max-width: 767px) {
+	.mednex-team-style-1 .team-grid {
+		grid-template-columns: repeat(var(--mednex-columns-mobile, 1), 1fr);
+	}
+}
+
+.mednex-team-style-1 .mednex-team-card {
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	width: 100%;
+	padding: 32px 24px;
+	background-color: var(--mednex-color-white);
+	border-radius: 20px;
+	box-shadow: 0 10px 40px rgba(var(--mednex-color-dark-rgb), 0.08);
+	text-align: center;
+}
+
+.mednex-team-style-1 .mednex-team-photo {
+	display: block;
+	width: 140px;
+	height: 140px;
+	margin-bottom: 20px;
+	border-radius: 50%;
+	overflow: hidden;
+}
+
+.mednex-team-style-1 .mednex-team-photo img {
+	width: 100%;
+	height: 100%;
+	object-fit: cover;
+	display: block;
+	transition: transform 0.3s ease-in-out;
+}
+
+.mednex-team-style-1 .mednex-team-card:hover .mednex-team-photo img {
+	transform: scale(1.06);
+}
+
+.mednex-team-style-1 .mednex-team-name {
+	margin: 0 0 4px;
+	font-size: 1.375em;
+}
+
+.mednex-team-style-1 .mednex-team-name a {
+	color: inherit;
+}
+
+.mednex-team-style-1 .mednex-team-role {
+	margin-bottom: 12px;
+	font-size: 0.85em;
+	font-weight: 600;
+	letter-spacing: 0.05em;
+	text-transform: uppercase;
+	color: var(--mednex-color-global);
+}
+
+.mednex-team-style-1 .mednex-team-bio {
+	margin-bottom: 20px;
+	font-size: 0.95em;
+	line-height: 1.6;
+	opacity: 0.85;
+}
+
+.mednex-team-style-1 .mednex-team-social {
+	display: flex;
+	justify-content: center;
+	gap: 10px;
+}
+
+.mednex-team-style-1 .mednex-team-social-link {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	width: 34px;
+	height: 34px;
+	border-radius: 50%;
+	font-size: 0.75em;
+	background-color: var(--mednex-color-light);
+	color: var(--mednex-color-heading);
+}
+
+.mednex-team-style-1 .mednex-team-social-link:hover {
+	background-color: var(--mednex-color-dark);
+	color: var(--mednex-color-global);
+}

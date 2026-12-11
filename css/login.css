@@ -1,0 +1,13 @@
+/*
+ * Mednex — wp-login.php layout.
+ *
+ * Static rules only. The colors and images from the Login Page theme
+ * options are added with wp_add_inline_style() in inc/customizer.php.
+ */
+body.login #login h1 a {
+	background-size: contain;
+	background-position: center center;
+	background-repeat: no-repeat;
+	width: 100%;
+	height: 80px;
+}

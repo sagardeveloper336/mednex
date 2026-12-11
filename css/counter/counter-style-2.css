@@ -1,0 +1,24 @@
+.mednex-counter-style-2 .mednex-counter-number,
+.mednex-counter-style-2 .mednex-counter-prefix,
+.mednex-counter-style-2 .mednex-counter-suffix {
+	font-family: var(--mednex-font-heading);
+	font-size:60px;
+	line-height:70px;
+	font-weight: 700;
+	color: var(--mednex-color-heading);
+}
+.mednex-counter-style-2 .mednex-counter-title {
+	margin: 0 0 15px 0;
+	font-size:24px;
+	line-height:30px;
+}
+.mednex-counter-style-2 .mednex-counter-description {
+	margin: 0;
+	font-size: 1em;
+	line-height: 1.6;
+	color: var(--mednex-color-body);
+}
+.mednex-counter-style-2 {
+	display: grid;
+	gap: 50px;
+}

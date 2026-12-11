@@ -1,0 +1,100 @@
+/*
+ * Timeline — Style 1 (Carousel Steps).
+ * Loaded only when this style is selected on the widget.
+ */
+
+.mednex-timeline-style-1 .mednex-timeline-header {
+	margin-bottom: 32px;
+}
+
+.mednex-timeline-style-1 .mednex-timeline-eyebrow {
+	display: block;
+	font-size: 0.85em;
+	font-weight: 600;
+	letter-spacing: 0.08em;
+	text-transform: uppercase;
+	margin-bottom: 8px;
+	color: var(--mednex-color-global);
+}
+
+.mednex-timeline-style-1 .mednex-timeline-heading {
+	margin: 0;
+}
+
+.mednex-timeline-style-1 .mednex-timeline-desc {
+	margin-top: 12px;
+}
+
+.mednex-timeline-style-1 .swiper-slide {
+	height: auto;
+	display: flex;
+}
+
+.mednex-timeline-style-1 .mednex-timeline-item {
+	display: flex;
+	flex-direction: column;
+	width: 100%;
+}
+
+.mednex-timeline-style-1 .mednex-timeline-image {
+	border-radius: 12px;
+	overflow: hidden;
+}
+
+.mednex-timeline-style-1 .mednex-timeline-image img {
+	width: 100%;
+	height: 160px;
+	object-fit: cover;
+	display: block;
+}
+
+.mednex-timeline-style-1 .mednex-timeline-connector {
+	position: relative;
+	height: 20px;
+	margin: 20px 0;
+}
+
+.mednex-timeline-style-1 .mednex-timeline-line {
+	position: absolute;
+	top: 50%;
+	left: 0;
+	right: 0;
+	height: 2px;
+	background-color: var(--mednex-color-light);
+	transform: translateY(-50%);
+}
+
+.mednex-timeline-style-1 .mednex-timeline-dot {
+	position: absolute;
+	top: 50%;
+	left: 50%;
+	width: 14px;
+	height: 14px;
+	background-color: var(--mednex-color-global);
+	border: 3px solid var(--mednex-color-white);
+	border-radius: 50%;
+	box-shadow: 0 0 0 2px var(--mednex-color-global);
+	transform: translate(-50%, -50%);
+}
+
+.mednex-timeline-style-1 .mednex-timeline-content {
+	text-align: center;
+}
+
+.mednex-timeline-style-1 .mednex-timeline-year {
+	margin: 0 0 6px;
+	font-family: var(--mednex-font-heading);
+	font-weight: 700;
+	color: var(--mednex-color-global);
+}
+
+.mednex-timeline-style-1 .mednex-timeline-title {
+	margin: 0 0 8px;
+	font-size: 1.125em;
+	color: var(--mednex-color-heading);
+}
+
+.mednex-timeline-style-1 .mednex-timeline-item-desc {
+	line-height: 1.7;
+	opacity: 0.85;
+}

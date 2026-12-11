@@ -1,0 +1,2166 @@
+/*
+ * Mednex — Default theme styles.
+ *
+ * Site-wide defaults: design tokens, global typography/elements,
+ * header/nav/footer, plus the bits shared by every carousel widget
+ * (Swiper controls, rating stars, testimonial person/avatar/meta).
+ * Loaded on every front-end request (see functions.php: mednex_scripts()).
+ *
+ * Every carousel widget's per-style card design is NOT here — each style
+ * has its own conditionally-loaded stylesheet in css/{widget}/ (see each
+ * widget's register_styles()), so a page only downloads the CSS for the
+ * style it actually uses.
+ *
+ * Per-widget "Style" tabs in Elementor still let editors override colors,
+ * spacing, etc. per-instance — the rules below are just what you get out
+ * of the box, with no overrides applied.
+ */
+
+/* Webfonts (Inter and Saira Condensed) are enqueued with
+ * wp_enqueue_style() in functions.php. The @import rule must not be used
+ * for fonts: it blocks parallel downloads (Envato requirement).
+ */
+
+/*----------------------------------------*/
+/* 00 - Design tokens
+/*----------------------------------------*/
+:root {
+	--mednex-color-global: #d4ff3f;
+	--mednex-color-global-rgb: 255, 209, 82;
+	--mednex-color-dark: #0e0e0e;
+	--mednex-color-dark-rgb: 9, 36, 60;
+	--mednex-color-light: #f1f5f9;
+	--mednex-color-white: #ffffff;
+	--mednex-color-body: #696f6f;
+	--mednex-color-heading: #0e0e0e;
+	--mednex-color-link-hover: rgba(8, 27, 56, 0.7);
+	--mednex-font-body: "Inter", sans-serif;
+	--mednex-font-heading: "Saira Condensed", sans-serif;
+	--mednex-container-width: 1430px;
+}
+
+/*----------------------------------------*/
+/* Lenis smooth scroll (js/smooth-scroll.js)
+/*----------------------------------------*/
+/* Bootstrap sets `:root { scroll-behavior: smooth }` (see
+ * library/bootstrap/css/bootstrap.min.css), which fights Lenis' own
+ * rAF-driven scrolling. Force it back to instant on the `html` element
+ * while Lenis is actively running (it tags `html` with these classes).
+ */
+html.lenis,
+html.lenis body {
+	height: auto;
+}
+
+html.lenis.lenis-smooth {
+	scroll-behavior: auto !important;
+}
+
+/*----------------------------------------*/
+/* 01 - Global typography & elements
+/*----------------------------------------*/
+body,
+button,
+input,
+select,
+optgroup,
+textarea {
+	font-family: var(--mednex-font-body);
+	font-size: 1.0625rem;
+	line-height: 1.7;
+	color: var(--mednex-color-body);
+}
+
+body {
+	background: var(--mednex-color-white);
+	overflow-x: hidden;
+}
+
+/* Layout for the optional 404 Page Background Image (Theme Options > 404
+   Page); the image URL itself is injected by Kirki via the customizer. */
+body.error404 {
+	background-size: cover;
+	background-position: center;
+	background-repeat: no-repeat;
+	background-attachment: fixed;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+	font-family: var(--mednex-font-heading);
+	color: var(--mednex-color-heading);
+	line-height: 1.25;
+}
+
+h1 {
+	font-size: 2.875rem;
+}
+
+h2 {
+	font-size: 2.5rem;
+}
+
+h3 {
+	font-size: 2.125rem;
+}
+
+h4 {
+	font-size: 1.75rem;
+}
+
+h5 {
+	font-size: 1.375rem;
+}
+
+h6 {
+	font-size: 1.125rem;
+}
+
+a {
+	color: var(--mednex-color-heading);
+	text-decoration: none;
+	transition: color 0.25s ease-in-out;
+}
+
+a:hover,
+a:focus {
+	color: var(--mednex-color-link-hover);
+}
+
+button,
+input[type="button"],
+input[type="reset"],
+input[type="submit"] {
+	font-family: var(--mednex-font-heading);
+	font-weight: 500;
+	font-size: 1rem;
+	line-height: 1.5;
+	color: var(--mednex-color-white);
+	background-color: var(--mednex-color-dark);
+	border: none;
+	border-radius: 50px;
+	padding: 14px 28px;
+	cursor: pointer;
+	transition: background-color 0.25s ease-in-out, color 0.25s ease-in-out;
+}
+
+button:hover,
+input[type="button"]:hover,
+input[type="reset"]:hover,
+input[type="submit"]:hover,
+button:focus,
+input[type="button"]:focus,
+input[type="reset"]:focus,
+input[type="submit"]:focus {
+	background-color: var(--mednex-color-global);
+	color: var(--mednex-color-dark);
+}
+
+input[type="text"],
+input[type="email"],
+input[type="url"],
+input[type="password"],
+input[type="search"],
+input[type="number"],
+input[type="tel"],
+textarea,
+select {
+	font-family: var(--mednex-font-body);
+	color: var(--mednex-color-heading);
+	background-color: var(--mednex-color-white);
+	border: 1px solid rgba(var(--mednex-color-dark-rgb), 0.15);
+	padding: 10px 16px;
+}
+
+input[type="text"]:focus,
+input[type="email"]:focus,
+input[type="url"]:focus,
+input[type="password"]:focus,
+input[type="search"]:focus,
+input[type="number"]:focus,
+input[type="tel"]:focus,
+textarea:focus,
+select:focus {
+	outline: none;
+	border-color: var(--mednex-color-global);
+}
+
+/*----------------------------------------*/
+/* 02 - Site header & navigation
+/*----------------------------------------*/
+
+.site-branding {
+	display: flex;
+	flex-direction: column;
+	gap: 2px;
+}
+
+.site-title {
+	margin: 0;
+	font-family: var(--mednex-font-heading);
+	font-size: 1.5rem;
+	font-weight: 700;
+}
+
+.site-title a {
+	color: var(--mednex-color-heading);
+}
+
+.site-description {
+	margin: 0;
+	font-size: 0.85rem;
+	color: var(--mednex-color-body);
+}
+
+.main-navigation {
+	width: auto;
+}
+
+.main-navigation ul#primary-menu {
+	align-items: center;
+	gap: 4px;
+}
+
+.main-navigation a {
+	padding: 10px 16px;
+	font-family: var(--mednex-font-heading);
+	font-weight: 500;
+	color: var(--mednex-color-heading);
+}
+
+.main-navigation a:hover,
+.main-navigation a:focus {
+	color: var(--mednex-color-dark);
+	background-color: var(--mednex-color-light);
+	border-radius: 50px;
+}
+
+.main-navigation ul ul {
+	background-color: var(--mednex-color-white);
+	border-radius: 8px;
+	padding: 8px 0;
+}
+
+.menu-toggle {
+	font-family: var(--mednex-font-heading);
+	font-weight: 500;
+	color: var(--mednex-color-white);
+	background-color: var(--mednex-color-dark);
+	border-radius: 8px;
+	padding: 10px 16px;
+}
+
+/*
+ * Sticky Header template (see header.php: pt_addons_get_template_id( 'sticky-header' )).
+ * Hidden above the viewport until js/sticky-header.js reveals it on scroll;
+ * .pt-ele-header-template (the primary header) is unaffected and stays in
+ * normal flow.
+ */
+.pt-ele-sticky-header-template {
+	position: fixed;
+	top: 0;
+	left: 0;
+	z-index: 999;
+	width: 100%;
+	background-color: var(--mednex-color-white);
+	box-shadow: 0 2px 12px rgba(var(--mednex-color-dark-rgb), 0.08);
+	transform: translateY(-100%);
+	transition: transform 0.3s ease;
+	pointer-events: none;
+}
+
+.pt-ele-sticky-header-template.pt-show-header-animation {
+	transform: translateY(0);
+	pointer-events: auto;
+}
+
+/*
+ * Mobile Header template (see header.php: pt_addons_get_template_id( 'mobile-header' )).
+ * Swaps in for the primary/sticky header at tablet and below — only when a
+ * Mobile Header template is actually assigned (the .pt-has-mobile-header-template
+ * class is added to #masthead by header.php only in that case), so sites
+ * without one keep the normal responsive header at every width. The
+ * @media (max-width: 1200px) swap itself lives in
+ * css/header-footer/responsive.css, alongside the rest of the responsive
+ * header/navigation CSS.
+ */
+.pt-ele-mobile-header-template {
+	display: none;
+}
+
+/*
+ * Titlebar template (see header.php: pt_addons_get_template_id( 'titlebar' )).
+ * Shown between the header and the main content on every page except the
+ * front page. Falls back to template-parts/titlebar-default.php (page title
+ * + breadcrumb) when no Titlebar template is assigned in the Template Builder.
+ */
+.site-titlebar:not(.pt-has-titlebar-template) {
+	padding: 64px 20px 56px;
+	background-color: rgb(var(--mednex-color-dark-rgb));
+}
+
+.site-titlebar:not(.pt-has-titlebar-template) .pt-ele-titlebar-template {
+	display: flex;
+	flex-direction: column;
+	align-items: flex-start;
+	gap: 16px;
+	max-width: var(--mednex-container-width);
+	margin-left: auto;
+	margin-right: auto;
+}
+
+.site-titlebar:not(.pt-has-titlebar-template) .mednex-hf-page-title-text {
+	margin: 0;
+	font-size: 3rem;
+	font-weight: 700;
+	color: var(--mednex-color-white);
+}
+
+.site-titlebar:not(.pt-has-titlebar-template) .mednex-hf-page-subtitle-text {
+	font-size: 0.9rem;
+	letter-spacing: 0.12em;
+	text-transform: uppercase;
+	color: rgba(255, 255, 255, 0.7);
+}
+
+.site-titlebar:not(.pt-has-titlebar-template) .mednex-hf-breadcrumb {
+	display: inline-flex;
+	flex-wrap: wrap;
+	align-items: center;
+	gap: 8px;
+	padding: 9px 20px;
+	border-radius: 50px;
+	background-color: rgba(255, 255, 255, 0.1);
+	font-size: 0.8rem;
+	letter-spacing: 0.12em;
+	text-transform: uppercase;
+	color: var(--mednex-color-white);
+}
+
+.site-titlebar:not(.pt-has-titlebar-template) .mednex-hf-breadcrumb a {
+	color: var(--mednex-color-white);
+}
+
+.site-titlebar:not(.pt-has-titlebar-template) .mednex-hf-breadcrumb a:hover,
+.site-titlebar:not(.pt-has-titlebar-template) .mednex-hf-breadcrumb a:focus {
+	color: var(--mednex-color-global);
+}
+
+.site-titlebar:not(.pt-has-titlebar-template) .mednex-hf-breadcrumb-sep {
+	opacity: 0.5;
+}
+
+@media screen and (max-width: 46.875em) {
+	.site-titlebar:not(.pt-has-titlebar-template) {
+		padding: 40px 20px 36px;
+	}
+
+	.site-titlebar:not(.pt-has-titlebar-template) .mednex-hf-page-title-text {
+		font-size: 2.25rem;
+	}
+}
+
+/*
+ * Sticky footer: #page is a full-height column, so the content area grows
+ * and the footer stays on the bottom edge even on short pages (404, search
+ * with no results, a page with little text).
+ */
+#page.site {
+	display: flex;
+	flex-direction: column;
+	min-height: 100vh;
+}
+
+.site-content-contain {
+	flex: 1 0 auto;
+}
+
+.site-footer {
+	flex-shrink: 0;
+}
+
+/*----------------------------------------*/
+/* 03 - Site content
+/*----------------------------------------*/
+/* .site-main,
+#secondary.widget-area {
+	max-width: var(--mednex-container-width);
+	margin-left: auto;
+	margin-right: auto;
+	padding-left: 20px;
+	padding-right: 20px;
+} */
+
+/* .site-main {
+	margin-top: 48px;
+	margin-bottom: 48px;
+} */
+/* 
+#secondary.widget-area {
+	margin-bottom: 48px;
+} */
+
+/*
+ * Front page uses page.php (content-page.php), which prints the page title
+ * as an .entry-header — not wanted on the homepage since it's built with
+ * Elementor. Scoped to .home (is_front_page()) only, so entry titles on
+ * regular pages/posts are unaffected.
+ */
+/* .elementor-page .entry-header {
+	display: none;
+} */
+
+/*
+ * On every singular page/post the titlebar (header.php: #titlebar) already
+ * prints the page title as an <h1>, so content.php/content-page.php's own
+ * <h1 class="entry-title"> would duplicate it. #titlebar only exists in the
+ * markup when the titlebar is actually shown (never on the front page), so
+ * the sibling combinator here naturally excludes the front page. Archive
+ * listings use h2.entry-title (not h1), so they're unaffected.
+ */
+/*
+ * The title bar already prints the archive, blog and search title, so the
+ * matching heading inside the content area would show the same words twice.
+ */
+#titlebar ~ .site-content-contain .site-main > .page-header > .page-title {
+	display: none;
+}
+
+/* "Nothing Found" is the only heading on a page with no results: keep it. */
+#titlebar ~ .site-content-contain .no-results .page-title {
+	display: block;
+}
+
+#titlebar ~ .site-content-contain .entry-header h1.entry-title {
+	display: none;
+}
+.entry-title {
+	color: var(--mednex-color-heading);
+}
+/*
+ * Widget titles carry a small round accent dot, like the design preview.
+ * The heading in the sidebar cards ("09 - Widgets") is the same rule.
+ */
+.widget-title,
+.widget .wp-block-heading {
+	display: flex;
+	align-items: center;
+	gap: 12px;
+	font-family: var(--mednex-font-heading);
+	font-size: 1.05rem;
+	font-weight: 700;
+	letter-spacing: 0.08em;
+	text-transform: uppercase;
+	color: var(--mednex-color-heading);
+	padding: 0;
+	margin-bottom: 20px;
+	border-left: 0;
+}
+
+.widget-title::before,
+.widget .wp-block-heading::before {
+	content: "";
+	flex: 0 0 auto;
+	width: 10px;
+	height: 10px;
+	border-radius: 50%;
+	background-color: var(--mednex-color-global);
+}
+
+/*----------------------------------------*/
+/* 04 - Site footer
+/*----------------------------------------*/
+/*
+ * Blog archive / home listings sit on the light token, so the post meta
+ * cards and widgets read as cards (see "Post meta" below).
+ */
+body.home,
+body.blog,
+body.archive,
+body.search {
+	background-color: var(--mednex-color-light);
+}
+
+body.blog .site-content,
+body.archive .site-content,
+body.search .site-content {
+	padding-top: 100px;
+	padding-bottom: 100px;
+}
+
+.site-footer {
+	background-color: var(--mednex-color-dark);
+	color: rgba(255, 255, 255, 0.75);
+	margin-top: 60px;
+	border-radius: 24px 24px 0 0;
+}
+
+.site-footer .site-info {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	justify-content: center;
+	gap: 6px 16px;
+	max-width: var(--mednex-container-width);
+	margin: 0 auto;
+	padding: 28px 20px;
+	font-size: 0.9rem;
+	text-align: center;
+}
+
+.site-footer a {
+	color: var(--mednex-color-white);
+}
+
+.site-footer a:hover,
+.site-footer a:focus {
+	color: var(--mednex-color-global);
+}
+
+.site-footer .sep {
+	opacity: 0.4;
+}
+
+/*----------------------------------------*/
+/* 05 - Elementor widgets: shared
+/*----------------------------------------*/
+.mednex-swiper {
+	width: 100%;
+	overflow: hidden;
+}
+
+.mednex-swiper .swiper-wrapper {
+	align-items: stretch;
+}
+
+.mednex-swiper .swiper-button-prev,
+.mednex-swiper .swiper-button-next {
+	width: 40px;
+	height: 40px;
+	color: var(--mednex-color-heading);
+	background-color: var(--mednex-color-white);
+	border-radius: 50%;
+	box-shadow: 0 2px 10px rgba(var(--mednex-color-dark-rgb), 0.1);
+	transition: background-color 0.25s ease-in-out, color 0.25s ease-in-out;
+}
+
+.mednex-swiper .swiper-button-prev::after,
+.mednex-swiper .swiper-button-next::after {
+	font-size: 16px;
+}
+
+.mednex-swiper .swiper-button-prev:hover,
+.mednex-swiper .swiper-button-next:hover {
+	background-color: var(--mednex-color-global);
+	color: var(--mednex-color-dark);
+}
+
+.mednex-swiper .swiper-pagination {
+	position: static;
+	margin-top: 20px;
+}
+
+.mednex-swiper .swiper-pagination-bullet {
+	background: rgba(var(--mednex-color-dark-rgb), 0.2);
+	opacity: 1;
+}
+
+.mednex-swiper .swiper-pagination-bullet-active {
+	background: var(--mednex-color-global);
+}
+
+.mednex-rating {
+	display: inline-flex;
+	gap: 2px;
+	margin: 0.5em 0;
+}
+
+.mednex-star {
+	color: #d5d5d5;
+	line-height: 1;
+	font-size: 1em;
+}
+
+.mednex-star.is-filled {
+	color: var(--mednex-color-global);
+}
+
+.mednex-testimonial-person {
+	display: flex;
+	align-items: center;
+	gap: 12px;
+}
+
+.mednex-testimonial-avatar img {
+	width: 64px;
+	height: 64px;
+	border-radius: 50%;
+	object-fit: cover;
+	display: block;
+}
+
+.mednex-testimonial-meta {
+	display: flex;
+	flex-direction: column;
+}
+
+.mednex-testimonial-name {
+	font-family: var(--mednex-font-heading);
+	font-weight: 600;
+	color: var(--mednex-color-heading);
+}
+
+.mednex-testimonial-role {
+	color: var(--mednex-color-body);
+	opacity: 0.7;
+	font-size: 0.875em;
+}
+
+/*----------------------------------------*/
+/* 06 - Heading animations (mednex-anim-*)
+/*----------------------------------------*/
+.mednex-anim-heading .mednex-anim-word {
+	display: inline-block;
+	overflow: hidden;
+	vertical-align: top;
+}
+.mednex-anim-heading .mednex-anim-word-inner {
+	display: inline-block;
+	transition: opacity 0.6s cubic-bezier(0.25, 0.1, 0.25, 1),
+		transform 0.6s cubic-bezier(0.25, 0.1, 0.25, 1),
+		filter 0.6s cubic-bezier(0.25, 0.1, 0.25, 1),
+		color 0.4s ease;
+}
+/* Style 2: fade up, word by word */
+.mednex-anim-heading.mednex-anim-style-2 .mednex-anim-word-inner {
+	opacity: 0;
+	transform: translateY(60%);
+}
+.mednex-anim-heading.mednex-anim-style-2.mednex-anim-in .mednex-anim-word-inner {
+	opacity: 1;
+	transform: translateY(0);
+}
+/* Style 3: fade in from the left, word by word */
+.mednex-anim-heading.mednex-anim-style-3 .mednex-anim-word-inner {
+	opacity: 0;
+	transform: translateX(-40px);
+}
+.mednex-anim-heading.mednex-anim-style-3.mednex-anim-in .mednex-anim-word-inner {
+	opacity: 1;
+	transform: translateX(0);
+}
+/* Style 4: scale in, word by word */
+.mednex-anim-heading.mednex-anim-style-4 .mednex-anim-word-inner {
+	opacity: 0;
+	transform: scale(0.6);
+}
+.mednex-anim-heading.mednex-anim-style-4.mednex-anim-in .mednex-anim-word-inner {
+	opacity: 1;
+	transform: scale(1);
+}
+/* Style 5: blur in, word by word */
+.mednex-anim-heading.mednex-anim-style-5 .mednex-anim-word-inner {
+	opacity: 0;
+	filter: blur(8px);
+	transform: translateY(20%);
+}
+
+.mednex-anim-heading.mednex-anim-style-5.mednex-anim-in .mednex-anim-word-inner {
+	opacity: 1;
+	filter: blur(0);
+	transform: translateY(0);
+}
+/* Style 6: on scroll color changed */
+.mednex-anim-heading.mednex-anim-style-6 .mednex-anim-word-inner {
+	color: rgba(var(--mednex-color-dark-rgb), 0.25);
+}
+.mednex-anim-heading.mednex-anim-style-6 .mednex-anim-word-inner.is-active {
+	color: var(--mednex-color-heading);
+}
+@media (prefers-reduced-motion: reduce) {
+	
+	.mednex-anim-heading .mednex-anim-word-inner {
+		transition: color 0.4s ease;
+	}
+	.mednex-anim-heading.mednex-anim-style-2 .mednex-anim-word-inner,
+	.mednex-anim-heading.mednex-anim-style-3 .mednex-anim-word-inner,
+	.mednex-anim-heading.mednex-anim-style-4 .mednex-anim-word-inner,
+	.mednex-anim-heading.mednex-anim-style-5 .mednex-anim-word-inner {
+		opacity: 1;
+		filter: none;
+		transform: none;
+	}
+}
+
+/*----------------------------------------*/
+/* 08 - WordPress core content elements
+/*----------------------------------------*/
+.screen-reader-text {
+	border: 0;
+	clip: rect(1px, 1px, 1px, 1px);
+	clip-path: inset(50%);
+	height: 1px;
+	margin: -1px;
+	overflow: hidden;
+	padding: 0;
+	position: absolute !important;
+	width: 1px;
+	word-wrap: normal !important;
+}
+
+.screen-reader-text:focus {
+	clip: auto !important;
+	clip-path: none;
+	display: block;
+	height: auto;
+	width: auto;
+	left: 5px;
+	top: 5px;
+	padding: 15px 23px 14px;
+	font-size: 1em;
+	line-height: normal;
+	color: var(--mednex-color-heading);
+	background-color: var(--mednex-color-white);
+	z-index: 100000;
+}
+
+.alignleft {
+	float: left;
+	margin: 5px 24px 20px 0;
+}
+
+.alignright {
+	float: right;
+	margin: 5px 0 20px 24px;
+}
+
+.aligncenter {
+	display: block;
+	margin: 5px auto 20px;
+}
+
+.wp-caption {
+	max-width: 100%;
+}
+
+.wp-caption img {
+	display: block;
+}
+
+.wp-caption .wp-caption-text {
+	margin-top: 8px;
+	font-size: 0.85rem;
+	font-style: italic;
+	color: var(--mednex-color-body);
+}
+
+blockquote {
+	position: relative;
+	margin: 32px 0;
+	padding: 24px 32px;
+	border-left: 4px solid var(--mednex-color-global);
+	border-radius: 0 16px 16px 0;
+	background-color: var(--mednex-color-light);
+	font-family: var(--mednex-font-heading);
+	font-size: 1.15rem;
+	line-height: 1.6;
+	color: var(--mednex-color-heading);
+}
+
+blockquote p:last-child {
+	margin-bottom: 0;
+}
+
+blockquote cite {
+	display: block;
+	margin-top: 12px;
+	font-family: var(--mednex-font-body);
+	font-size: 0.85rem;
+	font-style: normal;
+	letter-spacing: 0.04em;
+	text-transform: uppercase;
+	color: var(--mednex-color-body);
+}
+
+table {
+	width: 100%;
+	margin-bottom: 25px;
+	border-collapse: collapse;
+}
+
+table th,
+table td {
+	padding: 10px 16px;
+	border: 1px solid rgba(var(--mednex-color-dark-rgb), 0.1);
+	text-align: left;
+}
+
+table th {
+	font-family: var(--mednex-font-heading);
+	color: var(--mednex-color-heading);
+	background-color: var(--mednex-color-light);
+}
+
+.gallery {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 12px;
+	margin: 0 0 25px;
+	padding: 0;
+	list-style: none;
+}
+
+.gallery-item {
+	margin: 0;
+	width: calc((100% - 2 * 12px) / 3);
+}
+
+.gallery-columns-1 .gallery-item {
+	width: 100%;
+}
+
+.gallery-columns-2 .gallery-item {
+	width: calc((100% - 12px) / 2);
+}
+
+.gallery-columns-4 .gallery-item {
+	width: calc((100% - 3 * 12px) / 4);
+}
+
+.gallery-columns-5 .gallery-item {
+	width: calc((100% - 4 * 12px) / 5);
+}
+
+.gallery-columns-6 .gallery-item {
+	width: calc((100% - 5 * 12px) / 6);
+}
+
+.gallery-columns-7 .gallery-item {
+	width: calc((100% - 6 * 12px) / 7);
+}
+
+.gallery-columns-8 .gallery-item {
+	width: calc((100% - 7 * 12px) / 8);
+}
+
+.gallery-columns-9 .gallery-item {
+	width: calc((100% - 8 * 12px) / 9);
+}
+
+.gallery-item img {
+	display: block;
+	border-radius: 8px;
+}
+
+.gallery-caption {
+	margin-top: 6px;
+	font-size: 0.85rem;
+	font-style: italic;
+	text-align: center;
+	color: var(--mednex-color-body);
+}
+
+/*
+ * Default header (template-parts/header-default.php). Shown whenever no
+ * Elementor header template is assigned, e.g. on a fresh install, so it must
+ * stand on its own: white bar, logo left, menu right, fixed min height.
+ */
+.pt-main-default-header {
+	background-color: var(--mednex-color-white);
+	border-bottom: 1px solid rgba(var(--mednex-color-dark-rgb), 0.08);
+}
+
+.pt-main-default-header .container {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	gap: 24px;
+	min-height: 88px;
+	padding-top: 12px;
+	padding-bottom: 12px;
+}
+
+.pt-main-default-header .site-branding {
+	flex: 0 0 auto;
+}
+
+.pt-main-default-header .site-branding img,
+.pt-main-default-header .custom-logo {
+	display: block;
+	width: auto;
+	max-height: 48px;
+}
+
+.pt-main-default-header .main-navigation {
+	display: flex;
+	align-items: center;
+}
+
+.pt-main-default-header .main-navigation a {
+	padding: 10px 14px;
+}
+
+@media screen and (max-width: 46.875em) {
+	.pt-main-default-header .container {
+		min-height: 72px;
+	}
+
+	.pt-main-default-header .site-branding img,
+	.pt-main-default-header .custom-logo {
+		max-height: 40px;
+	}
+}
+/*----------------------------------------*/
+/* 09 - Widgets (sidebar-1)
+/*----------------------------------------*/
+/*
+ * Every sidebar widget is a white card on the light page background. The
+ * search widget stays flat, again like the design preview.
+ */
+.widget {
+	margin-bottom: 30px;
+	padding: 30px;
+	border-radius: 20px;
+	background-color: var(--mednex-color-white);
+}
+
+#secondary .widget_search,
+#secondary .widget_search:hover {
+	padding: 0;
+	background-color: transparent;
+}
+
+#secondary .widget_search .widget-title {
+	margin-bottom: 20px;
+}
+
+.widget:last-child {
+	margin-bottom: 0;
+}
+
+.widget ul {
+	margin: 0;
+	padding: 0;
+	list-style: none;
+}
+
+.widget ul li {
+	padding: 10px 0;
+}
+
+#secondary .widget ul li {
+	border-bottom: 0;
+}
+
+.widget ul li:last-child {
+	padding-bottom: 0;
+}
+
+.widget ul ul {
+	margin-top: 12px;
+	margin-left: 16px;
+}
+
+.widget a {
+	color: var(--mednex-color-heading);
+}
+
+.widget a:hover {
+	color: var(--mednex-color-global);
+}
+
+.widget select {
+	width: 100%;
+	padding: 10px 16px;
+}
+
+/*=== Calendar ===*/
+.widget_calendar table {
+	width: 100%;
+	border-collapse: separate;
+	border-spacing: 4px;
+	text-align: center;
+}
+
+.widget_calendar caption {
+	caption-side: top;
+	margin-bottom: 12px;
+	font-family: var(--mednex-font-heading);
+	font-weight: 600;
+	font-size: 0.9rem;
+	letter-spacing: 0.04em;
+	text-transform: uppercase;
+	color: var(--mednex-color-heading);
+}
+
+.widget_calendar th,
+.widget_calendar td {
+	padding: 8px;
+	border-radius: 6px;
+	background-color: var(--mednex-color-light);
+}
+
+.widget_calendar th {
+	font-size: 0.85rem;
+	font-weight: 500;
+	color: var(--mednex-color-white);
+	background-color: var(--mednex-color-dark);
+}
+
+.widget_calendar td#today {
+	font-weight: 700;
+	color: var(--mednex-color-dark);
+	background-color: var(--mednex-color-global);
+}
+
+.widget_calendar tbody a {
+	font-weight: 600;
+	color: var(--mednex-color-dark);
+}
+
+.wp-calendar-nav {
+	display: flex;
+	justify-content: space-between;
+	margin-top: 12px;
+	font-size: 0.85rem;
+}
+
+/*
+ * Categories / Archives / Pages / Nav menu / Meta / Recent posts & comments.
+ * Selectors are prefixed with the redundant ".widget" class to out-specificity
+ * ".widget ul li" above — otherwise its shorthand `padding: 12px 0` wins the
+ * padding-left longhand and the bullet dot below ends up sitting on top of
+ * the link text instead of indenting it.
+ */
+.widget.widget_categories .cat-item,
+.widget.widget_archive li,
+.widget.widget_pages li,
+.widget.widget_meta li,
+.widget.widget_nav_menu li,
+.widget.widget_recent_entries li,
+.widget.widget_recent_comments li {
+	position: relative;
+	padding-left: 18px;
+}
+
+.widget.widget_categories .cat-item::before,
+.widget.widget_archive li::before,
+.widget.widget_pages li::before,
+.widget.widget_meta li::before,
+.widget.widget_nav_menu li::before,
+.widget.widget_recent_entries li::before,
+.widget.widget_recent_comments li::before {
+	content: "\203a";
+	position: absolute;
+	left: 0;
+	top: 0;
+	font-size: 1.2rem;
+	line-height: 1.6;
+	color: var(--mednex-color-heading);
+}
+
+.widget.widget_categories .children,
+.widget.widget_pages .children {
+	margin-top: 12px;
+	margin-left: 16px;
+}
+
+/*=== Tag cloud (classic .tagcloud markup and the wp-block-tag-cloud block share the same <a class="tag-cloud-link"> anchor) ===*/
+.tagcloud,
+.wp-block-tag-cloud {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 8px;
+}
+
+.tag-cloud-link {
+	display: inline-block;
+	padding: 6px 16px;
+	border: 1px solid rgba(var(--mednex-color-dark-rgb), 0.15);
+	border-radius: 50px;
+	font-size: 0.8rem !important;
+	color: var(--mednex-color-heading);
+}
+
+.tag-cloud-link:hover {
+	color: var(--mednex-color-dark);
+	background-color: var(--mednex-color-global);
+	border-color: var(--mednex-color-global);
+}
+
+/*=== Search ===*/
+.widget_search .search-form,
+.search-form {
+	position: relative;
+	display: flex;
+	align-items: center;
+}
+
+/* Sidebar search: pill field with a round icon button, like the preview. */
+#secondary .search-form .search-field {
+	height: 58px;
+	padding: 0 66px 0 24px;
+	border: 1px solid rgba(var(--mednex-color-dark-rgb), 0.1);
+	border-radius: 50px;
+	background-color: var(--mednex-color-white);
+}
+
+#secondary .search-form .search-submit {
+	right: 6px;
+	width: 46px;
+	height: 46px;
+	padding: 0;
+	border: 0;
+	border-radius: 50%;
+	background-color: var(--mednex-color-global);
+	background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%230e0e0e' stroke-width='2' stroke-linecap='round'%3E%3Ccircle cx='11' cy='11' r='7'/%3E%3Cpath d='m20 20-3.5-3.5'/%3E%3C/svg%3E");
+	background-repeat: no-repeat;
+	background-position: center;
+	background-size: 18px 18px;
+	font-size: 0;
+	line-height: 0;
+	color: transparent;
+	text-indent: -9999px;
+}
+
+#secondary .search-form .search-submit:hover {
+	background-color: var(--mednex-color-dark);
+	background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23ffffff' stroke-width='2' stroke-linecap='round'%3E%3Ccircle cx='11' cy='11' r='7'/%3E%3Cpath d='m20 20-3.5-3.5'/%3E%3C/svg%3E");
+}
+
+.search-form label {
+	flex: 1;
+	margin: 0;
+}
+
+.search-form .search-field {
+	width: 100%;
+	padding-right: 50px;
+}
+
+.search-form .search-submit {
+	position: absolute;
+	top: 0;
+	right: 0;
+	height: 100%;
+	padding: 0 20px;
+	border-radius: 0 8px 8px 0;
+}
+
+/*----------------------------------------*/
+/* 10 - Comments
+/*----------------------------------------*/
+.comments-area {
+	margin-top: 60px;
+}
+
+.comments-title,
+.comment-reply-title {
+	font-size: 1.75rem;
+}
+
+.comment-reply-title small a {
+	margin-left: 12px;
+	font-size: 0.85rem;
+	font-weight: 400;
+}
+
+.comment-list,
+.comment-list .children {
+	margin: 0;
+	padding: 0;
+	list-style: none;
+}
+
+.comment-list .children {
+	margin: 24px 0 0 48px;
+}
+
+.comment-body {
+	position: relative;
+	padding: 24px 0;
+	border-bottom: 1px solid var(--mednex-color-light);
+}
+
+.comment-list > .comment:first-child > .comment-body {
+	padding-top: 0;
+}
+
+.comment-author {
+	display: flex;
+	align-items: center;
+	gap: 12px;
+	margin-bottom: 8px;
+}
+
+.comment-author .avatar {
+	width: 48px;
+	height: 48px;
+	border-radius: 50%;
+}
+
+.comment-author .fn {
+	font-family: var(--mednex-font-heading);
+	font-style: normal;
+	font-weight: 600;
+	color: var(--mednex-color-heading);
+}
+
+.comment-metadata {
+	font-size: 0.8rem;
+	color: var(--mednex-color-body);
+}
+
+.comment-metadata a {
+	color: inherit;
+}
+
+.comment-content p {
+	margin-bottom: 12px;
+}
+
+.reply a {
+	display: inline-block;
+	margin-top: 8px;
+	padding: 6px 18px;
+	border: 1px solid rgba(var(--mednex-color-dark-rgb), 0.15);
+	border-radius: 50px;
+	font-size: 0.8rem;
+	font-weight: 500;
+	color: var(--mednex-color-heading);
+}
+
+.reply a:hover {
+	color: var(--mednex-color-white);
+	background-color: var(--mednex-color-dark);
+	border-color: var(--mednex-color-dark);
+}
+
+.comment-respond {
+	padding: 32px;
+	border-radius: 16px;
+	background-color: var(--mednex-color-light);
+}
+
+.comment-respond .comment-reply-title {
+	margin-bottom: 20px;
+}
+
+.comment-form p {
+	margin-bottom: 16px;
+}
+
+.comment-form input[type="text"],
+.comment-form input[type="email"],
+.comment-form input[type="url"],
+.comment-form textarea {
+	background-color: var(--mednex-color-white);
+}
+
+.comment-form-cookies-consent {
+	display: flex;
+	align-items: center;
+	gap: 8px;
+}
+
+.comment-form-cookies-consent label {
+	margin: 0;
+}
+
+.form-submit {
+	margin-bottom: 0;
+}
+
+/*----------------------------------------*/
+/* 11 - Posts / comments navigation
+/*----------------------------------------*/
+.navigation.posts-navigation,
+.navigation.comment-navigation {
+	margin: 40px 0;
+}
+
+.nav-links {
+	display: flex;
+	flex-wrap: wrap;
+	justify-content: space-between;
+	gap: 16px;
+}
+
+.nav-links .nav-next {
+	margin-left: auto;
+	text-align: right;
+}
+
+.nav-links a {
+	display: inline-block;
+	padding: 12px 24px;
+	border-radius: 50px;
+	font-family: var(--mednex-font-heading);
+	font-weight: 500;
+	color: var(--mednex-color-heading);
+	background-color: var(--mednex-color-light);
+}
+
+.nav-links a:hover {
+	color: var(--mednex-color-white);
+	background-color: var(--mednex-color-dark);
+}
+
+.pt-navigation-wrapper {
+	margin: 40px 0;
+	padding: 30px 0;
+	border-top: 1px solid rgba(var(--mednex-color-dark-rgb), .1);
+	border-bottom: 1px solid rgba(var(--mednex-color-dark-rgb), .1);
+}
+
+.pt-navigation-wrapper .nav-links {
+	justify-content: space-between;
+	gap: 24px;
+}
+
+.pt-navigation-wrapper .nav-previous a,
+.pt-navigation-wrapper .nav-next a {
+	display: flex;
+	align-items: center;
+	gap: 16px;
+	padding: 0;
+	border-radius: 0;
+	color: var(--mednex-color-heading);
+	background-color: transparent;
+}
+
+.pt-navigation-wrapper .nav-links a:hover {
+	color: var(--mednex-color-global);
+	background-color: transparent;
+}
+
+.pt-navigation-wrapper .nav-content {
+	display: flex;
+	flex-direction: column;
+	gap: 4px;
+}
+
+.pt-navigation-wrapper .nav-next .nav-content {
+	align-items: flex-end;
+	text-align: right;
+}
+
+.pt-navigation-wrapper .nav-subtitle {
+	font-family: var(--mednex-font-heading);
+	font-size: 0.8rem;
+	font-weight: 600;
+	letter-spacing: 0.08em;
+	text-transform: uppercase;
+	color: var(--mednex-color-global);
+}
+
+.pt-navigation-wrapper .nav-title {
+	font-family: var(--mednex-font-heading);
+	font-size: 1.1rem;
+	color: var(--mednex-color-heading);
+}
+
+.pt-navigation-wrapper .nav-arrow {
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	flex-shrink: 0;
+	width: 44px;
+	height: 44px;
+	border: 1px solid rgba(var(--mednex-color-dark-rgb), .15);
+	border-radius: 6px;
+	transform: rotate(45deg);
+	transition: background-color 0.3s ease, border-color 0.3s ease;
+}
+
+.pt-navigation-wrapper .nav-arrow-icon {
+	display: flex;
+	color: var(--mednex-color-heading);
+	transform: rotate(-45deg);
+	transition: color 0.3s ease;
+}
+
+.pt-navigation-wrapper .nav-links a:hover .nav-arrow {
+	background-color: var(--mednex-color-global);
+	border-color: var(--mednex-color-global);
+}
+
+.pt-navigation-wrapper .nav-links a:hover .nav-arrow-icon {
+	color: var(--mednex-color-dark);
+}
+
+@media screen and (max-width: 46.875em) {
+
+	.pt-navigation-wrapper .nav-next .nav-content {
+		align-items: flex-start;
+		text-align: left;
+	}
+}
+
+.page-numbers {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	min-width: 40px;
+	height: 40px;
+	margin: 0 4px;
+	padding: 0 6px;
+	border-radius: 50%;
+	font-weight: 500;
+	color: var(--mednex-color-heading);
+	background-color: var(--mednex-color-light);
+}
+
+.page-numbers.current,
+.page-numbers:hover {
+	color: var(--mednex-color-white);
+	background-color: var(--mednex-color-dark);
+}
+.page-numbers.dots {
+	background: none;
+}
+
+.page-links {
+	clear: both;
+	margin: 30px 0;
+	font-family: var(--mednex-font-heading);
+	font-weight: 500;
+}
+
+.page-links .post-page-numbers {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	min-width: 32px;
+	height: 32px;
+	margin-left: 6px;
+	padding: 0 6px;
+	border-radius: 50%;
+	background-color: var(--mednex-color-light);
+	color: var(--mednex-color-heading);
+}
+
+.page-links .post-page-numbers.current {
+	color: var(--mednex-color-white);
+	background-color: var(--mednex-color-dark);
+}
+
+/*----------------------------------------*/
+/* 12 - Entry share / author bio
+/*----------------------------------------*/
+.entry-share {
+	display: flex;
+	align-items: center;
+	gap: 10px;
+	margin: 0 0 1.5em;
+}
+
+.entry-share-label {
+	font-family: var(--mednex-font-heading);
+	font-weight: 500;
+	color: var(--mednex-color-heading);
+}
+
+.entry-share-link {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	width: 36px;
+	height: 36px;
+	border-radius: 50%;
+	color: var(--mednex-color-heading);
+	background-color: var(--mednex-color-light);
+}
+
+.entry-share-link:hover,
+.entry-share-link:focus {
+	color: var(--mednex-color-white);
+	background-color: var(--mednex-color-dark);
+}
+
+.entry-author-bio {
+	display: flex;
+	gap: 20px;
+	align-items: flex-start;
+	margin: 40px 0;
+	padding: 24px;
+	border-radius: 16px;
+	background-color: var(--mednex-color-light);
+}
+
+.entry-author-avatar img {
+	border-radius: 50%;
+}
+
+.entry-author-label {
+	display: block;
+	font-size: 0.85rem;
+	color: var(--mednex-color-body);
+}
+
+.entry-author-name {
+	display: inline-block;
+	margin: 2px 0 8px;
+	font-family: var(--mednex-font-heading);
+	font-weight: 600;
+	color: var(--mednex-color-heading);
+}
+
+.entry-author-description {
+	margin: 0;
+}
+
+.post-thumbnail {
+	position: relative;
+	margin-bottom: 32px;
+	border-radius: 10px;
+	overflow: hidden;
+}
+
+.post-thumbnail img {
+	display: block;
+	width: 100%;
+}
+
+.entry-date-badge {
+	position: absolute;
+    top: 16px;
+    left: 16px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width: 60px;
+    height: 60px;
+    border-radius: 10px;
+    background-color: var(--mednex-color-global);
+    color: var(--mednex-color-white);
+}
+.entry-date-day {
+	font-family: var(--mednex-font-heading);
+	font-weight: 700;
+    font-size: 24px;
+    line-height: 30px;
+	color: var(--mednex-color-dark);
+}
+.entry-date-month {
+	font-size: 16px;
+	line-height: 20px;
+	color: var(--mednex-color-dark);
+}
+/* Archive card title (template-parts/content.php) */
+.pt-entry-content .entry-title {
+	margin: 0 0 16px;
+	font-size: 2rem;
+}
+
+.pt-entry-content .entry-title a {
+	color: var(--mednex-color-heading);
+}
+
+.pt-entry-content .entry-title a:hover,
+.pt-entry-content .entry-title a:focus {
+	color: var(--mednex-color-link-hover);
+}
+
+.entry-related-posts {
+	margin: 40px 0;
+}
+
+.entry-related-posts-title {
+	margin: 0 0 20px;
+}
+
+.entry-related-posts-grid {
+	display: grid;
+	grid-template-columns: repeat(3, 1fr);
+	gap: 20px;
+}
+
+@media screen and (max-width: 46.875em) {
+
+	.entry-related-posts-grid {
+		grid-template-columns: 1fr;
+	}
+}
+
+.entry-related-post-thumbnail {
+	display: block;
+	margin-bottom: 12px;
+	border-radius: 12px;
+	overflow: hidden;
+}
+
+.entry-related-post-thumbnail img {
+	display: block;
+	width: 100%;
+}
+
+.entry-related-post-title {
+	margin: 0 0 6px;
+	font-size: 1rem;
+}
+
+.entry-related-post-date {
+	font-size: 0.85rem;
+	color: var(--mednex-color-body);
+}
+/*
+ * Post meta: a white rounded card of icon + label pairs (date, author,
+ * category, comments). The icons come from mednex_meta_icon() in
+ * inc/template-tags.php.
+ */
+.pt-entry-meta {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	gap: 12px 32px;
+	font-size: 1rem;
+	margin-bottom: 30px;
+	padding: 18px 24px;
+	border-radius: 16px;
+	background-color: var(--mednex-color-white);
+	box-shadow: 0 8px 30px rgba(var(--mednex-color-dark-rgb), 0.06);
+	color: var(--mednex-color-heading);
+}
+
+.pt-blog-meta {
+	display: inline-flex;
+	align-items: center;
+	gap: 10px;
+}
+
+.pt-meta-icon {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	width: 32px;
+	height: 32px;
+	border-radius: 50%;
+	border: 1px solid rgba(var(--mednex-color-dark-rgb), 0.15);
+	color: var(--mednex-color-heading);
+	flex: 0 0 auto;
+}
+
+.pt-meta-icon svg {
+	display: block;
+}
+.pt-blog-meta a {
+	color: var(--mednex-color-heading);
+	text-decoration: none;
+}
+.pt-blog-meta a:hover {
+	color: var(--mednex-color-global);
+}
+.pt-blog-meta.byline .byline-prefix {
+	color: var(--mednex-color-global);
+	font-weight: 500;
+	text-transform: capitalize;
+}
+.pt-blog-meta.byline .pt-admin {
+	margin-left: 4px;
+	color: var(--mednex-color-heading);
+	font-weight: 600;
+}
+
+
+/*----------------------------------------*/
+/* 13 - Content typography extras
+/*----------------------------------------*/
+dl dt {
+	font-family: var(--mednex-font-heading);
+	font-weight: 600;
+	color: var(--mednex-color-heading);
+}
+
+dl dd {
+	margin: 0 0 16px;
+}
+
+code,
+kbd,
+tt {
+	padding: 2px 6px;
+	border-radius: 4px;
+	background-color: var(--mednex-color-light);
+	color: var(--mednex-color-heading);
+	font-size: 0.9em;
+}
+
+pre {
+	padding: 24px;
+	border-radius: 12px;
+	background-color: var(--mednex-color-light);
+	overflow: auto;
+}
+
+pre code {
+	padding: 0;
+	background: none;
+}
+
+hr {
+	margin: 40px 0;
+	border: none;
+	border-top: 1px solid rgba(var(--mednex-color-dark-rgb), 0.12);
+}
+
+address {
+	margin: 0 0 25px;
+	font-style: normal;
+}
+
+.button,
+.button.button-primary {
+	display: inline-block;
+}
+
+/*----------------------------------------*/
+/* 13 - Block-based widgets (wp-block-* markup used by widgets)
+/*----------------------------------------*/
+.wp-block-archives__label,
+.wp-block-categories__label,
+.wp-block-search__label {
+	display: block;
+	margin-bottom: 12px;
+	font-family: var(--mednex-font-heading);
+	font-weight: 600;
+	color: var(--mednex-color-heading);
+}
+
+/*=== Search block ===*/
+.wp-block-search__inside-wrapper {
+	position: relative;
+	display: flex;
+}
+
+.wp-block-search__input {
+	width: 100%;
+}
+
+.wp-block-search__button {
+	flex-shrink: 0;
+	margin-left: 8px;
+}
+
+.wp-block-search__button-inside .wp-block-search__inside-wrapper {
+	padding: 0 6px;
+	border: 1px solid rgba(var(--mednex-color-dark-rgb), 0.15);
+	border-radius: 8px;
+	background-color: var(--mednex-color-white);
+}
+
+.wp-block-search__button-inside .wp-block-search__input {
+	border: none;
+}
+
+.wp-block-search__button-inside .wp-block-search__button {
+	margin-left: 0;
+}
+
+/*
+ * Page List block. Rules are scoped under ".widget" (redundant, but the
+ * widget wrapper already carries that class) so they beat ".widget ul li"
+ * from the widgets section on specificity — otherwise its `padding: 12px 0`
+ * wins and the bullet dot overlaps the link text with no indent.
+ */
+.wp-block-page-list,
+.wp-block-pages-list {
+	margin: 0;
+	padding: 0;
+	list-style: none;
+}
+
+.widget .wp-block-pages-list__item {
+	position: relative;
+	padding: 12px 0 12px 18px;
+	border-bottom: 1px solid var(--mednex-color-light);
+}
+
+.widget .wp-block-pages-list__item::before {
+	content: "";
+	position: absolute;
+	left: 0;
+	top: 21px;
+	width: 6px;
+	height: 6px;
+	border-radius: 50%;
+	background-color: var(--mednex-color-global);
+}
+
+.widget .wp-block-pages-list__item .wp-block-navigation__submenu-container {
+	margin: 12px 0 0 16px;
+	padding: 0;
+	list-style: none;
+}
+
+.widget .wp-block-pages-list__item .wp-block-navigation__submenu-container .wp-block-pages-list__item {
+	border-bottom: none;
+	padding-top: 8px;
+	padding-bottom: 8px;
+}
+
+/*=== Social Links block ===*/
+.wp-block-social-links {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 8px;
+	margin: 0;
+	padding: 0;
+	list-style: none;
+}
+
+/* Reset the generic ".widget ul li" spacing/border so icons stay a tight row. */
+.widget .wp-block-social-link {
+	padding: 0;
+	border-bottom: none;
+}
+
+.wp-block-social-link .wp-block-social-link-anchor {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	width: 36px;
+	height: 36px;
+	border-radius: 50%;
+	background-color: var(--mednex-color-light);
+	color: var(--mednex-color-heading);
+}
+
+.wp-block-social-link .wp-block-social-link-anchor svg {
+	width: 16px;
+	height: 16px;
+	fill: currentColor;
+}
+
+.wp-block-social-link:hover .wp-block-social-link-anchor {
+	background-color: var(--mednex-color-global);
+	color: var(--mednex-color-dark);
+}
+
+/*=== Login/out block ===*/
+.wp-block-loginout form p {
+	margin-bottom: 16px;
+}
+
+.wp-block-loginout .login-remember label {
+	display: flex;
+	align-items: center;
+	gap: 8px;
+	margin: 0;
+}
+
+/*
+ * RSS widget — covers both the classic widget_rss markup and the RSS block.
+ * Scoped under ".widget" so it out-specificities ".widget ul li" above.
+ */
+.widget_rss ul,
+.wp-block-rss {
+	margin: 0;
+	padding: 0;
+	list-style: none;
+}
+
+.widget.widget_rss li,
+.widget .wp-block-rss__item {
+	padding: 16px 0;
+	border-bottom: 1px solid var(--mednex-color-light);
+}
+
+.widget.widget_rss li:first-child,
+.widget .wp-block-rss__item:first-child {
+	padding-top: 0;
+}
+
+.widget.widget_rss li:last-child,
+.widget .wp-block-rss__item:last-child {
+	padding-bottom: 0;
+	border-bottom: 0;
+}
+
+.widget_rss .rsswidget,
+.wp-block-rss__item-title a {
+	font-family: var(--mednex-font-heading);
+	font-weight: 600;
+	color: var(--mednex-color-heading);
+}
+
+.widget_rss .rss-date,
+.wp-block-rss__item-publish-date,
+.widget_rss cite,
+.wp-block-rss__item-author {
+	display: inline-block;
+	margin-top: 4px;
+	font-size: 0.8rem;
+	font-style: normal;
+	color: var(--mednex-color-body);
+}
+
+.widget_rss .rssSummary,
+.wp-block-rss__item-excerpt {
+	margin-top: 8px;
+}
+
+/*
+ * Latest Comments block avatar layout. Scoped under ".widget" (it also
+ * carries ".widget_recent_comments") so it beats that section's bullet-dot
+ * rule on specificity, and the ::before is explicitly cancelled below since
+ * an avatar-based comment shouldn't also get a bullet dot.
+ */
+.widget .wp-block-latest-comments__comment {
+	position: relative;
+	padding: 16px 0;
+	border-bottom: 1px solid var(--mednex-color-light);
+}
+
+.widget .wp-block-latest-comments__comment:first-child {
+	padding-top: 0;
+}
+
+.widget .wp-block-latest-comments__comment:last-child {
+	padding-bottom: 0;
+	border-bottom: 0;
+}
+
+.widget .wp-block-latest-comments__comment::before {
+	content: none;
+}
+
+.widget.has-avatars .wp-block-latest-comments__comment,
+.widget .has-avatars .wp-block-latest-comments__comment {
+	padding-left: 56px;
+}
+
+.wp-block-latest-comments__comment-avatar {
+	position: absolute;
+	left: 0;
+	top: 16px;
+	border-radius: 50%;
+}
+
+.wp-block-latest-comments__comment-author {
+	font-family: var(--mednex-font-heading);
+	font-weight: 600;
+	color: var(--mednex-color-heading);
+}
+
+.wp-block-latest-comments__comment-date {
+	display: block;
+	margin-top: 2px;
+	font-size: 0.8rem;
+	color: var(--mednex-color-body);
+}
+
+.wp-block-latest-comments__comment-excerpt p {
+	margin: 8px 0 0;
+}
+
+/*=== Latest Posts block ===*/
+.wp-block-latest-posts {
+	margin: 0;
+	padding: 0;
+	list-style: none;
+}
+
+.wp-block-latest-posts__post-title {
+	font-family: var(--mednex-font-heading);
+	font-weight: 600;
+	color: var(--mednex-color-heading);
+}
+
+.wp-block-latest-posts__post-date {
+	display: block;
+	margin-top: 4px;
+	font-size: 0.8rem;
+	color: var(--mednex-color-body);
+}
+.entry-content .wp-block-group {
+    margin-bottom: 30px;
+}
+.wp-block-cover {
+    margin-bottom: 30px;
+}
+.pt-darkcolor{
+	color: var(--mednex-color-dark);
+}
+.pt-skincolor{
+	color: var(--mednex-color-global);
+}
+.pt-underlin{
+	text-decoration: underline;
+	font-weight: 700;
+}
+
+/* Contact Form Common Css */
+
+input[type="date"], input[type="number"], input[type="text"], input[type="email"], input[type="password"], input[type="tel"], input[type="url"], input[type="search"], select, textarea {
+    display: block;
+    width: 100%;
+    height: 60px;
+    line-height: 60px;
+    font-size: 15px;
+    font-weight: normal !important;
+    line-height: normal;
+    padding: 0;
+    color: var(--mednex-color-dark);
+    background-color: transparent;
+    border: none;
+    border-bottom: 1px solid rgba(var(--mednex-color-dark-rgb), .15);
+    transition: all 500ms ease;
+    -webkit-transition: all 500ms ease;
+    -ms-transition: all 500ms ease;
+}
+input[type="date"]:focus, input[type="number"]:focus, input[type="text"]:focus, input[type="email"]:focus, input[type="password"]:focus, input[type="tel"]:focus, input[type="url"]:focus, input[type="search"]:focus, select:focus, textarea:focus {
+	border-color:var(--mednex-color-dark);
+}
+.input-group {
+    position: relative;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: stretch;
+    width: 100%;
+}
+.wpcf7-form .input-group {
+    display: block;
+    margin-bottom: 20px;
+}
+/* Team-form */
+.pt-team-form .input-group{
+	margin-bottom: 0;
+}
+.pt-team-form .input-group p{
+	margin: 0;
+}
+.pt-team-form .wpcf7-submit {
+	width: 100%;
+	margin: 50px 0 0;
+}
+.pt-team-form button .pt-teamtext{
+	margin: 0 auto;
+}
+.pt-team-form.pt-form .input-group textarea {
+	height: 150px;
+	padding: 30px 15px 0;
+}
+/*----------------------------------------*/
+/* 16 - Image animation (used by js/core.js)
+/*----------------------------------------*/
+.pt-animation-style1,
+.pt-animation-style2,
+.pt-animation-style3,
+.pt-animation-style4,
+.pt-animation-style5,
+.pt-animation-style6,
+.pt-animation-style7 {
+	display: inline-block;
+	position: relative;
+	overflow: hidden;
+	transition: 2s cubic-bezier(0.5, 0.5, 0, 1);
+}
+
+.pt-animation-style1 img,
+.pt-animation-style2 img,
+.pt-animation-style3 img,
+.pt-animation-style4 img,
+.pt-animation-style5 img,
+.pt-animation-style6 img,
+.pt-animation-style7 img {
+	transform-origin: 50% 50%;
+	transition: 2s cubic-bezier(0.5, 0.5, 0, 1);
+}
+
+@media (min-width: 991px) {
+	.pt-animation-style1.active,
+	.pt-animation-style2.active,
+	.pt-animation-style3.active,
+	.pt-animation-style4.active,
+	.pt-animation-style5.active,
+	.pt-animation-style6.active,
+	.pt-animation-style7.active {
+		clip-path: polygon(0% 0%, 100% 0%, 100% 100%, 0% 100%);
+	}
+
+	.pt-animation-style1.active img,
+	.pt-animation-style2.active img,
+	.pt-animation-style3.active img,
+	.pt-animation-style4.active img,
+	.pt-animation-style5.active img,
+	.pt-animation-style6.active img,
+	.pt-animation-style7.active img {
+		transform: scale(1) translate(0px, 0px);
+	}
+
+	.pt-animation-style1 {
+		clip-path: polygon(0% 0%, 0% 0%, 0% 100%, 0% 100%);
+	}
+
+	.pt-animation-style1 img {
+		transform: scale(1.5) translate(-100px, 0px);
+	}
+
+	.pt-animation-style2 {
+		clip-path: polygon(100% 0%, 100% 0%, 100% 100%, 100% 100%);
+	}
+
+	.pt-animation-style2 img {
+		transform: scale(1.5) translate(100px, 0px);
+	}
+
+	.pt-animation-style3 {
+		clip-path: polygon(0% 100%, 100% 100%, 100% 100%, 0 100%);
+	}
+
+	.pt-animation-style3 img {
+		transform: scale(1.5) translate(0, 100px);
+	}
+
+	.pt-animation-style4 {
+		clip-path: polygon(0 0, 100% 0, 100% 0, 0 0);
+	}
+
+	.pt-animation-style4 img {
+		transform: scale(1.5) translate(0, -100px);
+	}
+
+	.pt-animation-style5 {
+		clip-path: inset(0 15%);
+		transform: translate3d(0, 150px, 0);
+	}
+
+	.pt-animation-style5.active {
+		clip-path: inset(0 0);
+		transform: translate3d(0, 0, 0);
+	}
+
+	.pt-animation-style5 img {
+		transform: scale(1.5) translate(0, -10%);
+	}
+
+	.pt-animation-style6 {
+		clip-path: circle(15% at 50% 50%);
+	}
+
+	.pt-animation-style6.active {
+		clip-path: circle(100% at 50% 50%);
+	}
+
+	.pt-animation-style6 img {
+		transform: scale(1.5) translate(0, 0);
+	}
+
+	.pt-animation-style7 img {
+		transform: scale(0.5) translate(0, 0);
+	}
+
+	.elementor-editor-active .elementor-widget-image {
+		clip-path: polygon(0% 0%, 100% 0%, 100% 100%, 0% 100%);
+	}
+
+	.elementor-editor-active .elementor-widget-image img {
+		transform: scale(1) translate(0px, 0px);
+	}
+}

@@ -1,0 +1,61 @@
+.mednex-testimonial-style-1 .mednex-testimonial-header {
+	margin-bottom: 32px;
+}
+.mednex-testimonial-style-1 .mednex-testimonial-eyebrow {
+	display: block;
+	font-weight: 700;
+	text-transform: uppercase;
+	margin-bottom: 8px;
+	color: var(--mednex-color-body);
+}
+.mednex-testimonial-style-1 .mednex-testimonial-heading {
+	margin: 0;
+}
+.mednex-testimonial-style-1 .swiper-slide {
+	height: auto;
+	display: flex;
+}
+.mednex-testimonial-style-1 .testimonials-grid {
+	display: grid;
+	grid-template-columns: repeat(var(--mednex-columns, 3), 1fr);
+	gap: 24px;
+}
+.mednex-testimonial-style-1 .testimonial-grid-item {
+	display: flex;
+}
+.mednex-testimonial-style-1 .mednex-testimonial-card {
+	display: flex;
+	flex-direction: column;
+	gap: 16px;
+	width: 100%;
+	padding: 32px;
+	background-color: var(--mednex-color-white);
+	border-radius: 16px;
+	box-shadow: 0 10px 40px rgba(var(--mednex-color-dark-rgb), 0.08);
+}
+.mednex-testimonial-style-1 .mednex-testimonial-content {
+	font-size: 1.05em;
+	line-height: 1.7;
+	color: var(--mednex-color-heading);
+}
+.mednex-testimonial-style-1 .mednex-testimonial-person {
+	margin-top: auto;
+}
+.mednex-testimonial-style-1 .mednex-testimonial-source {
+	font-size: 0.9em;
+	color: var(--mednex-color-heading);
+	text-decoration: underline;
+}
+.mednex-testimonial-style-1 .mednex-testimonial-source:hover {
+	color: var(--mednex-color-link-hover);
+}
+@media (max-width: 1024px) {
+	.mednex-testimonial-style-1 .testimonials-grid {
+		grid-template-columns: repeat(var(--mednex-columns-tablet, 2), 1fr);
+	}
+}
+@media (max-width: 767px) {
+	.mednex-testimonial-style-1 .testimonials-grid {
+		grid-template-columns: repeat(var(--mednex-columns-mobile, 1), 1fr);
+	}
+}

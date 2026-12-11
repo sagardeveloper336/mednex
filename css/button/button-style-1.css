@@ -1,0 +1,101 @@
+.mednex-btn-style-1 .mednex-btn-text::before,
+.mednex-btn-style-1 .mednex-btn-text span {
+	transition: all 0.3s;
+}
+.mednex-btn-style-1 {
+    font-size: 18px;
+    line-height: 18px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 5px;
+    padding: 20px 30px;
+    font-family: var(--mednex-font-heading);
+	color: var(--mednex-color-dark);
+    font-weight: 600;
+    color: var(--mednex-color-dark);
+    background-color: var(--mednex-color-global);
+    border-radius: 10px;
+    text-decoration: none;
+    cursor: pointer;
+    transition: color 0.3s ease-in-out, background-color 0.3s ease-in-out;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+.mednex-btn-style-1:hover {
+	color: var(--mednex-color-dark);
+	background-color: var(--mednex-color-white);
+}
+.mednex-btn-style-1.mednex-btn-justify {
+	display: flex;
+	width: 100%;
+}
+.mednex-btn-style-1 .mednex-btn-icon svg{
+	fill: currentColor;
+    height: 17px;
+    width: 17px;
+	transition: transform 0.3s ease-in-out;
+}
+.mednex-btn-style-1 .mednex-btn-icon {
+	position: relative;
+	display: inline-flex;
+	align-items: center;
+	overflow: hidden;
+}
+.mednex-btn-style-1 .mednex-btn-icon-before {
+	margin-right: 5px;
+}
+.mednex-btn-style-1 .mednex-btn-icon-after {
+	margin-left: 5px;
+}
+.mednex-btn-style-1 .mednex-btn-text-wrapper{
+	overflow: hidden;
+}
+.mednex-btn-style-1 .mednex-btn-text{
+    position: relative;
+    overflow: hidden;
+    transform: translate(0, 0%);
+    display: block;
+}
+.mednex-btn-style-1 .mednex-btn-text span {
+    display: block;
+}
+.mednex-btn-style-1:hover .mednex-btn-text span {
+    transform: translate(0, -110%);
+}
+.mednex-btn-style-1 .mednex-btn-text::before{
+	position: absolute;
+    content: attr(data-text);
+    bottom: 0;
+    left: 0;
+    transform: translate(0, 110%);
+}
+.mednex-btn-style-1:hover .mednex-btn-text::before {
+    transform: translate(0, 0%);
+}
+
+/* icon move */
+.mednex-btn-style-1 .mednex-btn-icon::before {
+    content: "\e805";
+    font-family: "pt-base-icon";
+    position: absolute;
+    font-size: 16px;
+    line-height: 16px;
+    font-weight: 400;
+    transform: translate(-110%, 0%);
+    display: block;
+	transition: transform 0.3s ease-in-out;
+}
+.mednex-btn-style-1:hover .mednex-btn-icon::before {
+	transform: translate(0%, 0%);
+}
+.mednex-btn-style-1 .mednex-btn-icon i,
+.mednex-btn-style-1 .mednex-btn-icon svg{
+	transform: translate(0%, 0%);
+    line-height: 100%;
+    padding-top: 2px;
+}
+.mednex-btn-style-1:hover .mednex-btn-icon i,
+.mednex-btn-style-1:hover .mednex-btn-icon svg{
+    transform: translate(110%, 0%);
+}

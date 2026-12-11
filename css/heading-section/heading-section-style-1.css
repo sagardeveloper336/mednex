@@ -1,0 +1,25 @@
+/*
+ * Heading Section — Style 1.
+ * Loaded only when this style is selected on the widget.
+ */
+
+.mednex-heading-section-style-1 .mednex-heading-section-subheading {
+	display: block;
+	font-size: 0.85em;
+	font-weight: 600;
+	letter-spacing: 0.08em;
+	text-transform: uppercase;
+	margin-bottom: 8px;
+	color: var(--mednex-color-global);
+}
+
+.mednex-heading-section-style-1 .mednex-heading-section-heading {
+	margin: 0 0 12px 0;
+	color: var(--mednex-color-heading);
+}
+
+.mednex-heading-section-style-1 .mednex-heading-section-description {
+	margin: 0;
+	line-height: 1.7;
+	color: var(--mednex-color-body);
+}

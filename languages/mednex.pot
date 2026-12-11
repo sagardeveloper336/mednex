@@ -1,0 +1,3368 @@
+# Copyright (C) 2026 Prath Infotech
+# This file is distributed under the GNU General Public License v2 or later.
+msgid ""
+msgstr ""
+"Content-Transfer-Encoding: 8bit\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"MIME-Version: 1.0\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"POT-Creation-Date: 2026-12-11T10:51:42+00:00\n"
+"Project-Id-Version: Mednex 1.0.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/theme/mednex\n"
+"X-Domain: mednex\n"
+"X-Generator: WP-CLI 3.0.1\n"
+
+#. Theme Name of the theme
+#: style.css:2
+msgid "Mednex"
+msgstr ""
+
+#. Theme URI of the theme
+#: style.css:3
+msgid "https://prathinfotech.com/mednex/"
+msgstr ""
+
+#. Description of the theme
+#: style.css:6
+msgid "Mednex is a modern, conversion-focused WordPress theme for gyms, fitness studios, and personal trainers, built on Elementor with a dedicated widget library for services, trainers, pricing, and portfolios."
+msgstr ""
+
+#. Author of the theme
+#: style.css:4
+msgid "Prath Infotech"
+msgstr ""
+
+#. Author URI of the theme
+#: style.css:5
+msgid "https://prathinfotech.com/"
+msgstr ""
+
+#: 404.php:12
+#: inc/customizer-options.php:677
+msgid "Oops! That page can&rsquo;t be found."
+msgstr ""
+
+#: 404.php:13
+#: inc/customizer-options.php:683
+msgid "It looks like nothing was found at this location. Maybe try one of the links below or a search?"
+msgstr ""
+
+#: 404.php:35
+msgid "Back To Home Page"
+msgstr ""
+
+#. translators: 1: title.
+#: comments.php:35
+#, php-format
+msgid "One thought on &ldquo;%1$s&rdquo;"
+msgstr ""
+
+#. translators: 1: comment count number, 2: title.
+#: comments.php:41
+#, php-format
+msgctxt "comments title"
+msgid "%1$s thought on &ldquo;%2$s&rdquo;"
+msgid_plural "%1$s thoughts on &ldquo;%2$s&rdquo;"
+msgstr[0] ""
+msgstr[1] ""
+
+#: comments.php:68
+msgid "Comments are closed."
+msgstr ""
+
+#. translators: %s: CMS name, i.e. WordPress.
+#: footer.php:36
+#, php-format
+msgid "Proudly powered by %s"
+msgstr ""
+
+#. translators: 1: Theme name, 2: Theme author.
+#: footer.php:44
+#, php-format
+msgid "Theme: %1$s by %2$s."
+msgstr ""
+
+#: functions.php:57
+msgid "Primary"
+msgstr ""
+
+#: functions.php:140
+msgid "Sidebar"
+msgstr ""
+
+#: functions.php:142
+msgid "Add widgets here."
+msgstr ""
+
+#: functions.php:153
+msgid "Portfolio Sidebar"
+msgstr ""
+
+#: functions.php:155
+msgid "Add widgets here to appear on Portfolio archive and single pages."
+msgstr ""
+
+#: functions.php:164
+msgid "Service Sidebar"
+msgstr ""
+
+#: functions.php:166
+msgid "Add widgets here to appear on Service archive and single pages."
+msgstr ""
+
+#: functions.php:175
+msgid "Team Member Sidebar"
+msgstr ""
+
+#: functions.php:177
+msgid "Add widgets here to appear on Team Member archive and single pages."
+msgstr ""
+
+#: functions.php:186
+msgid "Team Group Sidebar"
+msgstr ""
+
+#: functions.php:188
+msgid "Add widgets here to appear on the Team Group taxonomy archive."
+msgstr ""
+
+#: functions.php:197
+msgid "Blog Sidebar"
+msgstr ""
+
+#: functions.php:199
+msgid "Add widgets here to appear on the blog listing and single posts."
+msgstr ""
+
+#: functions.php:208
+msgid "Page Sidebar"
+msgstr ""
+
+#: functions.php:210
+msgid "Add widgets here to appear on pages using the default page template."
+msgstr ""
+
+#: functions.php:219
+msgid "Search Results Sidebar"
+msgstr ""
+
+#: functions.php:221
+msgid "Add widgets here to appear on search results pages."
+msgstr ""
+
+#: functions.php:265
+#: inc/elementor/header-footer/search-element.php:26
+msgid "Search"
+msgstr ""
+
+#: functions.php:268
+msgid "Recent Posts"
+msgstr ""
+
+#: functions.php:273
+msgid "Recent Comments"
+msgstr ""
+
+#: header.php:26
+msgid "Skip to content"
+msgstr ""
+
+#: inc/callbacks.php:17
+#: inc/callbacks.php:18
+msgid "Mednex Options"
+msgstr ""
+
+#: inc/customizer-options.php:18
+msgid "General"
+msgstr ""
+
+#: inc/customizer-options.php:26
+msgid "Primary Color"
+msgstr ""
+
+#: inc/customizer-options.php:27
+msgid "Accent color used for buttons, links, and highlights across the theme."
+msgstr ""
+
+#: inc/customizer-options.php:40
+msgid "Dark Color"
+msgstr ""
+
+#: inc/customizer-options.php:41
+msgid "Used for shadows and subtle borders across cards and sections."
+msgstr ""
+
+#: inc/customizer-options.php:54
+msgid "Light Color"
+msgstr ""
+
+#: inc/customizer-options.php:55
+msgid "Light background tint used on cards, borders, and widget dividers."
+msgstr ""
+
+#: inc/customizer-options.php:68
+msgid "White Color"
+msgstr ""
+
+#: inc/customizer-options.php:69
+msgid "Base white used for cards and the page background."
+msgstr ""
+
+#: inc/customizer-options.php:82
+msgid "Body Text Color"
+msgstr ""
+
+#: inc/customizer-options.php:83
+msgid "Default color for paragraph and body text."
+msgstr ""
+
+#: inc/customizer-options.php:96
+#: inc/elementor/widgets/bmi-calculator.php:396
+msgid "Heading Color"
+msgstr ""
+
+#: inc/customizer-options.php:97
+msgid "Default color for headings and link text."
+msgstr ""
+
+#: inc/customizer-options.php:110
+#: inc/elementor/widgets/service.php:505
+msgid "Link Hover Color"
+msgstr ""
+
+#: inc/customizer-options.php:111
+msgid "Color links fade to on hover/focus."
+msgstr ""
+
+#: inc/customizer-options.php:125
+msgid "Body Background Color"
+msgstr ""
+
+#: inc/customizer-options.php:126
+msgid "The default page background color, independent of White Color (used separately on cards/buttons)."
+msgstr ""
+
+#: inc/customizer-options.php:142
+#: inc/elementor/header-footer/navigation-element.php:99
+msgid "Typography"
+msgstr ""
+
+#: inc/customizer-options.php:150
+msgid "Global (Body) Typography"
+msgstr ""
+
+#: inc/customizer-options.php:171
+msgid "H1 Typography"
+msgstr ""
+
+#: inc/customizer-options.php:192
+msgid "H2 Typography"
+msgstr ""
+
+#: inc/customizer-options.php:213
+msgid "H3 Typography"
+msgstr ""
+
+#: inc/customizer-options.php:234
+msgid "H4 Typography"
+msgstr ""
+
+#: inc/customizer-options.php:255
+msgid "H5 Typography"
+msgstr ""
+
+#: inc/customizer-options.php:276
+msgid "H6 Typography"
+msgstr ""
+
+#: inc/customizer-options.php:297
+msgid "Widget Title Typography"
+msgstr ""
+
+#: inc/customizer-options.php:322
+msgid "Section Eyebrow Typography"
+msgstr ""
+
+#: inc/customizer-options.php:323
+msgid "The small label above section headings on the Services, Team, and Blog widgets."
+msgstr ""
+
+#: inc/customizer-options.php:344
+msgid "Section Heading Typography"
+msgstr ""
+
+#: inc/customizer-options.php:345
+msgid "The main heading on the Services, Team, and Blog widgets."
+msgstr ""
+
+#: inc/customizer-options.php:366
+msgid "Section Description Typography"
+msgstr ""
+
+#: inc/customizer-options.php:367
+msgid "The description text under the heading on the Services, Team, and Blog widgets."
+msgstr ""
+
+#: inc/customizer-options.php:392
+msgid "CSS/JS Code"
+msgstr ""
+
+#: inc/customizer-options.php:400
+msgid "Tracking Code"
+msgstr ""
+
+#: inc/customizer-options.php:401
+msgid "Added to the HEAD element on every page (e.g. Google Analytics/Tag Manager)."
+msgstr ""
+
+#: inc/customizer-options.php:407
+msgid "Custom CSS Code"
+msgstr ""
+
+#: inc/customizer-options.php:408
+msgid "Add your own CSS here; it is output inside a <style> tag on every page."
+msgstr ""
+
+#: inc/customizer-options.php:414
+msgid "Custom JS Code"
+msgstr ""
+
+#: inc/customizer-options.php:415
+msgid "Add your own JavaScript here; it is output inside a <script> tag on every page."
+msgstr ""
+
+#: inc/customizer-options.php:425
+msgid "Portfolio Options"
+msgstr ""
+
+#: inc/customizer-options.php:433
+msgid "Portfolio Section Title"
+msgstr ""
+
+#: inc/customizer-options.php:434
+#: inc/customizer-options.php:440
+msgid "Portfolio"
+msgstr ""
+
+#: inc/customizer-options.php:439
+msgid "Portfolio Section Title (Singular)"
+msgstr ""
+
+#: inc/customizer-options.php:445
+msgid "Portfolio Section URL Slug"
+msgstr ""
+
+#: inc/customizer-options.php:446
+#: inc/customizer-options.php:465
+#: inc/customizer-options.php:496
+#: inc/customizer-options.php:515
+#: inc/customizer-options.php:546
+#: inc/customizer-options.php:565
+msgid "After changing this, go to Settings > Permalinks and save once to refresh the URLs."
+msgstr ""
+
+#: inc/customizer-options.php:452
+msgid "Portfolio Category Title"
+msgstr ""
+
+#: inc/customizer-options.php:453
+msgid "Portfolio Categories"
+msgstr ""
+
+#: inc/customizer-options.php:458
+msgid "Portfolio Category Title (Singular)"
+msgstr ""
+
+#: inc/customizer-options.php:459
+msgid "Portfolio Category"
+msgstr ""
+
+#: inc/customizer-options.php:464
+msgid "Portfolio Category URL Slug"
+msgstr ""
+
+#: inc/customizer-options.php:475
+msgid "Service Options"
+msgstr ""
+
+#: inc/customizer-options.php:483
+msgid "Service Section Title"
+msgstr ""
+
+#: inc/customizer-options.php:484
+#: inc/customizer-options.php:490
+msgid "Service"
+msgstr ""
+
+#: inc/customizer-options.php:489
+msgid "Service Section Title (Singular)"
+msgstr ""
+
+#: inc/customizer-options.php:495
+msgid "Service Section URL Slug"
+msgstr ""
+
+#: inc/customizer-options.php:502
+msgid "Service Category Title"
+msgstr ""
+
+#: inc/customizer-options.php:503
+msgid "Service Categories"
+msgstr ""
+
+#: inc/customizer-options.php:508
+msgid "Service Category Title (Singular)"
+msgstr ""
+
+#: inc/customizer-options.php:509
+msgid "Service Category"
+msgstr ""
+
+#: inc/customizer-options.php:514
+msgid "Service Category URL Slug"
+msgstr ""
+
+#: inc/customizer-options.php:525
+msgid "Team Options"
+msgstr ""
+
+#: inc/customizer-options.php:533
+msgid "Team Section Title"
+msgstr ""
+
+#: inc/customizer-options.php:534
+#: inc/elementor/widgets/team.php:224
+msgid "Team Members"
+msgstr ""
+
+#: inc/customizer-options.php:539
+msgid "Team Section Title (Singular)"
+msgstr ""
+
+#: inc/customizer-options.php:540
+msgid "Team Member"
+msgstr ""
+
+#: inc/customizer-options.php:545
+msgid "Team Section URL Slug"
+msgstr ""
+
+#: inc/customizer-options.php:552
+msgid "Team Group Title"
+msgstr ""
+
+#: inc/customizer-options.php:553
+msgid "Team Groups"
+msgstr ""
+
+#: inc/customizer-options.php:558
+msgid "Team Group Title (Singular)"
+msgstr ""
+
+#: inc/customizer-options.php:559
+msgid "Team Group"
+msgstr ""
+
+#: inc/customizer-options.php:564
+msgid "Team Group URL Slug"
+msgstr ""
+
+#: inc/customizer-options.php:575
+msgid "Sidebar Option"
+msgstr ""
+
+#: inc/customizer-options.php:583
+msgid "Blog Sidebar Layout"
+msgstr ""
+
+#: inc/customizer-options.php:584
+msgid "Applies to the blog listing and single posts."
+msgstr ""
+
+#: inc/customizer-options.php:587
+#: inc/customizer-options.php:599
+#: inc/customizer-options.php:611
+#: inc/customizer-options.php:623
+msgid "No Sidebar"
+msgstr ""
+
+#: inc/customizer-options.php:588
+#: inc/customizer-options.php:600
+#: inc/customizer-options.php:612
+#: inc/customizer-options.php:624
+msgid "Left Sidebar"
+msgstr ""
+
+#: inc/customizer-options.php:589
+#: inc/customizer-options.php:601
+#: inc/customizer-options.php:613
+#: inc/customizer-options.php:625
+msgid "Right Sidebar"
+msgstr ""
+
+#: inc/customizer-options.php:595
+msgid "Portfolio Sidebar Layout"
+msgstr ""
+
+#: inc/customizer-options.php:596
+msgid "Applies to the Portfolio archive and single pages."
+msgstr ""
+
+#: inc/customizer-options.php:607
+msgid "Service Sidebar Layout"
+msgstr ""
+
+#: inc/customizer-options.php:608
+msgid "Applies to the Service archive and single pages."
+msgstr ""
+
+#: inc/customizer-options.php:619
+msgid "Team Sidebar Layout"
+msgstr ""
+
+#: inc/customizer-options.php:620
+msgid "Applies to Team Member archive/single pages and the Team Group taxonomy archive."
+msgstr ""
+
+#: inc/customizer-options.php:636
+msgid "Login Page"
+msgstr ""
+
+#: inc/customizer-options.php:644
+msgid "Login Page Logo"
+msgstr ""
+
+#: inc/customizer-options.php:645
+msgid "Replaces the WordPress logo above the login form. Leave empty to use the site logo (Customize > Site Identity), or the default WordPress logo if that is empty too."
+msgstr ""
+
+#: inc/customizer-options.php:651
+msgid "Login Page Background Color"
+msgstr ""
+
+#: inc/customizer-options.php:652
+msgid "Shown on its own, or behind the Background Image if one is set below."
+msgstr ""
+
+#: inc/customizer-options.php:658
+msgid "Login Page Background Image"
+msgstr ""
+
+#: inc/customizer-options.php:659
+msgid "Covers the full login page background. Leave empty to use just the background color above."
+msgstr ""
+
+#: inc/customizer-options.php:668
+msgid "404 Page"
+msgstr ""
+
+#: inc/customizer-options.php:676
+msgid "404 Heading"
+msgstr ""
+
+#: inc/customizer-options.php:682
+msgid "404 Text"
+msgstr ""
+
+#: inc/customizer-options.php:688
+msgid "Show Search Form"
+msgstr ""
+
+#: inc/customizer-options.php:691
+msgid "Yes"
+msgstr ""
+
+#: inc/customizer-options.php:692
+msgid "No"
+msgstr ""
+
+#: inc/customizer-options.php:698
+msgid "404 Page Background Color"
+msgstr ""
+
+#: inc/customizer-options.php:711
+msgid "404 Page Background Image"
+msgstr ""
+
+#: inc/customizer-options.php:712
+msgid "Covers the full 404 page background. Leave empty to use just the background color above."
+msgstr ""
+
+#: inc/customizer.php:49
+msgid "Post Types (Portfolio, Service, Team)"
+msgstr ""
+
+#: inc/customizer.php:50
+msgid "Enable or disable the custom post types added by PT Theme Core. After changing these, go to Settings > Permalinks and click Save to refresh the URLs."
+msgstr ""
+
+#: inc/customizer.php:56
+msgid "Disable Portfolio"
+msgstr ""
+
+#: inc/customizer.php:57
+msgid "Disable Service"
+msgstr ""
+
+#: inc/customizer.php:58
+msgid "Disable Team Member"
+msgstr ""
+
+#: inc/elementor-core.php:388
+msgid "mednex Special Icons"
+msgstr ""
+
+#: inc/elementor-core.php:412
+msgid "Mednex Image Animation Options"
+msgstr ""
+
+#: inc/elementor-core.php:420
+#: inc/elementor/widgets/scroll-text-animation.php:104
+msgid "Animation Style"
+msgstr ""
+
+#: inc/elementor-core.php:421
+msgid "Select Image Animation Style"
+msgstr ""
+
+#: inc/elementor-core.php:426
+msgid "Animation Style1"
+msgstr ""
+
+#: inc/elementor-core.php:427
+msgid "Animation Style2"
+msgstr ""
+
+#: inc/elementor-core.php:428
+msgid "Animation Style3"
+msgstr ""
+
+#: inc/elementor-core.php:429
+msgid "Animation Style4"
+msgstr ""
+
+#: inc/elementor-core.php:430
+msgid "Animation Style5"
+msgstr ""
+
+#: inc/elementor-core.php:431
+msgid "Animation Style6"
+msgstr ""
+
+#: inc/elementor-core.php:432
+msgid "Animation ZoomIn"
+msgstr ""
+
+#: inc/elementor-core.php:433
+#: inc/elementor-core.php:466
+#: inc/elementor/widgets/info-box.php:121
+#: inc/elementor/widgets/spinner.php:181
+msgid "None"
+msgstr ""
+
+#: inc/elementor-core.php:459
+msgid "Sticky"
+msgstr ""
+
+#: inc/elementor-core.php:460
+msgid "Make this container sticky using Theia Sticky Sidebar."
+msgstr ""
+
+#: inc/elementor-core.php:467
+msgid "Sticky Column"
+msgstr ""
+
+#: inc/elementor-core.php:468
+msgid "Sticky Sidebar"
+msgstr ""
+
+#: inc/elementor/class-elementor-loader.php:91
+msgid "Mednex Special Elements"
+msgstr ""
+
+#: inc/elementor/class-elementor-loader.php:95
+msgid "Mednex Header/Footer"
+msgstr ""
+
+#. translators: 1: Theme name, 2: Elementor.
+#: inc/elementor/class-elementor-loader.php:213
+#, php-format
+msgid "\"%1$s\" requires \"%2$s\" to be installed and activated for its custom widgets to be available."
+msgstr ""
+
+#: inc/elementor/class-elementor-loader.php:215
+#: inc/elementor/class-elementor-loader.php:233
+msgid "Elementor"
+msgstr ""
+
+#. translators: 1: Theme name, 2: Elementor, 3: Required Elementor version.
+#: inc/elementor/class-elementor-loader.php:231
+#, php-format
+msgid "\"%1$s\" requires \"%2$s\" version %3$s or greater."
+msgstr ""
+
+#: inc/elementor/header-footer-misuse-notice.php:92
+msgid "This page/post uses a Logo, Navigation, or Mobile Menu widget directly in its own content. The site header already renders these on every page via your assigned Header/Sticky-Header/Mobile-Header template, so this will duplicate the header on the front end. Remove it here and keep it only inside that template."
+msgstr ""
+
+#: inc/elementor/header-footer/breadcrumb-element.php:17
+#: inc/elementor/header-footer/breadcrumb-element.php:49
+#: inc/elementor/header-footer/breadcrumb-element.php:115
+msgid "Breadcrumb"
+msgstr ""
+
+#: inc/elementor/header-footer/breadcrumb-element.php:27
+msgid "Built-in Trail"
+msgstr ""
+
+#: inc/elementor/header-footer/breadcrumb-element.php:30
+msgid "Yoast SEO Breadcrumb"
+msgstr ""
+
+#: inc/elementor/header-footer/breadcrumb-element.php:34
+msgid "All in One SEO Breadcrumb"
+msgstr ""
+
+#: inc/elementor/header-footer/breadcrumb-element.php:38
+msgid "Breadcrumb NavXT"
+msgstr ""
+
+#: inc/elementor/header-footer/breadcrumb-element.php:57
+msgid "Source"
+msgstr ""
+
+#: inc/elementor/header-footer/breadcrumb-element.php:67
+msgid "Home Label"
+msgstr ""
+
+#: inc/elementor/header-footer/breadcrumb-element.php:69
+#: inc/elementor/header-footer/breadcrumb-element.php:158
+#: inc/template-tags.php:271
+msgid "Home"
+msgstr ""
+
+#: inc/elementor/header-footer/breadcrumb-element.php:77
+#: inc/elementor/widgets/spinner.php:158
+msgid "Separator"
+msgstr ""
+
+#: inc/elementor/header-footer/breadcrumb-element.php:87
+#: inc/elementor/header-footer/navigation-element.php:62
+#: inc/elementor/header-footer/page-title-element.php:45
+#: inc/elementor/header-footer/search-element.php:34
+#: inc/elementor/widgets/blog.php:195
+#: inc/elementor/widgets/bmi-calculator.php:149
+#: inc/elementor/widgets/button.php:186
+#: inc/elementor/widgets/button.php:194
+#: inc/elementor/widgets/client-logo.php:159
+#: inc/elementor/widgets/heading-section.php:164
+#: inc/elementor/widgets/heading-section.php:172
+#: inc/elementor/widgets/info-box.php:317
+#: inc/elementor/widgets/portfolio.php:185
+#: inc/elementor/widgets/pricing-table.php:182
+#: inc/elementor/widgets/scroll-text-animation.php:168
+#: inc/elementor/widgets/service.php:213
+#: inc/elementor/widgets/static-box.php:198
+#: inc/elementor/widgets/team.php:195
+#: inc/elementor/widgets/testimonial.php:159
+#: inc/elementor/widgets/timeline.php:186
+msgid "Alignment"
+msgstr ""
+
+#: inc/elementor/header-footer/breadcrumb-element.php:91
+#: inc/elementor/header-footer/mobile-menu-element.php:71
+#: inc/elementor/header-footer/navigation-element.php:66
+#: inc/elementor/header-footer/page-title-element.php:49
+#: inc/elementor/header-footer/search-element.php:38
+#: inc/elementor/widgets/blog.php:199
+#: inc/elementor/widgets/bmi-calculator.php:153
+#: inc/elementor/widgets/button.php:198
+#: inc/elementor/widgets/client-logo.php:163
+#: inc/elementor/widgets/heading-section.php:176
+#: inc/elementor/widgets/info-box.php:321
+#: inc/elementor/widgets/portfolio.php:189
+#: inc/elementor/widgets/pricing-table.php:186
+#: inc/elementor/widgets/scroll-text-animation.php:172
+#: inc/elementor/widgets/service.php:217
+#: inc/elementor/widgets/static-box.php:202
+#: inc/elementor/widgets/team.php:199
+#: inc/elementor/widgets/testimonial.php:163
+#: inc/elementor/widgets/timeline.php:190
+msgid "Left"
+msgstr ""
+
+#: inc/elementor/header-footer/breadcrumb-element.php:95
+#: inc/elementor/header-footer/navigation-element.php:70
+#: inc/elementor/header-footer/page-title-element.php:53
+#: inc/elementor/header-footer/search-element.php:42
+#: inc/elementor/widgets/blog.php:203
+#: inc/elementor/widgets/bmi-calculator.php:157
+#: inc/elementor/widgets/button.php:202
+#: inc/elementor/widgets/client-logo.php:167
+#: inc/elementor/widgets/heading-section.php:180
+#: inc/elementor/widgets/info-box.php:325
+#: inc/elementor/widgets/portfolio.php:193
+#: inc/elementor/widgets/pricing-table.php:190
+#: inc/elementor/widgets/scroll-text-animation.php:176
+#: inc/elementor/widgets/service.php:221
+#: inc/elementor/widgets/static-box.php:206
+#: inc/elementor/widgets/team.php:203
+#: inc/elementor/widgets/testimonial.php:167
+#: inc/elementor/widgets/timeline.php:194
+msgid "Center"
+msgstr ""
+
+#: inc/elementor/header-footer/breadcrumb-element.php:99
+#: inc/elementor/header-footer/mobile-menu-element.php:70
+#: inc/elementor/header-footer/navigation-element.php:74
+#: inc/elementor/header-footer/page-title-element.php:57
+#: inc/elementor/header-footer/search-element.php:46
+#: inc/elementor/widgets/blog.php:207
+#: inc/elementor/widgets/bmi-calculator.php:161
+#: inc/elementor/widgets/button.php:206
+#: inc/elementor/widgets/client-logo.php:171
+#: inc/elementor/widgets/heading-section.php:184
+#: inc/elementor/widgets/info-box.php:329
+#: inc/elementor/widgets/portfolio.php:197
+#: inc/elementor/widgets/pricing-table.php:194
+#: inc/elementor/widgets/scroll-text-animation.php:180
+#: inc/elementor/widgets/service.php:225
+#: inc/elementor/widgets/static-box.php:210
+#: inc/elementor/widgets/team.php:207
+#: inc/elementor/widgets/testimonial.php:171
+#: inc/elementor/widgets/timeline.php:198
+msgid "Right"
+msgstr ""
+
+#: inc/elementor/header-footer/breadcrumb-element.php:131
+#: inc/elementor/header-footer/navigation-element.php:107
+#: inc/elementor/widgets/service.php:493
+msgid "Link Color"
+msgstr ""
+
+#: inc/elementor/header-footer/breadcrumb-element.php:142
+msgid "Current Page Color"
+msgstr ""
+
+#: inc/elementor/header-footer/cart-icon-element.php:16
+#: inc/elementor/header-footer/cart-icon-element.php:27
+msgid "Cart Icon"
+msgstr ""
+
+#: inc/elementor/header-footer/cart-icon-element.php:35
+msgid "Show Cart Total"
+msgstr ""
+
+#: inc/elementor/header-footer/cart-icon-element.php:47
+#: inc/elementor/header-footer/search-element.php:62
+#: inc/elementor/widgets/button.php:136
+#: inc/elementor/widgets/button.php:326
+#: inc/elementor/widgets/info-box.php:106
+#: inc/elementor/widgets/info-box.php:118
+#: inc/elementor/widgets/info-box.php:129
+#: inc/elementor/widgets/info-box.php:387
+#: inc/elementor/widgets/pricing-table.php:296
+#: inc/elementor/widgets/spinner.php:105
+#: inc/elementor/widgets/spinner.php:113
+#: inc/elementor/widgets/spinner.php:279
+#: inc/elementor/widgets/static-box.php:248
+#: inc/elementor/widgets/static-box.php:505
+msgid "Icon"
+msgstr ""
+
+#: inc/elementor/header-footer/cart-icon-element.php:55
+#: inc/elementor/header-footer/mobile-menu-element.php:111
+#: inc/elementor/header-footer/search-element.php:70
+#: inc/elementor/widgets/pricing-table.php:698
+msgid "Icon Color"
+msgstr ""
+
+#: inc/elementor/header-footer/cart-icon-element.php:69
+msgid "WooCommerce is not active."
+msgstr ""
+
+#: inc/elementor/header-footer/logo-element.php:13
+msgid "Site Logo"
+msgstr ""
+
+#: inc/elementor/header-footer/logo-element.php:37
+msgid "Logo"
+msgstr ""
+
+#: inc/elementor/header-footer/logo-element.php:45
+msgid "Logo Source"
+msgstr ""
+
+#: inc/elementor/header-footer/logo-element.php:49
+msgid "Site Identity Logo (Customizer)"
+msgstr ""
+
+#: inc/elementor/header-footer/logo-element.php:50
+msgid "Custom Image"
+msgstr ""
+
+#: inc/elementor/header-footer/logo-element.php:58
+#: inc/elementor/widgets/client-logo.php:207
+msgid "Logo Image"
+msgstr ""
+
+#: inc/elementor/header-footer/logo-element.php:70
+msgid "Width"
+msgstr ""
+
+#: inc/elementor/header-footer/logo-element.php:96
+msgid "Link to Homepage"
+msgstr ""
+
+#: inc/elementor/header-footer/logo-element.php:106
+#: inc/elementor/header-footer/page-title-element.php:93
+msgid "SEO"
+msgstr ""
+
+#: inc/elementor/header-footer/logo-element.php:115
+msgid "Wrapper Tag on Homepage"
+msgstr ""
+
+#: inc/elementor/header-footer/logo-element.php:116
+msgid "A page should only have one H1 — use a heading tag here and DIV/SPAN on inner pages."
+msgstr ""
+
+#: inc/elementor/header-footer/logo-element.php:126
+msgid "Wrapper Tag on Other Pages"
+msgstr ""
+
+#: inc/elementor/header-footer/mobile-menu-element.php:16
+#: inc/elementor/header-footer/mobile-menu-element.php:42
+msgid "Mobile Menu"
+msgstr ""
+
+#: inc/elementor/header-footer/mobile-menu-element.php:28
+#: inc/elementor/header-footer/navigation-element.php:24
+msgid "— Select a Menu —"
+msgstr ""
+
+#: inc/elementor/header-footer/mobile-menu-element.php:50
+#: inc/elementor/header-footer/navigation-element.php:46
+#: inc/elementor/header-footer/navigation-element.php:90
+msgid "Menu"
+msgstr ""
+
+#. translators: 1: opening <a> tag, 2: closing </a> tag.
+#: inc/elementor/header-footer/mobile-menu-element.php:53
+#: inc/elementor/header-footer/navigation-element.php:49
+#, php-format
+msgid "Manage menus under %1$sAppearance > Menus%2$s."
+msgstr ""
+
+#: inc/elementor/header-footer/mobile-menu-element.php:66
+msgid "Panel Slides In From"
+msgstr ""
+
+#: inc/elementor/header-footer/mobile-menu-element.php:80
+msgid "Show Search in Panel"
+msgstr ""
+
+#: inc/elementor/header-footer/mobile-menu-element.php:90
+msgid "Show Cart Icon in Panel"
+msgstr ""
+
+#: inc/elementor/header-footer/mobile-menu-element.php:91
+msgid "Only appears when WooCommerce is active."
+msgstr ""
+
+#: inc/elementor/header-footer/mobile-menu-element.php:103
+msgid "Toggle Button"
+msgstr ""
+
+#: inc/elementor/header-footer/mobile-menu-element.php:128
+#: inc/elementor/header-footer/navigation-element.php:160
+msgid "No menu assigned to this location yet."
+msgstr ""
+
+#: inc/elementor/header-footer/mobile-menu-element.php:139
+#: inc/elementor/header-footer/navigation-element.php:171
+msgid "Open menu"
+msgstr ""
+
+#: inc/elementor/header-footer/mobile-menu-element.php:151
+#: inc/elementor/header-footer/navigation-element.php:192
+msgid "Close menu"
+msgstr ""
+
+#. translators: %d: number of items in the cart.
+#: inc/elementor/header-footer/mobile-menu-element.php:175
+#, php-format
+msgid "Cart (%d)"
+msgstr ""
+
+#: inc/elementor/header-footer/navigation-element.php:13
+#: inc/elementor/header-footer/navigation-element.php:38
+msgid "Navigation Menu"
+msgstr ""
+
+#: inc/elementor/header-footer/navigation-element.php:118
+msgid "Hover / Active Color"
+msgstr ""
+
+#: inc/elementor/header-footer/navigation-element.php:131
+msgid "Dropdown Background"
+msgstr ""
+
+#: inc/elementor/header-footer/navigation-element.php:143
+msgid "Dropdown Link Color"
+msgstr ""
+
+#: inc/elementor/header-footer/page-title-element.php:13
+#: inc/elementor/header-footer/page-title-element.php:37
+msgid "Page Title"
+msgstr ""
+
+#: inc/elementor/header-footer/page-title-element.php:71
+msgid "Show Subtitle"
+msgstr ""
+
+#: inc/elementor/header-footer/page-title-element.php:72
+msgid "e.g. the post type label on single posts/CPTs."
+msgstr ""
+
+#: inc/elementor/header-footer/page-title-element.php:82
+msgid "Show Subtitle Before Title"
+msgstr ""
+
+#: inc/elementor/header-footer/page-title-element.php:102
+msgid "Title HTML Tag"
+msgstr ""
+
+#: inc/elementor/header-footer/page-title-element.php:112
+msgid "Subtitle HTML Tag"
+msgstr ""
+
+#: inc/elementor/header-footer/page-title-element.php:125
+#: inc/elementor/widgets/blog.php:260
+#: inc/elementor/widgets/counter.php:124
+#: inc/elementor/widgets/counter.php:377
+#: inc/elementor/widgets/info-box.php:175
+#: inc/elementor/widgets/info-box.php:464
+#: inc/elementor/widgets/portfolio.php:250
+#: inc/elementor/widgets/service.php:278
+#: inc/elementor/widgets/static-box.php:271
+#: inc/elementor/widgets/team.php:260
+#: inc/elementor/widgets/timeline.php:246
+msgid "Title"
+msgstr ""
+
+#: inc/elementor/header-footer/page-title-element.php:141
+#: inc/elementor/header-footer/page-title-element.php:171
+#: inc/elementor/widgets/button.php:335
+#: inc/elementor/widgets/counter.php:356
+#: inc/elementor/widgets/counter.php:386
+#: inc/elementor/widgets/counter.php:415
+#: inc/elementor/widgets/heading-section.php:254
+#: inc/elementor/widgets/heading-section.php:301
+#: inc/elementor/widgets/heading-section.php:348
+#: inc/elementor/widgets/info-box.php:396
+#: inc/elementor/widgets/info-box.php:472
+#: inc/elementor/widgets/info-box.php:501
+#: inc/elementor/widgets/info-box.php:529
+#: inc/elementor/widgets/marquee.php:310
+#: inc/elementor/widgets/scroll-text-animation.php:257
+#: inc/elementor/widgets/spinner.php:288
+#: inc/elementor/widgets/spinner.php:339
+#: inc/elementor/widgets/static-box.php:513
+msgid "Color"
+msgstr ""
+
+#: inc/elementor/header-footer/page-title-element.php:154
+#: inc/elementor/widgets/info-box.php:197
+#: inc/elementor/widgets/info-box.php:492
+msgid "Subtitle"
+msgstr ""
+
+#: inc/elementor/header-footer/page-title-element.php:190
+msgid "Sample Page Title"
+msgstr ""
+
+#: inc/elementor/header-footer/page-title-element.php:191
+msgid "Sample Subtitle"
+msgstr ""
+
+#: inc/elementor/header-footer/search-element.php:13
+msgid "Search Toggle"
+msgstr ""
+
+#: inc/elementor/header-footer/search-element.php:81
+msgid "Icon Hover Color"
+msgstr ""
+
+#: inc/elementor/header-footer/search-element.php:97
+msgid "Open search"
+msgstr ""
+
+#: inc/elementor/header-footer/search-element.php:105
+msgid "Close search"
+msgstr ""
+
+#. translators: %d: number of stars out of 5.
+#: inc/elementor/helpers.php:66
+#, php-format
+msgid "%d out of 5 stars"
+msgstr ""
+
+#: inc/elementor/helpers.php:136
+#: inc/elementor/widgets/info-box.php:242
+#: template-parts/elementor/services/services-style-1.php:97
+msgid "Read More"
+msgstr ""
+
+#: inc/elementor/widgets/blog.php:13
+msgid "Post Carousel"
+msgstr ""
+
+#: inc/elementor/widgets/blog.php:73
+#: inc/elementor/widgets/client-logo.php:73
+#: inc/elementor/widgets/heading-section.php:71
+#: inc/elementor/widgets/info-box.php:76
+#: inc/elementor/widgets/marquee.php:76
+#: inc/elementor/widgets/portfolio.php:73
+#: inc/elementor/widgets/scroll-text-animation.php:87
+#: inc/elementor/widgets/service.php:91
+#: inc/elementor/widgets/spinner.php:76
+#: inc/elementor/widgets/team.php:73
+#: inc/elementor/widgets/testimonial.php:73
+msgid "Style 1"
+msgstr ""
+
+#: inc/elementor/widgets/blog.php:109
+#: inc/elementor/widgets/button.php:85
+#: inc/elementor/widgets/client-logo.php:83
+#: inc/elementor/widgets/counter.php:96
+#: inc/elementor/widgets/heading-section.php:80
+#: inc/elementor/widgets/info-box.php:86
+#: inc/elementor/widgets/marquee.php:85
+#: inc/elementor/widgets/portfolio.php:109
+#: inc/elementor/widgets/pricing-table.php:96
+#: inc/elementor/widgets/scroll-text-animation.php:96
+#: inc/elementor/widgets/service.php:127
+#: inc/elementor/widgets/spinner.php:85
+#: inc/elementor/widgets/static-box.php:112
+#: inc/elementor/widgets/team.php:109
+#: inc/elementor/widgets/testimonial.php:83
+#: inc/elementor/widgets/timeline.php:100
+msgid "Style"
+msgstr ""
+
+#: inc/elementor/widgets/blog.php:117
+#: inc/elementor/widgets/client-logo.php:91
+#: inc/elementor/widgets/portfolio.php:117
+#: inc/elementor/widgets/service.php:135
+#: inc/elementor/widgets/team.php:117
+#: inc/elementor/widgets/testimonial.php:91
+msgid "Card Style"
+msgstr ""
+
+#: inc/elementor/widgets/blog.php:129
+#: inc/elementor/widgets/blog.php:368
+#: inc/elementor/widgets/bmi-calculator.php:82
+#: inc/elementor/widgets/bmi-calculator.php:368
+#: inc/elementor/widgets/client-logo.php:103
+#: inc/elementor/widgets/client-logo.php:337
+#: inc/elementor/widgets/portfolio.php:129
+#: inc/elementor/widgets/portfolio.php:358
+#: inc/elementor/widgets/pricing-table.php:116
+#: inc/elementor/widgets/pricing-table.php:452
+#: inc/elementor/widgets/service.php:147
+#: inc/elementor/widgets/service.php:386
+#: inc/elementor/widgets/static-box.php:132
+#: inc/elementor/widgets/static-box.php:429
+#: inc/elementor/widgets/team.php:129
+#: inc/elementor/widgets/team.php:368
+#: inc/elementor/widgets/testimonial.php:103
+#: inc/elementor/widgets/testimonial.php:371
+#: inc/elementor/widgets/timeline.php:120
+#: inc/elementor/widgets/timeline.php:390
+msgid "Section Header"
+msgstr ""
+
+#: inc/elementor/widgets/blog.php:137
+#: inc/elementor/widgets/bmi-calculator.php:90
+#: inc/elementor/widgets/client-logo.php:111
+#: inc/elementor/widgets/portfolio.php:137
+#: inc/elementor/widgets/pricing-table.php:124
+#: inc/elementor/widgets/service.php:155
+#: inc/elementor/widgets/static-box.php:140
+#: inc/elementor/widgets/team.php:137
+#: inc/elementor/widgets/testimonial.php:111
+#: inc/elementor/widgets/timeline.php:128
+msgid "Show Section Header"
+msgstr ""
+
+#: inc/elementor/widgets/blog.php:147
+#: inc/elementor/widgets/bmi-calculator.php:100
+#: inc/elementor/widgets/client-logo.php:121
+#: inc/elementor/widgets/portfolio.php:147
+#: inc/elementor/widgets/pricing-table.php:134
+#: inc/elementor/widgets/service.php:165
+#: inc/elementor/widgets/static-box.php:150
+#: inc/elementor/widgets/team.php:147
+#: inc/elementor/widgets/testimonial.php:121
+#: inc/elementor/widgets/timeline.php:138
+msgid "Eyebrow Text"
+msgstr ""
+
+#: inc/elementor/widgets/blog.php:149
+msgid "Our Blog"
+msgstr ""
+
+#: inc/elementor/widgets/blog.php:156
+#: inc/elementor/widgets/bmi-calculator.php:109
+#: inc/elementor/widgets/client-logo.php:130
+#: inc/elementor/widgets/heading-section.php:120
+#: inc/elementor/widgets/portfolio.php:156
+#: inc/elementor/widgets/pricing-table.php:143
+#: inc/elementor/widgets/service.php:174
+#: inc/elementor/widgets/static-box.php:159
+#: inc/elementor/widgets/team.php:156
+#: inc/elementor/widgets/testimonial.php:130
+#: inc/elementor/widgets/timeline.php:147
+msgid "Heading Animation"
+msgstr ""
+
+#: inc/elementor/widgets/blog.php:157
+#: inc/elementor/widgets/bmi-calculator.php:110
+#: inc/elementor/widgets/client-logo.php:131
+#: inc/elementor/widgets/heading-section.php:121
+#: inc/elementor/widgets/portfolio.php:157
+#: inc/elementor/widgets/pricing-table.php:144
+#: inc/elementor/widgets/service.php:175
+#: inc/elementor/widgets/static-box.php:160
+#: inc/elementor/widgets/team.php:157
+#: inc/elementor/widgets/testimonial.php:131
+#: inc/elementor/widgets/timeline.php:148
+msgid "Select Heading Text Animation show style."
+msgstr ""
+
+#: inc/elementor/widgets/blog.php:161
+#: inc/elementor/widgets/bmi-calculator.php:114
+#: inc/elementor/widgets/client-logo.php:135
+#: inc/elementor/widgets/heading-section.php:125
+#: inc/elementor/widgets/portfolio.php:161
+#: inc/elementor/widgets/pricing-table.php:148
+#: inc/elementor/widgets/service.php:179
+#: inc/elementor/widgets/static-box.php:164
+#: inc/elementor/widgets/team.php:161
+#: inc/elementor/widgets/testimonial.php:135
+#: inc/elementor/widgets/timeline.php:152
+msgid "No animation"
+msgstr ""
+
+#: inc/elementor/widgets/blog.php:162
+#: inc/elementor/widgets/bmi-calculator.php:115
+#: inc/elementor/widgets/client-logo.php:136
+#: inc/elementor/widgets/heading-section.php:126
+#: inc/elementor/widgets/portfolio.php:162
+#: inc/elementor/widgets/pricing-table.php:149
+#: inc/elementor/widgets/service.php:180
+#: inc/elementor/widgets/static-box.php:165
+#: inc/elementor/widgets/team.php:162
+#: inc/elementor/widgets/testimonial.php:136
+#: inc/elementor/widgets/timeline.php:153
+msgid "Animation Style 1"
+msgstr ""
+
+#: inc/elementor/widgets/blog.php:163
+#: inc/elementor/widgets/bmi-calculator.php:116
+#: inc/elementor/widgets/client-logo.php:137
+#: inc/elementor/widgets/heading-section.php:127
+#: inc/elementor/widgets/portfolio.php:163
+#: inc/elementor/widgets/pricing-table.php:150
+#: inc/elementor/widgets/service.php:181
+#: inc/elementor/widgets/static-box.php:166
+#: inc/elementor/widgets/team.php:163
+#: inc/elementor/widgets/testimonial.php:137
+#: inc/elementor/widgets/timeline.php:154
+msgid "Animation Style 2"
+msgstr ""
+
+#: inc/elementor/widgets/blog.php:164
+#: inc/elementor/widgets/bmi-calculator.php:117
+#: inc/elementor/widgets/client-logo.php:138
+#: inc/elementor/widgets/heading-section.php:128
+#: inc/elementor/widgets/portfolio.php:164
+#: inc/elementor/widgets/pricing-table.php:151
+#: inc/elementor/widgets/service.php:182
+#: inc/elementor/widgets/static-box.php:167
+#: inc/elementor/widgets/team.php:164
+#: inc/elementor/widgets/testimonial.php:138
+#: inc/elementor/widgets/timeline.php:155
+msgid "Animation Style 3"
+msgstr ""
+
+#: inc/elementor/widgets/blog.php:165
+#: inc/elementor/widgets/bmi-calculator.php:118
+#: inc/elementor/widgets/client-logo.php:139
+#: inc/elementor/widgets/heading-section.php:129
+#: inc/elementor/widgets/portfolio.php:165
+#: inc/elementor/widgets/pricing-table.php:152
+#: inc/elementor/widgets/service.php:183
+#: inc/elementor/widgets/static-box.php:168
+#: inc/elementor/widgets/team.php:165
+#: inc/elementor/widgets/testimonial.php:139
+#: inc/elementor/widgets/timeline.php:156
+msgid "Animation Style 4"
+msgstr ""
+
+#: inc/elementor/widgets/blog.php:166
+#: inc/elementor/widgets/bmi-calculator.php:119
+#: inc/elementor/widgets/client-logo.php:140
+#: inc/elementor/widgets/heading-section.php:130
+#: inc/elementor/widgets/portfolio.php:166
+#: inc/elementor/widgets/pricing-table.php:153
+#: inc/elementor/widgets/service.php:184
+#: inc/elementor/widgets/static-box.php:169
+#: inc/elementor/widgets/team.php:166
+#: inc/elementor/widgets/testimonial.php:140
+#: inc/elementor/widgets/timeline.php:157
+msgid "On Scroll Color Change"
+msgstr ""
+
+#: inc/elementor/widgets/blog.php:175
+#: inc/elementor/widgets/bmi-calculator.php:129
+#: inc/elementor/widgets/client-logo.php:149
+#: inc/elementor/widgets/heading-section.php:139
+#: inc/elementor/widgets/heading-section.php:293
+#: inc/elementor/widgets/portfolio.php:175
+#: inc/elementor/widgets/pricing-table.php:162
+#: inc/elementor/widgets/service.php:193
+#: inc/elementor/widgets/static-box.php:178
+#: inc/elementor/widgets/team.php:175
+#: inc/elementor/widgets/testimonial.php:149
+#: inc/elementor/widgets/timeline.php:166
+msgid "Heading"
+msgstr ""
+
+#: inc/elementor/widgets/blog.php:177
+msgid "Latest News & Articles"
+msgstr ""
+
+#: inc/elementor/widgets/blog.php:185
+#: inc/elementor/widgets/bmi-calculator.php:139
+#: inc/elementor/widgets/counter.php:136
+#: inc/elementor/widgets/counter.php:405
+#: inc/elementor/widgets/heading-section.php:150
+#: inc/elementor/widgets/heading-section.php:340
+#: inc/elementor/widgets/info-box.php:208
+#: inc/elementor/widgets/info-box.php:520
+#: inc/elementor/widgets/pricing-table.php:172
+#: inc/elementor/widgets/service.php:203
+#: inc/elementor/widgets/static-box.php:188
+#: inc/elementor/widgets/static-box.php:283
+#: inc/elementor/widgets/team.php:185
+#: inc/elementor/widgets/timeline.php:176
+#: inc/elementor/widgets/timeline.php:256
+#: inc/meta-fields.php:403
+msgid "Description"
+msgstr ""
+
+#: inc/elementor/widgets/blog.php:187
+#: inc/elementor/widgets/bmi-calculator.php:141
+#: inc/elementor/widgets/heading-section.php:154
+#: inc/elementor/widgets/info-box.php:212
+#: inc/elementor/widgets/pricing-table.php:174
+#: inc/elementor/widgets/service.php:205
+#: inc/elementor/widgets/static-box.php:190
+#: inc/elementor/widgets/team.php:187
+#: inc/elementor/widgets/timeline.php:178
+msgid "Type your description here"
+msgstr ""
+
+#: inc/elementor/widgets/blog.php:224
+msgid "Posts"
+msgstr ""
+
+#: inc/elementor/widgets/blog.php:232
+#: inc/elementor/widgets/portfolio.php:222
+#: inc/elementor/widgets/service.php:250
+#: inc/elementor/widgets/team.php:232
+msgid "Number of Items"
+msgstr ""
+
+#: inc/elementor/widgets/blog.php:236
+msgid "Use -1 to show every published Post."
+msgstr ""
+
+#: inc/elementor/widgets/blog.php:243
+#: inc/elementor/widgets/portfolio.php:233
+#: inc/elementor/widgets/service.php:261
+msgid "Filter by Category"
+msgstr ""
+
+#: inc/elementor/widgets/blog.php:248
+msgid "Leave empty to show posts from every category."
+msgstr ""
+
+#: inc/elementor/widgets/blog.php:255
+#: inc/elementor/widgets/portfolio.php:245
+#: inc/elementor/widgets/service.php:273
+#: inc/elementor/widgets/team.php:255
+msgid "Order By"
+msgstr ""
+
+#: inc/elementor/widgets/blog.php:259
+#: inc/elementor/widgets/portfolio.php:249
+#: inc/elementor/widgets/service.php:277
+#: inc/elementor/widgets/team.php:259
+#: inc/meta-fields.php:562
+#: template-parts/content-pt-portfolio.php:53
+msgid "Date"
+msgstr ""
+
+#: inc/elementor/widgets/blog.php:261
+#: inc/elementor/widgets/portfolio.php:251
+#: inc/elementor/widgets/service.php:279
+#: inc/elementor/widgets/team.php:261
+msgid "Menu Order"
+msgstr ""
+
+#: inc/elementor/widgets/blog.php:262
+#: inc/elementor/widgets/portfolio.php:252
+#: inc/elementor/widgets/service.php:280
+#: inc/elementor/widgets/team.php:262
+msgid "Random"
+msgstr ""
+
+#: inc/elementor/widgets/blog.php:270
+#: inc/elementor/widgets/portfolio.php:260
+#: inc/elementor/widgets/service.php:288
+#: inc/elementor/widgets/team.php:270
+msgid "Order"
+msgstr ""
+
+#: inc/elementor/widgets/blog.php:274
+#: inc/elementor/widgets/portfolio.php:264
+#: inc/elementor/widgets/service.php:292
+#: inc/elementor/widgets/team.php:274
+msgid "Descending"
+msgstr ""
+
+#: inc/elementor/widgets/blog.php:275
+#: inc/elementor/widgets/portfolio.php:265
+#: inc/elementor/widgets/service.php:293
+#: inc/elementor/widgets/team.php:275
+msgid "Ascending"
+msgstr ""
+
+#: inc/elementor/widgets/blog.php:288
+#: inc/elementor/widgets/client-logo.php:255
+#: inc/elementor/widgets/portfolio.php:278
+#: inc/elementor/widgets/service.php:306
+#: inc/elementor/widgets/team.php:288
+#: inc/elementor/widgets/testimonial.php:291
+msgid "Slider Settings"
+msgstr ""
+
+#: inc/elementor/widgets/blog.php:295
+#: inc/elementor/widgets/client-logo.php:262
+#: inc/elementor/widgets/portfolio.php:285
+#: inc/elementor/widgets/pricing-table.php:395
+#: inc/elementor/widgets/service.php:313
+#: inc/elementor/widgets/static-box.php:323
+#: inc/elementor/widgets/static-box.php:331
+#: inc/elementor/widgets/team.php:295
+#: inc/elementor/widgets/testimonial.php:298
+#: inc/elementor/widgets/timeline.php:300
+msgid "Layout"
+msgstr ""
+
+#: inc/elementor/widgets/blog.php:299
+#: inc/elementor/widgets/client-logo.php:266
+#: inc/elementor/widgets/portfolio.php:289
+#: inc/elementor/widgets/service.php:317
+#: inc/elementor/widgets/static-box.php:335
+#: inc/elementor/widgets/team.php:299
+#: inc/elementor/widgets/testimonial.php:302
+msgid "Carousel"
+msgstr ""
+
+#: inc/elementor/widgets/blog.php:300
+#: inc/elementor/widgets/client-logo.php:267
+#: inc/elementor/widgets/portfolio.php:290
+#: inc/elementor/widgets/service.php:318
+#: inc/elementor/widgets/static-box.php:336
+#: inc/elementor/widgets/team.php:300
+#: inc/elementor/widgets/testimonial.php:303
+msgid "Grid"
+msgstr ""
+
+#: inc/elementor/widgets/blog.php:307
+#: inc/elementor/widgets/client-logo.php:274
+#: inc/elementor/widgets/portfolio.php:297
+#: inc/elementor/widgets/pricing-table.php:404
+#: inc/elementor/widgets/service.php:325
+#: inc/elementor/widgets/static-box.php:344
+#: inc/elementor/widgets/team.php:307
+#: inc/elementor/widgets/testimonial.php:310
+#: inc/elementor/widgets/timeline.php:309
+msgid "Columns"
+msgstr ""
+
+#: inc/elementor/widgets/blog.php:324
+#: inc/elementor/widgets/client-logo.php:293
+#: inc/elementor/widgets/portfolio.php:314
+#: inc/elementor/widgets/service.php:342
+#: inc/elementor/widgets/static-box.php:361
+#: inc/elementor/widgets/team.php:324
+#: inc/elementor/widgets/testimonial.php:327
+#: inc/elementor/widgets/timeline.php:326
+msgid "Loop"
+msgstr ""
+
+#: inc/elementor/widgets/blog.php:337
+#: inc/elementor/widgets/client-logo.php:306
+#: inc/elementor/widgets/portfolio.php:327
+#: inc/elementor/widgets/service.php:355
+#: inc/elementor/widgets/static-box.php:372
+#: inc/elementor/widgets/team.php:337
+#: inc/elementor/widgets/testimonial.php:340
+#: inc/elementor/widgets/timeline.php:336
+msgid "Autoplay"
+msgstr ""
+
+#: inc/elementor/widgets/blog.php:350
+#: inc/elementor/widgets/client-logo.php:319
+#: inc/elementor/widgets/portfolio.php:340
+#: inc/elementor/widgets/service.php:368
+#: inc/elementor/widgets/static-box.php:383
+#: inc/elementor/widgets/team.php:350
+#: inc/elementor/widgets/testimonial.php:353
+#: inc/elementor/widgets/timeline.php:346
+msgid "Autoplay Delay (ms)"
+msgstr ""
+
+#: inc/elementor/widgets/blog.php:377
+#: inc/elementor/widgets/client-logo.php:346
+#: inc/elementor/widgets/portfolio.php:367
+#: inc/elementor/widgets/service.php:395
+#: inc/elementor/widgets/team.php:377
+#: inc/elementor/widgets/testimonial.php:380
+msgid "Subheading Typography"
+msgstr ""
+
+#: inc/elementor/widgets/blog.php:386
+#: inc/elementor/widgets/bmi-calculator.php:409
+#: inc/elementor/widgets/client-logo.php:355
+#: inc/elementor/widgets/portfolio.php:376
+#: inc/elementor/widgets/pricing-table.php:470
+#: inc/elementor/widgets/service.php:404
+#: inc/elementor/widgets/static-box.php:447
+#: inc/elementor/widgets/team.php:386
+#: inc/elementor/widgets/testimonial.php:389
+#: inc/elementor/widgets/timeline.php:408
+msgid "Heading Typography"
+msgstr ""
+
+#: inc/elementor/widgets/blog.php:395
+#: inc/elementor/widgets/bmi-calculator.php:430
+#: inc/elementor/widgets/pricing-table.php:479
+#: inc/elementor/widgets/service.php:413
+#: inc/elementor/widgets/service.php:485
+#: inc/elementor/widgets/static-box.php:456
+#: inc/elementor/widgets/team.php:395
+#: inc/elementor/widgets/timeline.php:417
+msgid "Description Typography"
+msgstr ""
+
+#: inc/elementor/widgets/blog.php:405
+msgid "Post Card"
+msgstr ""
+
+#: inc/elementor/widgets/blog.php:413
+#: inc/elementor/widgets/portfolio.php:394
+msgid "Image Border Radius"
+msgstr ""
+
+#: inc/elementor/widgets/blog.php:431
+#: inc/elementor/widgets/portfolio.php:423
+#: inc/elementor/widgets/service.php:431
+msgid "Category Color"
+msgstr ""
+
+#: inc/elementor/widgets/blog.php:444
+#: inc/elementor/widgets/portfolio.php:436
+#: inc/elementor/widgets/service.php:443
+msgid "Category Typography"
+msgstr ""
+
+#: inc/elementor/widgets/blog.php:452
+msgid "Date Color"
+msgstr ""
+
+#: inc/elementor/widgets/blog.php:465
+msgid "Date Typography"
+msgstr ""
+
+#: inc/elementor/widgets/blog.php:473
+#: inc/elementor/widgets/portfolio.php:444
+#: inc/elementor/widgets/service.php:451
+#: inc/elementor/widgets/static-box.php:557
+#: inc/elementor/widgets/timeline.php:486
+msgid "Title Color"
+msgstr ""
+
+#: inc/elementor/widgets/blog.php:486
+#: inc/elementor/widgets/portfolio.php:457
+#: inc/elementor/widgets/service.php:464
+msgid "Title Typography"
+msgstr ""
+
+#: inc/elementor/widgets/blog.php:494
+msgid "Excerpt Color"
+msgstr ""
+
+#: inc/elementor/widgets/blog.php:507
+msgid "Excerpt Typography"
+msgstr ""
+
+#: inc/elementor/widgets/bmi-calculator.php:13
+msgid "BMI Calculator"
+msgstr ""
+
+#: inc/elementor/widgets/bmi-calculator.php:73
+msgid "Style 1 (Default)"
+msgstr ""
+
+#: inc/elementor/widgets/bmi-calculator.php:131
+msgid "Calculate Your BMI"
+msgstr ""
+
+#: inc/elementor/widgets/bmi-calculator.php:178
+msgid "Calculator"
+msgstr ""
+
+#: inc/elementor/widgets/bmi-calculator.php:186
+msgid "Default Unit System"
+msgstr ""
+
+#: inc/elementor/widgets/bmi-calculator.php:190
+msgid "Metric Units (kg / cm)"
+msgstr ""
+
+#: inc/elementor/widgets/bmi-calculator.php:191
+msgid "Imperial Units (lb / in)"
+msgstr ""
+
+#: inc/elementor/widgets/bmi-calculator.php:199
+msgid "Metric Option Label"
+msgstr ""
+
+#: inc/elementor/widgets/bmi-calculator.php:201
+msgid "Metric Units"
+msgstr ""
+
+#: inc/elementor/widgets/bmi-calculator.php:209
+msgid "Imperial Option Label"
+msgstr ""
+
+#: inc/elementor/widgets/bmi-calculator.php:211
+msgid "Imperial Units"
+msgstr ""
+
+#: inc/elementor/widgets/bmi-calculator.php:218
+msgid "Default Weight (kg)"
+msgstr ""
+
+#: inc/elementor/widgets/bmi-calculator.php:229
+msgid "Default Height (cm)"
+msgstr ""
+
+#: inc/elementor/widgets/bmi-calculator.php:239
+msgid "Default Weight (lb)"
+msgstr ""
+
+#: inc/elementor/widgets/bmi-calculator.php:250
+msgid "Default Height (ft)"
+msgstr ""
+
+#: inc/elementor/widgets/bmi-calculator.php:255
+msgid "Decimal feet, e.g. 5.6 = 5'7\"."
+msgstr ""
+
+#: inc/elementor/widgets/bmi-calculator.php:262
+#: inc/elementor/widgets/info-box.php:239
+#: inc/elementor/widgets/pricing-table.php:324
+msgid "Button Text"
+msgstr ""
+
+#: inc/elementor/widgets/bmi-calculator.php:264
+msgid "Calculate"
+msgstr ""
+
+#: inc/elementor/widgets/bmi-calculator.php:272
+msgid "Result Text"
+msgstr ""
+
+#: inc/elementor/widgets/bmi-calculator.php:274
+msgid "Your BMI is: {bmi} and weight status is: {status}"
+msgstr ""
+
+#: inc/elementor/widgets/bmi-calculator.php:275
+msgid "Use {bmi} and {status} as placeholders."
+msgstr ""
+
+#: inc/elementor/widgets/bmi-calculator.php:283
+msgid "Validation Error Text"
+msgstr ""
+
+#: inc/elementor/widgets/bmi-calculator.php:285
+msgid "Please enter a valid weight and height."
+msgstr ""
+
+#: inc/elementor/widgets/bmi-calculator.php:294
+msgid "Weight Status Labels"
+msgstr ""
+
+#: inc/elementor/widgets/bmi-calculator.php:302
+msgid "Underweight (BMI < 18.5)"
+msgstr ""
+
+#: inc/elementor/widgets/bmi-calculator.php:304
+msgid "Underweight"
+msgstr ""
+
+#: inc/elementor/widgets/bmi-calculator.php:311
+msgid "Normal (18.5 – 24.9)"
+msgstr ""
+
+#: inc/elementor/widgets/bmi-calculator.php:313
+#: inc/elementor/widgets/counter.php:85
+msgid "Normal"
+msgstr ""
+
+#: inc/elementor/widgets/bmi-calculator.php:320
+msgid "Overweight (25 – 29.9)"
+msgstr ""
+
+#: inc/elementor/widgets/bmi-calculator.php:322
+msgid "Overweight"
+msgstr ""
+
+#: inc/elementor/widgets/bmi-calculator.php:329
+msgid "Obese (BMI ≥ 30)"
+msgstr ""
+
+#: inc/elementor/widgets/bmi-calculator.php:331
+msgid "Obese"
+msgstr ""
+
+#: inc/elementor/widgets/bmi-calculator.php:340
+#: inc/elementor/widgets/counter.php:239
+#: inc/elementor/widgets/heading-section.php:200
+#: inc/elementor/widgets/info-box.php:265
+#: inc/elementor/widgets/marquee.php:224
+#: inc/elementor/widgets/pricing-table.php:424
+#: inc/elementor/widgets/static-box.php:401
+#: inc/elementor/widgets/timeline.php:361
+msgid "Tags for SEO"
+msgstr ""
+
+#: inc/elementor/widgets/bmi-calculator.php:348
+#: inc/elementor/widgets/counter.php:247
+#: inc/elementor/widgets/info-box.php:273
+#: inc/elementor/widgets/static-box.php:409
+msgid "Title Tag"
+msgstr ""
+
+#: inc/elementor/widgets/bmi-calculator.php:376
+msgid "Eyebrow Color"
+msgstr ""
+
+#: inc/elementor/widgets/bmi-calculator.php:388
+#: inc/elementor/widgets/pricing-table.php:461
+#: inc/elementor/widgets/static-box.php:438
+#: inc/elementor/widgets/timeline.php:399
+msgid "Eyebrow Typography"
+msgstr ""
+
+#: inc/elementor/widgets/bmi-calculator.php:417
+#: inc/elementor/widgets/pricing-table.php:633
+#: inc/elementor/widgets/service.php:472
+#: inc/elementor/widgets/static-box.php:576
+#: inc/elementor/widgets/timeline.php:506
+msgid "Description Color"
+msgstr ""
+
+#: inc/elementor/widgets/bmi-calculator.php:440
+msgid "Unit Selector"
+msgstr ""
+
+#: inc/elementor/widgets/bmi-calculator.php:448
+msgid "Label Color"
+msgstr ""
+
+#: inc/elementor/widgets/bmi-calculator.php:459
+msgid "Accent Color"
+msgstr ""
+
+#: inc/elementor/widgets/bmi-calculator.php:472
+msgid "Inputs"
+msgstr ""
+
+#: inc/elementor/widgets/bmi-calculator.php:480
+#: inc/elementor/widgets/bmi-calculator.php:523
+#: inc/elementor/widgets/button.php:246
+#: inc/elementor/widgets/info-box.php:343
+#: inc/elementor/widgets/info-box.php:407
+#: inc/elementor/widgets/info-box.php:570
+#: inc/elementor/widgets/pricing-table.php:497
+#: inc/elementor/widgets/pricing-table.php:559
+#: inc/elementor/widgets/pricing-table.php:739
+#: inc/elementor/widgets/spinner.php:246
+#: inc/elementor/widgets/spinner.php:299
+#: inc/elementor/widgets/static-box.php:474
+#: inc/elementor/widgets/static-box.php:524
+msgid "Background Color"
+msgstr ""
+
+#: inc/elementor/widgets/bmi-calculator.php:491
+#: inc/elementor/widgets/bmi-calculator.php:534
+#: inc/elementor/widgets/bmi-calculator.php:577
+#: inc/elementor/widgets/button.php:235
+#: inc/elementor/widgets/info-box.php:559
+#: inc/elementor/widgets/marquee.php:259
+#: inc/elementor/widgets/pricing-table.php:687
+#: inc/elementor/widgets/pricing-table.php:728
+msgid "Text Color"
+msgstr ""
+
+#: inc/elementor/widgets/bmi-calculator.php:502
+#: inc/elementor/widgets/pricing-table.php:508
+#: inc/elementor/widgets/pricing-table.php:570
+msgid "Border Color"
+msgstr ""
+
+#: inc/elementor/widgets/bmi-calculator.php:515
+#: inc/elementor/widgets/button.php:13
+#: inc/elementor/widgets/button.php:105
+#: inc/elementor/widgets/button.php:227
+#: inc/elementor/widgets/info-box.php:221
+#: inc/elementor/widgets/info-box.php:550
+#: inc/elementor/widgets/pricing-table.php:720
+msgid "Button"
+msgstr ""
+
+#: inc/elementor/widgets/bmi-calculator.php:545
+#: inc/elementor/widgets/button.php:269
+#: inc/elementor/widgets/info-box.php:593
+#: inc/elementor/widgets/pricing-table.php:762
+msgid "Hover Background Color"
+msgstr ""
+
+#: inc/elementor/widgets/bmi-calculator.php:556
+#: inc/elementor/widgets/button.php:257
+#: inc/elementor/widgets/info-box.php:581
+#: inc/elementor/widgets/pricing-table.php:750
+msgid "Hover Text Color"
+msgstr ""
+
+#: inc/elementor/widgets/bmi-calculator.php:569
+msgid "Result"
+msgstr ""
+
+#: inc/elementor/widgets/bmi-calculator.php:588
+msgid "Error Text Color"
+msgstr ""
+
+#: inc/elementor/widgets/button.php:76
+msgid "Style 1 (Pill)"
+msgstr ""
+
+#: inc/elementor/widgets/button.php:93
+msgid "Button Style"
+msgstr ""
+
+#: inc/elementor/widgets/button.php:113
+#: inc/elementor/widgets/info-box.php:120
+#: inc/elementor/widgets/info-box.php:154
+#: inc/elementor/widgets/scroll-text-animation.php:136
+#: inc/elementor/widgets/scroll-text-animation.php:296
+#: inc/elementor/widgets/spinner.php:135
+msgid "Text"
+msgstr ""
+
+#: inc/elementor/widgets/button.php:116
+msgid "Click Here"
+msgstr ""
+
+#: inc/elementor/widgets/button.php:117
+msgid "Enter button text"
+msgstr ""
+
+#: inc/elementor/widgets/button.php:125
+#: inc/elementor/widgets/client-logo.php:227
+#: inc/elementor/widgets/spinner.php:169
+#: inc/elementor/widgets/spinner.php:182
+#: inc/elementor/widgets/spinner.php:191
+msgid "Link"
+msgstr ""
+
+#: inc/elementor/widgets/button.php:128
+#: inc/elementor/widgets/client-logo.php:229
+#: inc/elementor/widgets/info-box.php:189
+#: inc/elementor/widgets/info-box.php:253
+#: inc/elementor/widgets/spinner.php:194
+msgid "https://your-link.com"
+msgstr ""
+
+#: inc/elementor/widgets/button.php:146
+msgid "Icon Position"
+msgstr ""
+
+#: inc/elementor/widgets/button.php:150
+msgid "Before Text"
+msgstr ""
+
+#: inc/elementor/widgets/button.php:151
+msgid "After Text"
+msgstr ""
+
+#: inc/elementor/widgets/button.php:160
+msgid "Icon Spacing"
+msgstr ""
+
+#: inc/elementor/widgets/button.php:210
+msgid "Justified"
+msgstr ""
+
+#: inc/elementor/widgets/button.php:289
+#: inc/elementor/widgets/info-box.php:355
+#: inc/elementor/widgets/info-box.php:613
+#: inc/elementor/widgets/pricing-table.php:519
+msgid "Padding"
+msgstr ""
+
+#: inc/elementor/widgets/button.php:302
+#: inc/elementor/widgets/info-box.php:367
+#: inc/elementor/widgets/info-box.php:625
+#: inc/elementor/widgets/pricing-table.php:531
+#: inc/elementor/widgets/pricing-table.php:782
+#: inc/elementor/widgets/static-box.php:485
+msgid "Border Radius"
+msgstr ""
+
+#: inc/elementor/widgets/button.php:346
+#: inc/elementor/widgets/counter.php:299
+#: inc/elementor/widgets/info-box.php:418
+#: inc/elementor/widgets/marquee.php:321
+#: inc/elementor/widgets/spinner.php:224
+#: inc/elementor/widgets/spinner.php:310
+msgid "Size"
+msgstr ""
+
+#: inc/elementor/widgets/client-logo.php:13
+msgid "Client Logo Carousel"
+msgstr ""
+
+#: inc/elementor/widgets/client-logo.php:74
+#: inc/elementor/widgets/testimonial.php:74
+msgid "Style 2"
+msgstr ""
+
+#: inc/elementor/widgets/client-logo.php:123
+msgid "Trusted By"
+msgstr ""
+
+#: inc/elementor/widgets/client-logo.php:151
+msgid "Our Clients & Partners"
+msgstr ""
+
+#: inc/elementor/widgets/client-logo.php:188
+msgid "Client Logos"
+msgstr ""
+
+#: inc/elementor/widgets/client-logo.php:198
+#: inc/elementor/widgets/client-logo.php:200
+#: inc/elementor/widgets/testimonial.php:198
+msgid "Client Name"
+msgstr ""
+
+#: inc/elementor/widgets/client-logo.php:219
+msgid "Hover Image"
+msgstr ""
+
+#: inc/elementor/widgets/client-logo.php:237
+#: inc/elementor/widgets/client-logo.php:365
+msgid "Logos"
+msgstr ""
+
+#: inc/elementor/widgets/client-logo.php:242
+msgid "Client One"
+msgstr ""
+
+#: inc/elementor/widgets/client-logo.php:243
+msgid "Client Two"
+msgstr ""
+
+#: inc/elementor/widgets/client-logo.php:244
+msgid "Client Three"
+msgstr ""
+
+#: inc/elementor/widgets/client-logo.php:245
+msgid "Client Four"
+msgstr ""
+
+#: inc/elementor/widgets/client-logo.php:373
+msgid "Grayscale (Colored on Hover)"
+msgstr ""
+
+#: inc/elementor/widgets/client-logo.php:383
+msgid "Logo Height"
+msgstr ""
+
+#: inc/elementor/widgets/client-logo.php:405
+msgid "Card Background Color"
+msgstr ""
+
+#: inc/elementor/widgets/client-logo.php:417
+msgid "Card Border Color"
+msgstr ""
+
+#: inc/elementor/widgets/client-logo.php:428
+msgid "Card Border Radius"
+msgstr ""
+
+#: inc/elementor/widgets/client-logo.php:446
+msgid "Card Padding"
+msgstr ""
+
+#: inc/elementor/widgets/counter.php:13
+msgid "Counter"
+msgstr ""
+
+#: inc/elementor/widgets/counter.php:73
+msgid "Style 1 (Circle)"
+msgstr ""
+
+#: inc/elementor/widgets/counter.php:74
+msgid "Style 2 (Simple)"
+msgstr ""
+
+#: inc/elementor/widgets/counter.php:86
+msgid "Superscript"
+msgstr ""
+
+#: inc/elementor/widgets/counter.php:87
+msgid "Subscript"
+msgstr ""
+
+#: inc/elementor/widgets/counter.php:104
+msgid "Counter Style"
+msgstr ""
+
+#: inc/elementor/widgets/counter.php:116
+#: inc/elementor/widgets/counter.php:340
+#: inc/elementor/widgets/heading-section.php:100
+#: inc/elementor/widgets/info-box.php:167
+#: inc/elementor/widgets/info-box.php:456
+#: inc/elementor/widgets/scroll-text-animation.php:116
+#: inc/elementor/widgets/static-box.php:549
+#: inc/elementor/widgets/timeline.php:459
+msgid "Content"
+msgstr ""
+
+#: inc/elementor/widgets/counter.php:127
+msgid "Satisfaction Rate"
+msgstr ""
+
+#: inc/elementor/widgets/counter.php:128
+#: inc/elementor/widgets/info-box.php:179
+msgid "Enter your title"
+msgstr ""
+
+#: inc/elementor/widgets/counter.php:139
+msgid "Experience seamless financial management with secure systems, intelligent."
+msgstr ""
+
+#: inc/elementor/widgets/counter.php:140
+msgid "Enter your description"
+msgstr ""
+
+#: inc/elementor/widgets/counter.php:148
+msgid "Count From"
+msgstr ""
+
+#: inc/elementor/widgets/counter.php:158
+msgid "Count To"
+msgstr ""
+
+#: inc/elementor/widgets/counter.php:167
+msgid "Animation Duration (ms)"
+msgstr ""
+
+#: inc/elementor/widgets/counter.php:173
+msgid "How long the count-up animation takes to run."
+msgstr ""
+
+#: inc/elementor/widgets/counter.php:180
+msgid "Circle Max Value"
+msgstr ""
+
+#: inc/elementor/widgets/counter.php:184
+msgid "\"Count To\" as a percentage of this value fills the circle. E.g. 80 out of 100 fills it 80%."
+msgstr ""
+
+#: inc/elementor/widgets/counter.php:192
+msgid "Prefix"
+msgstr ""
+
+#: inc/elementor/widgets/counter.php:196
+msgid "e.g. $"
+msgstr ""
+
+#: inc/elementor/widgets/counter.php:203
+msgid "Prefix Style"
+msgstr ""
+
+#: inc/elementor/widgets/counter.php:214
+msgid "Suffix"
+msgstr ""
+
+#: inc/elementor/widgets/counter.php:218
+msgid "%"
+msgstr ""
+
+#: inc/elementor/widgets/counter.php:219
+msgid "e.g. %"
+msgstr ""
+
+#: inc/elementor/widgets/counter.php:226
+msgid "Suffix Style"
+msgstr ""
+
+#: inc/elementor/widgets/counter.php:268
+msgid "Circle"
+msgstr ""
+
+#: inc/elementor/widgets/counter.php:277
+msgid "Track Color"
+msgstr ""
+
+#: inc/elementor/widgets/counter.php:288
+msgid "Progress Color"
+msgstr ""
+
+#: inc/elementor/widgets/counter.php:317
+msgid "Thickness"
+msgstr ""
+
+#: inc/elementor/widgets/counter.php:348
+msgid "Number"
+msgstr ""
+
+#: inc/elementor/widgets/heading-section.php:13
+msgid "Heading Section"
+msgstr ""
+
+#: inc/elementor/widgets/heading-section.php:88
+msgid "Section Style"
+msgstr ""
+
+#: inc/elementor/widgets/heading-section.php:108
+#: inc/elementor/widgets/heading-section.php:246
+msgid "Subheading"
+msgstr ""
+
+#: inc/elementor/widgets/heading-section.php:111
+#: inc/elementor/widgets/static-box.php:180
+msgid "Why Choose Us"
+msgstr ""
+
+#: inc/elementor/widgets/heading-section.php:112
+msgid "Enter your subheading"
+msgstr ""
+
+#: inc/elementor/widgets/heading-section.php:142
+msgid "Section Heading Goes Here"
+msgstr ""
+
+#: inc/elementor/widgets/heading-section.php:143
+msgid "Enter your heading"
+msgstr ""
+
+#: inc/elementor/widgets/heading-section.php:153
+msgid "Add a short description for this section here."
+msgstr ""
+
+#: inc/elementor/widgets/heading-section.php:208
+msgid "Heading Tag"
+msgstr ""
+
+#: inc/elementor/widgets/heading-section.php:227
+msgid "Subheading Tag"
+msgstr ""
+
+#: inc/elementor/widgets/heading-section.php:273
+#: inc/elementor/widgets/heading-section.php:320
+#: inc/elementor/widgets/info-box.php:437
+#: inc/elementor/widgets/scroll-text-animation.php:276
+msgid "Spacing"
+msgstr ""
+
+#: inc/elementor/widgets/heading-section.php:367
+#: inc/elementor/widgets/scroll-text-animation.php:359
+msgid "Max Width"
+msgstr ""
+
+#: inc/elementor/widgets/info-box.php:13
+msgid "Info Box"
+msgstr ""
+
+#: inc/elementor/widgets/info-box.php:77
+msgid "Style 2will"
+msgstr ""
+
+#: inc/elementor/widgets/info-box.php:94
+#: inc/elementor/widgets/static-box.php:120
+msgid "Box Style"
+msgstr ""
+
+#: inc/elementor/widgets/info-box.php:114
+msgid "Icon Type"
+msgstr ""
+
+#: inc/elementor/widgets/info-box.php:119
+#: inc/elementor/widgets/info-box.php:142
+#: inc/elementor/widgets/static-box.php:237
+#: inc/elementor/widgets/timeline.php:225
+msgid "Image"
+msgstr ""
+
+#: inc/elementor/widgets/info-box.php:156
+msgid "01"
+msgstr ""
+
+#: inc/elementor/widgets/info-box.php:157
+#: inc/elementor/widgets/static-box.php:264
+msgid "e.g. 01"
+msgstr ""
+
+#: inc/elementor/widgets/info-box.php:178
+msgid "Info Box Title"
+msgstr ""
+
+#: inc/elementor/widgets/info-box.php:187
+msgid "Title Link"
+msgstr ""
+
+#: inc/elementor/widgets/info-box.php:200
+msgid "Enter your subtitle"
+msgstr ""
+
+#: inc/elementor/widgets/info-box.php:211
+msgid "Add a short description for this info box here."
+msgstr ""
+
+#: inc/elementor/widgets/info-box.php:229
+msgid "Show Button"
+msgstr ""
+
+#: inc/elementor/widgets/info-box.php:251
+#: inc/elementor/widgets/pricing-table.php:334
+msgid "Button Link"
+msgstr ""
+
+#: inc/elementor/widgets/info-box.php:291
+msgid "Subtitle Tag"
+msgstr ""
+
+#: inc/elementor/widgets/info-box.php:309
+#: inc/elementor/widgets/spinner.php:216
+#: inc/elementor/widgets/static-box.php:466
+msgid "Box"
+msgstr ""
+
+#: inc/elementor/widgets/marquee.php:13
+msgid "Marquee Effect"
+msgstr ""
+
+#: inc/elementor/widgets/marquee.php:93
+msgid "Marquee Style"
+msgstr ""
+
+#: inc/elementor/widgets/marquee.php:105
+#: inc/elementor/widgets/marquee.php:126
+msgid "Tags"
+msgstr ""
+
+#: inc/elementor/widgets/marquee.php:115
+#: inc/elementor/widgets/marquee.php:118
+msgid "Tag Text"
+msgstr ""
+
+#: inc/elementor/widgets/marquee.php:131
+#: inc/elementor/widgets/static-box.php:301
+msgid "Strength Training"
+msgstr ""
+
+#: inc/elementor/widgets/marquee.php:132
+#: inc/elementor/widgets/static-box.php:306
+msgid "Personal Coaching"
+msgstr ""
+
+#: inc/elementor/widgets/marquee.php:133
+#: inc/elementor/widgets/static-box.php:311
+msgid "Nutrition Plans"
+msgstr ""
+
+#: inc/elementor/widgets/marquee.php:134
+#: inc/elementor/widgets/timeline.php:283
+msgid "Group Classes"
+msgstr ""
+
+#: inc/elementor/widgets/marquee.php:144
+msgid "Marquee Settings"
+msgstr ""
+
+#: inc/elementor/widgets/marquee.php:152
+msgid "Direction"
+msgstr ""
+
+#: inc/elementor/widgets/marquee.php:156
+msgid "Right to Left"
+msgstr ""
+
+#: inc/elementor/widgets/marquee.php:157
+msgid "Left to Right"
+msgstr ""
+
+#: inc/elementor/widgets/marquee.php:165
+msgid "Speed (seconds per loop)"
+msgstr ""
+
+#: inc/elementor/widgets/marquee.php:170
+msgid "Lower is faster."
+msgstr ""
+
+#: inc/elementor/widgets/marquee.php:177
+msgid "Pause on Hover"
+msgstr ""
+
+#: inc/elementor/widgets/marquee.php:187
+msgid "Show Separator Icon"
+msgstr ""
+
+#: inc/elementor/widgets/marquee.php:198
+#: inc/elementor/widgets/marquee.php:301
+msgid "Separator Icon"
+msgstr ""
+
+#: inc/elementor/widgets/marquee.php:211
+msgid "Rotate Separator Icon"
+msgstr ""
+
+#: inc/elementor/widgets/marquee.php:232
+msgid "Tag Text HTML Tag"
+msgstr ""
+
+#: inc/elementor/widgets/marquee.php:242
+msgid "Use SPAN (default) to avoid repeating heading tags for decorative, duplicated marquee text."
+msgstr ""
+
+#: inc/elementor/widgets/marquee.php:251
+msgid "Marquee"
+msgstr ""
+
+#: inc/elementor/widgets/marquee.php:278
+msgid "Gap Between Tags"
+msgstr ""
+
+#: inc/elementor/widgets/portfolio.php:13
+msgid "Portfolio Carousel"
+msgstr ""
+
+#: inc/elementor/widgets/portfolio.php:149
+msgid "Our Work"
+msgstr ""
+
+#: inc/elementor/widgets/portfolio.php:177
+msgid "Recent Projects"
+msgstr ""
+
+#: inc/elementor/widgets/portfolio.php:214
+msgid "Portfolio Items"
+msgstr ""
+
+#: inc/elementor/widgets/portfolio.php:226
+msgid "Use -1 to show every Portfolio item."
+msgstr ""
+
+#: inc/elementor/widgets/portfolio.php:238
+#: inc/elementor/widgets/service.php:266
+msgid "Leave empty to show items from every category."
+msgstr ""
+
+#: inc/elementor/widgets/portfolio.php:386
+msgid "Portfolio Card"
+msgstr ""
+
+#: inc/elementor/widgets/portfolio.php:412
+msgid "Image Overlay Color"
+msgstr ""
+
+#: inc/elementor/widgets/pricing-table.php:13
+msgid "Pricing Table"
+msgstr ""
+
+#: inc/elementor/widgets/pricing-table.php:86
+msgid "Style 1 (Cards)"
+msgstr ""
+
+#: inc/elementor/widgets/pricing-table.php:87
+msgid "Style 2 (List)"
+msgstr ""
+
+#: inc/elementor/widgets/pricing-table.php:104
+msgid "Table Style"
+msgstr ""
+
+#: inc/elementor/widgets/pricing-table.php:136
+msgid "Pricing"
+msgstr ""
+
+#: inc/elementor/widgets/pricing-table.php:164
+msgid "Our Plans"
+msgstr ""
+
+#: inc/elementor/widgets/pricing-table.php:211
+#: inc/elementor/widgets/pricing-table.php:364
+msgid "Plans"
+msgstr ""
+
+#: inc/elementor/widgets/pricing-table.php:221
+msgid "Plan Name"
+msgstr ""
+
+#: inc/elementor/widgets/pricing-table.php:224
+#: inc/elementor/widgets/pricing-table.php:370
+msgid "Basic Plan"
+msgstr ""
+
+#: inc/elementor/widgets/pricing-table.php:232
+msgid "Short Description"
+msgstr ""
+
+#: inc/elementor/widgets/pricing-table.php:235
+#: inc/elementor/widgets/pricing-table.php:371
+msgid "Great for individuals"
+msgstr ""
+
+#: inc/elementor/widgets/pricing-table.php:243
+#: inc/elementor/widgets/pricing-table.php:606
+msgid "Price"
+msgstr ""
+
+#: inc/elementor/widgets/pricing-table.php:253
+msgid "Currency Symbol"
+msgstr ""
+
+#: inc/elementor/widgets/pricing-table.php:255
+msgid "$"
+msgstr ""
+
+#: inc/elementor/widgets/pricing-table.php:262
+msgid "Currency Position"
+msgstr ""
+
+#: inc/elementor/widgets/pricing-table.php:266
+msgid "Before Price"
+msgstr ""
+
+#: inc/elementor/widgets/pricing-table.php:267
+msgid "After Price"
+msgstr ""
+
+#: inc/elementor/widgets/pricing-table.php:275
+msgid "Price Frequency"
+msgstr ""
+
+#: inc/elementor/widgets/pricing-table.php:277
+msgid "/ mo"
+msgstr ""
+
+#: inc/elementor/widgets/pricing-table.php:287
+msgid "Feature Text"
+msgstr ""
+
+#: inc/elementor/widgets/pricing-table.php:308
+#: inc/elementor/widgets/pricing-table.php:679
+msgid "Features"
+msgstr ""
+
+#: inc/elementor/widgets/pricing-table.php:313
+msgid "Individuals & small projects"
+msgstr ""
+
+#: inc/elementor/widgets/pricing-table.php:314
+msgid "Access to core features"
+msgstr ""
+
+#: inc/elementor/widgets/pricing-table.php:315
+msgid "Limited resources"
+msgstr ""
+
+#: inc/elementor/widgets/pricing-table.php:316
+msgid "Email support"
+msgstr ""
+
+#: inc/elementor/widgets/pricing-table.php:326
+msgid "Purchase Now"
+msgstr ""
+
+#: inc/elementor/widgets/pricing-table.php:343
+msgid "Highlight This Plan"
+msgstr ""
+
+#: inc/elementor/widgets/pricing-table.php:354
+msgid "Highlight Text"
+msgstr ""
+
+#: inc/elementor/widgets/pricing-table.php:356
+#: inc/elementor/widgets/pricing-table.php:379
+msgid "Popular"
+msgstr ""
+
+#: inc/elementor/widgets/pricing-table.php:375
+msgid "Pro Plan"
+msgstr ""
+
+#: inc/elementor/widgets/pricing-table.php:376
+msgid "Great for growing teams"
+msgstr ""
+
+#: inc/elementor/widgets/pricing-table.php:382
+msgid "Enterprise"
+msgstr ""
+
+#: inc/elementor/widgets/pricing-table.php:383
+msgid "Great for large organizations"
+msgstr ""
+
+#: inc/elementor/widgets/pricing-table.php:432
+msgid "Plan Name Tag"
+msgstr ""
+
+#: inc/elementor/widgets/pricing-table.php:489
+msgid "Plan Card"
+msgstr ""
+
+#: inc/elementor/widgets/pricing-table.php:551
+msgid "Highlighted Plan"
+msgstr ""
+
+#: inc/elementor/widgets/pricing-table.php:581
+msgid "Badge Text Color"
+msgstr ""
+
+#: inc/elementor/widgets/pricing-table.php:593
+msgid "Badge Background Color"
+msgstr ""
+
+#: inc/elementor/widgets/pricing-table.php:614
+msgid "Plan Name Color"
+msgstr ""
+
+#: inc/elementor/widgets/pricing-table.php:645
+msgid "Price Color"
+msgstr ""
+
+#: inc/elementor/widgets/pricing-table.php:665
+msgid "Frequency Color"
+msgstr ""
+
+#: inc/elementor/widgets/scroll-text-animation.php:13
+msgid "Scroll Text Animation"
+msgstr ""
+
+#: inc/elementor/widgets/scroll-text-animation.php:124
+#: inc/elementor/widgets/scroll-text-animation.php:249
+msgid "Top Label"
+msgstr ""
+
+#: inc/elementor/widgets/scroll-text-animation.php:127
+msgid "Trusted by 6k+ patients"
+msgstr ""
+
+#: inc/elementor/widgets/scroll-text-animation.php:128
+msgid "Enter a small label above the text"
+msgstr ""
+
+#: inc/elementor/widgets/scroll-text-animation.php:139
+msgid "We are dedicated to providing exceptional healthcare through expert medical professionals, advanced treatments, and compassionate care. Your health and well-being are always our priority."
+msgstr ""
+
+#: inc/elementor/widgets/scroll-text-animation.php:140
+msgid "Enter the text that reveals on scroll"
+msgstr ""
+
+#: inc/elementor/widgets/scroll-text-animation.php:148
+msgid "Text HTML Tag"
+msgstr ""
+
+#: inc/elementor/widgets/scroll-text-animation.php:196
+msgid "Animation"
+msgstr ""
+
+#: inc/elementor/widgets/scroll-text-animation.php:204
+msgid "Scroll Range (vh)"
+msgstr ""
+
+#: inc/elementor/widgets/scroll-text-animation.php:217
+msgid "Extra scroll distance after the text enters the screen. Higher is slower."
+msgstr ""
+
+#: inc/elementor/widgets/scroll-text-animation.php:224
+msgid "Color Change Speed (seconds)"
+msgstr ""
+
+#: inc/elementor/widgets/scroll-text-animation.php:304
+msgid "Active Color"
+msgstr ""
+
+#: inc/elementor/widgets/scroll-text-animation.php:316
+msgid "Dim Color"
+msgstr ""
+
+#: inc/elementor/widgets/scroll-text-animation.php:318
+msgid "Color of the words before they are reached by the scroll."
+msgstr ""
+
+#: inc/elementor/widgets/scroll-text-animation.php:328
+msgid "Dim Opacity"
+msgstr ""
+
+#: inc/elementor/widgets/service.php:13
+msgid "Services Carousel"
+msgstr ""
+
+#: inc/elementor/widgets/service.php:167
+msgid "What We Do"
+msgstr ""
+
+#: inc/elementor/widgets/service.php:195
+msgid "Our Services"
+msgstr ""
+
+#: inc/elementor/widgets/service.php:242
+msgid "Services"
+msgstr ""
+
+#: inc/elementor/widgets/service.php:254
+msgid "Use -1 to show every Service item."
+msgstr ""
+
+#: inc/elementor/widgets/service.php:423
+msgid "Service Card"
+msgstr ""
+
+#: inc/elementor/widgets/spinner.php:13
+msgid "Spinner"
+msgstr ""
+
+#: inc/elementor/widgets/spinner.php:93
+msgid "Spinner Style"
+msgstr ""
+
+#: inc/elementor/widgets/spinner.php:127
+#: inc/elementor/widgets/spinner.php:331
+msgid "Circular Text"
+msgstr ""
+
+#: inc/elementor/widgets/spinner.php:138
+msgid "Meet Our Expert Team"
+msgstr ""
+
+#: inc/elementor/widgets/spinner.php:139
+msgid "Enter your rotating text"
+msgstr ""
+
+#: inc/elementor/widgets/spinner.php:147
+msgid "Repeat"
+msgstr ""
+
+#: inc/elementor/widgets/spinner.php:177
+msgid "Link Type"
+msgstr ""
+
+#: inc/elementor/widgets/spinner.php:183
+msgid "Video"
+msgstr ""
+
+#: inc/elementor/widgets/spinner.php:203
+msgid "Video Link"
+msgstr ""
+
+#: inc/elementor/widgets/spinner.php:206
+msgid "https://www.youtube.com/watch?v=..."
+msgstr ""
+
+#: inc/elementor/widgets/spinner.php:257
+msgid "Rotation Duration (s)"
+msgstr ""
+
+#: inc/elementor/widgets/static-box.php:13
+msgid "Static Box"
+msgstr ""
+
+#: inc/elementor/widgets/static-box.php:86
+msgid "Style 1 (Split Image)"
+msgstr ""
+
+#: inc/elementor/widgets/static-box.php:87
+msgid "Style 2 (Full Image Overlay)"
+msgstr ""
+
+#: inc/elementor/widgets/static-box.php:152
+msgid "What We Offer"
+msgstr ""
+
+#: inc/elementor/widgets/static-box.php:227
+#: inc/elementor/widgets/static-box.php:294
+msgid "Boxes"
+msgstr ""
+
+#: inc/elementor/widgets/static-box.php:261
+msgid "Box Number"
+msgstr ""
+
+#: inc/elementor/widgets/static-box.php:262
+msgid "(Optional) e.g. \"01\". Only used on Style 2."
+msgstr ""
+
+#: inc/elementor/widgets/static-box.php:275
+msgid "Box Title"
+msgstr ""
+
+#: inc/elementor/widgets/static-box.php:286
+msgid "A short description for this box goes here."
+msgstr ""
+
+#: inc/elementor/widgets/static-box.php:302
+msgid "Build power and endurance with expert-led strength sessions."
+msgstr ""
+
+#: inc/elementor/widgets/static-box.php:307
+msgid "One-on-one coaching tailored to your goals and fitness level."
+msgstr ""
+
+#: inc/elementor/widgets/static-box.php:312
+msgid "Custom meal plans designed to support your training results."
+msgstr ""
+
+#: inc/elementor/widgets/static-box.php:535
+msgid "Box Number Color"
+msgstr ""
+
+#: inc/elementor/widgets/team.php:13
+msgid "Team Carousel"
+msgstr ""
+
+#: inc/elementor/widgets/team.php:149
+msgid "Meet The Team"
+msgstr ""
+
+#: inc/elementor/widgets/team.php:177
+msgid "Our People"
+msgstr ""
+
+#: inc/elementor/widgets/team.php:236
+msgid "Use -1 to show every Team Member item."
+msgstr ""
+
+#: inc/elementor/widgets/team.php:243
+msgid "Filter by Group"
+msgstr ""
+
+#: inc/elementor/widgets/team.php:248
+msgid "Leave empty to show members from every group."
+msgstr ""
+
+#: inc/elementor/widgets/team.php:405
+msgid "Team Card"
+msgstr ""
+
+#: inc/elementor/widgets/team.php:413
+msgid "Photo Size"
+msgstr ""
+
+#: inc/elementor/widgets/team.php:431
+#: inc/elementor/widgets/testimonial.php:469
+msgid "Name Color"
+msgstr ""
+
+#: inc/elementor/widgets/team.php:444
+#: inc/elementor/widgets/testimonial.php:482
+msgid "Name Typography"
+msgstr ""
+
+#: inc/elementor/widgets/team.php:452
+msgid "Role Color"
+msgstr ""
+
+#: inc/elementor/widgets/team.php:465
+msgid "Role Typography"
+msgstr ""
+
+#: inc/elementor/widgets/team.php:473
+msgid "Bio Color"
+msgstr ""
+
+#: inc/elementor/widgets/team.php:486
+msgid "Bio Typography"
+msgstr ""
+
+#: inc/elementor/widgets/testimonial.php:13
+msgid "Testimonial"
+msgstr ""
+
+#: inc/elementor/widgets/testimonial.php:123
+msgid "Client Stories"
+msgstr ""
+
+#: inc/elementor/widgets/testimonial.php:151
+msgid "What Our Clients Say"
+msgstr ""
+
+#: inc/elementor/widgets/testimonial.php:188
+#: inc/elementor/widgets/testimonial.php:259
+#: inc/elementor/widgets/testimonial.php:399
+msgid "Testimonials"
+msgstr ""
+
+#: inc/elementor/widgets/testimonial.php:200
+msgid "Jane Doe"
+msgstr ""
+
+#: inc/elementor/widgets/testimonial.php:207
+msgid "Client Title / Description"
+msgstr ""
+
+#: inc/elementor/widgets/testimonial.php:209
+msgid "Residential Client"
+msgstr ""
+
+#: inc/elementor/widgets/testimonial.php:216
+msgid "Rating"
+msgstr ""
+
+#: inc/elementor/widgets/testimonial.php:219
+#: inc/elementor/widgets/testimonial.php:220
+#: inc/elementor/widgets/testimonial.php:221
+#: inc/elementor/widgets/testimonial.php:222
+msgid "Stars"
+msgstr ""
+
+#: inc/elementor/widgets/testimonial.php:223
+msgid "Star"
+msgstr ""
+
+#: inc/elementor/widgets/testimonial.php:232
+msgid "Quote"
+msgstr ""
+
+#: inc/elementor/widgets/testimonial.php:234
+msgid "The craftsmanship is outstanding. Our marble flooring transformed the entire feel of our home — we couldn't be happier."
+msgstr ""
+
+#: inc/elementor/widgets/testimonial.php:241
+msgid "Avatar Photo"
+msgstr ""
+
+#: inc/elementor/widgets/testimonial.php:250
+msgid "Source URL"
+msgstr ""
+
+#: inc/elementor/widgets/testimonial.php:252
+msgid "Link to original review"
+msgstr ""
+
+#: inc/elementor/widgets/testimonial.php:265
+msgid "Robert Martinez"
+msgstr ""
+
+#: inc/elementor/widgets/testimonial.php:266
+msgid "Residential Renovation"
+msgstr ""
+
+#: inc/elementor/widgets/testimonial.php:268
+msgid "Our Carrara marble kitchen transformed the entire home. The installation team was meticulous and professional from start to finish."
+msgstr ""
+
+#: inc/elementor/widgets/testimonial.php:271
+msgid "Linda Chen"
+msgstr ""
+
+#: inc/elementor/widgets/testimonial.php:272
+msgid "Commercial Project"
+msgstr ""
+
+#: inc/elementor/widgets/testimonial.php:274
+msgid "Professional, detail-oriented, and beautifully executed. I will always recommend mednex for high-end stone work."
+msgstr ""
+
+#: inc/elementor/widgets/testimonial.php:277
+msgid "David Thompson"
+msgstr ""
+
+#: inc/elementor/widgets/testimonial.php:278
+msgid "Hotel Interior Design"
+msgstr ""
+
+#: inc/elementor/widgets/testimonial.php:280
+msgid "They sourced rare granite and delivered flawless custom countertops. Outstanding quality and project management throughout."
+msgstr ""
+
+#: inc/elementor/widgets/testimonial.php:407
+msgid "Quote Color"
+msgstr ""
+
+#: inc/elementor/widgets/testimonial.php:419
+msgid "Quote Typography"
+msgstr ""
+
+#: inc/elementor/widgets/testimonial.php:427
+msgid "Rating Color (Empty)"
+msgstr ""
+
+#: inc/elementor/widgets/testimonial.php:439
+msgid "Rating Color (Filled)"
+msgstr ""
+
+#: inc/elementor/widgets/testimonial.php:450
+msgid "Avatar Size"
+msgstr ""
+
+#: inc/elementor/widgets/testimonial.php:490
+msgid "Title / Description Color"
+msgstr ""
+
+#: inc/elementor/widgets/testimonial.php:502
+msgid "Title / Description Typography"
+msgstr ""
+
+#: inc/elementor/widgets/testimonial.php:510
+msgid "Source Link Color"
+msgstr ""
+
+#: inc/elementor/widgets/testimonial.php:522
+msgid "Source Link Hover Color"
+msgstr ""
+
+#: inc/elementor/widgets/testimonial.php:534
+msgid "Source Link Typography"
+msgstr ""
+
+#: inc/elementor/widgets/timeline.php:13
+msgid "Timeline"
+msgstr ""
+
+#: inc/elementor/widgets/timeline.php:73
+msgid "Style 1 (Carousel Steps)"
+msgstr ""
+
+#: inc/elementor/widgets/timeline.php:74
+msgid "Style 2 (Vertical Alternating)"
+msgstr ""
+
+#: inc/elementor/widgets/timeline.php:108
+msgid "Timeline Style"
+msgstr ""
+
+#: inc/elementor/widgets/timeline.php:140
+msgid "History"
+msgstr ""
+
+#: inc/elementor/widgets/timeline.php:168
+msgid "Our Journey"
+msgstr ""
+
+#: inc/elementor/widgets/timeline.php:215
+#: inc/elementor/widgets/timeline.php:266
+msgid "Milestones"
+msgstr ""
+
+#: inc/elementor/widgets/timeline.php:236
+msgid "Year"
+msgstr ""
+
+#: inc/elementor/widgets/timeline.php:239
+#: inc/elementor/widgets/timeline.php:277
+msgid "2020"
+msgstr ""
+
+#: inc/elementor/widgets/timeline.php:248
+msgid "Milestone Title"
+msgstr ""
+
+#: inc/elementor/widgets/timeline.php:258
+msgid "A short description of this milestone goes here."
+msgstr ""
+
+#: inc/elementor/widgets/timeline.php:272
+msgid "2018"
+msgstr ""
+
+#: inc/elementor/widgets/timeline.php:273
+msgid "Our Beginning"
+msgstr ""
+
+#: inc/elementor/widgets/timeline.php:274
+msgid "Opened our first location with a small group of dedicated trainers."
+msgstr ""
+
+#: inc/elementor/widgets/timeline.php:278
+msgid "New Equipment"
+msgstr ""
+
+#: inc/elementor/widgets/timeline.php:279
+msgid "Upgraded the studio with modern strength and cardio equipment."
+msgstr ""
+
+#: inc/elementor/widgets/timeline.php:282
+msgid "2022"
+msgstr ""
+
+#: inc/elementor/widgets/timeline.php:284
+msgid "Launched group training and specialized coaching programs."
+msgstr ""
+
+#: inc/elementor/widgets/timeline.php:287
+msgid "2024"
+msgstr ""
+
+#: inc/elementor/widgets/timeline.php:288
+msgid "Second Location"
+msgstr ""
+
+#: inc/elementor/widgets/timeline.php:289
+msgid "Expanded to a second location to serve more members."
+msgstr ""
+
+#: inc/elementor/widgets/timeline.php:369
+msgid "Year Tag"
+msgstr ""
+
+#: inc/elementor/widgets/timeline.php:427
+msgid "Connector"
+msgstr ""
+
+#: inc/elementor/widgets/timeline.php:435
+msgid "Dot Color"
+msgstr ""
+
+#: inc/elementor/widgets/timeline.php:446
+msgid "Line Color"
+msgstr ""
+
+#: inc/elementor/widgets/timeline.php:467
+msgid "Year Color"
+msgstr ""
+
+#: inc/kirki-config.php:27
+msgid "Theme Options"
+msgstr ""
+
+#: inc/kirki-config.php:28
+msgid "Mednex theme options."
+msgstr ""
+
+#: inc/kirki-config.php:69
+msgid "By Mednex Theme."
+msgstr ""
+
+#: inc/meta-fields.php:101
+msgid "Mednex Special Icons"
+msgstr ""
+
+#: inc/meta-fields.php:119
+msgid "Icon Library"
+msgstr ""
+
+#: inc/meta-fields.php:192
+msgid "Change Icon"
+msgstr ""
+
+#: inc/meta-fields.php:193
+msgid "Remove Icon"
+msgstr ""
+
+#: inc/meta-fields.php:200
+msgid "— Select Icon Library —"
+msgstr ""
+
+#: inc/meta-fields.php:209
+msgid "Search icons…"
+msgstr ""
+
+#: inc/meta-fields.php:211
+msgid "Loading icons…"
+msgstr ""
+
+#: inc/meta-fields.php:364
+msgid "Facebook"
+msgstr ""
+
+#: inc/meta-fields.php:365
+msgid "Twitter / X"
+msgstr ""
+
+#: inc/meta-fields.php:366
+msgid "LinkedIn"
+msgstr ""
+
+#: inc/meta-fields.php:367
+msgid "Instagram"
+msgstr ""
+
+#: inc/meta-fields.php:368
+msgid "YouTube"
+msgstr ""
+
+#: inc/meta-fields.php:379
+msgid "Team Member Details"
+msgstr ""
+
+#: inc/meta-fields.php:398
+msgid "Designation"
+msgstr ""
+
+#: inc/meta-fields.php:399
+#: template-parts/content-pt-team-member.php:61
+msgid "Phone"
+msgstr ""
+
+#: inc/meta-fields.php:400
+#: template-parts/content-pt-team-member.php:67
+msgid "Email"
+msgstr ""
+
+#: inc/meta-fields.php:401
+#: template-parts/content-pt-team-member.php:73
+msgid "Specialization"
+msgstr ""
+
+#: inc/meta-fields.php:402
+#: template-parts/content-pt-team-member.php:79
+msgid "Experience"
+msgstr ""
+
+#: inc/meta-fields.php:521
+msgid "Portfolio Details"
+msgstr ""
+
+#: inc/meta-fields.php:563
+#: template-parts/content-pt-portfolio.php:59
+msgid "Client"
+msgstr ""
+
+#: inc/meta-fields.php:564
+#: template-parts/content-pt-portfolio.php:65
+msgid "Address"
+msgstr ""
+
+#: inc/meta-fields.php:570
+#: template-parts/content-pt-portfolio.php:44
+msgid "Category"
+msgstr ""
+
+#. translators: %s: link to add a new portfolio category
+#: inc/meta-fields.php:577
+#, php-format
+msgid "No categories yet. %s"
+msgstr ""
+
+#: inc/meta-fields.php:578
+msgid "Add one"
+msgstr ""
+
+#. translators: 1: theme name, 2: comma-separated list of plugin names.
+#: inc/required-plugins.php:117
+#, php-format
+msgid "%1$s requires the following plugin: %2$s."
+msgid_plural "%1$s requires the following plugins: %2$s."
+msgstr[0] ""
+msgstr[1] ""
+
+#: inc/template-tags.php:65
+msgctxt "post author"
+msgid "by"
+msgstr ""
+
+#. translators: used between list items, there is a space after the comma
+#: inc/template-tags.php:82
+msgid ", "
+msgstr ""
+
+#: inc/template-tags.php:100
+msgid "0 Comments"
+msgstr ""
+
+#: inc/template-tags.php:101
+msgid "1 Comment"
+msgstr ""
+
+#: inc/template-tags.php:102
+msgid "% Comments"
+msgstr ""
+
+#. translators: used between list items, there is a space after the comma
+#: inc/template-tags.php:116
+msgctxt "list item separator"
+msgid ", "
+msgstr ""
+
+#. translators: 1: list of tags.
+#: inc/template-tags.php:119
+#, php-format
+msgid "Tagged %1$s"
+msgstr ""
+
+#. translators: %s: Name of current post. Only visible to screen readers
+#: inc/template-tags.php:127
+#: template-parts/content-page.php:39
+#, php-format
+msgid "Edit <span class=\"screen-reader-text\">%s</span>"
+msgstr ""
+
+#: inc/template-tags.php:221
+#: inc/template-tags.php:302
+msgid "Blog"
+msgstr ""
+
+#. translators: %s: search query.
+#: inc/template-tags.php:240
+#: inc/template-tags.php:298
+#: search.php:24
+#, php-format
+msgid "Search Results for: %s"
+msgstr ""
+
+#: inc/template-tags.php:242
+#: inc/template-tags.php:300
+msgid "Page Not Found"
+msgstr ""
+
+#: inc/template-tags.php:244
+msgid "Archives"
+msgstr ""
+
+#: inc/template-tags.php:338
+msgid "Related Posts"
+msgstr ""
+
+#: inc/theme-setup-wizard.php:161
+msgid "Finish the theme setup"
+msgstr ""
+
+#. translators: %s: plugin name
+#: inc/theme-setup-wizard.php:167
+#, php-format
+msgid "The following recommended plugin is currently inactive: %s."
+msgstr ""
+
+#: inc/theme-setup-wizard.php:168
+msgid "Mednex Theme Setup Wizard"
+msgstr ""
+
+#: inc/theme-setup-wizard.php:174
+msgid "Begin activating plugin"
+msgstr ""
+
+#: inc/theme-setup-wizard.php:177
+msgid "Dismiss this notice"
+msgstr ""
+
+#: single-pt-portfolio.php:27
+#: single-pt-service.php:27
+#: single-pt-team-member.php:27
+#: single.php:31
+msgid "Prev"
+msgstr ""
+
+#: single-pt-portfolio.php:28
+#: single-pt-service.php:28
+#: single-pt-team-member.php:28
+#: single.php:32
+msgid "Next"
+msgstr ""
+
+#: template-parts/content-none.php:14
+msgid "Nothing Found"
+msgstr ""
+
+#. translators: 1: link to WP admin new post page.
+#: template-parts/content-none.php:24
+#, php-format
+msgid "Ready to publish your first post? <a href=\"%1$s\">Get started here</a>."
+msgstr ""
+
+#: template-parts/content-none.php:37
+msgid "Sorry, but nothing matched your search terms. Please try again with some different keywords."
+msgstr ""
+
+#: template-parts/content-none.php:44
+msgid "It seems we can&rsquo;t find what you&rsquo;re looking for. Perhaps searching can help."
+msgstr ""
+
+#: template-parts/content-page.php:25
+#: template-parts/content.php:42
+msgid "Pages:"
+msgstr ""
+
+#: template-parts/elementor/bmi-calculator/bmi-calculator-style-1.php:37
+msgid "Weight (kg)"
+msgstr ""
+
+#: template-parts/elementor/bmi-calculator/bmi-calculator-style-1.php:38
+msgid "Height (cm)"
+msgstr ""
+
+#: template-parts/elementor/bmi-calculator/bmi-calculator-style-1.php:41
+msgid "Weight (lb)"
+msgstr ""
+
+#: template-parts/elementor/bmi-calculator/bmi-calculator-style-1.php:42
+msgid "Height (ft, e.g. 5.6)"
+msgstr ""
+
+#: template-parts/elementor/bmi-calculator/bmi-calculator-style-1.php:92
+msgid "Unit System"
+msgstr ""
+
+#: template-parts/elementor/testimonial/testimonial-style-1.php:74
+#: template-parts/elementor/testimonial/testimonial-style-2.php:74
+msgid "Read original review"
+msgstr ""
+
+#: template-parts/entry-author-bio.php:21
+msgid "Written by"
+msgstr ""
+
+#: template-parts/entry-share.php:16
+msgid "Share:"
+msgstr ""
+
+#: template-parts/entry-share.php:18
+msgid "Share on Facebook"
+msgstr ""
+
+#: template-parts/entry-share.php:22
+msgid "Share on LinkedIn"
+msgstr ""
+
+#: template-parts/entry-share.php:26
+msgid "Share on X"
+msgstr ""
+
+#: template-parts/header-default.php:24
+msgid "Primary Menu"
+msgstr ""

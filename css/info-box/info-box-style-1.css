@@ -1,0 +1,89 @@
+.mednex-info-box-style-1{
+	display: flex;
+    gap: 30px;
+}
+ .mednex-info-box-icon {
+	font-size: 40px;
+    line-height: 40px;
+	color: var(--mednex-color-dark);
+	transition: 0.5s all;
+}
+.mednex-info-box-style-1 .mednex-info-box-icon svg{
+	height: 30px;
+	width: 30px;
+}
+.mednex-info-box-style-1 .mednex-info-box-icon img {
+	width: 100%;
+	height: auto;
+	object-fit: contain;
+}
+.mednex-info-box-style-1 .mednex-info-box-icon-text {
+	font-family: var(--mednex-font-heading);
+	font-weight: 700;
+}
+.mednex-info-box-style-1 .mednex-info-box-content {
+	display: grid;
+	gap: 30px;
+}
+.mednex-info-box-style-1 .mednex-info-box-subtitle {
+	display: block;
+	font-size: 0.8em;
+	font-weight: 600;
+	letter-spacing: 0.04em;
+	text-transform: uppercase;
+	color: var(--mednex-color-global);
+}
+.mednex-info-box-style-1 .mednex-info-box-title {
+	font-size: 22px;
+    line-height: 33px;
+	font-weight: 300;
+}
+.mednex-info-box-style-1 .mednex-info-box-title > a {
+	color: inherit;
+	text-decoration: none;
+}
+.mednex-info-box-style-1 .mednex-info-box-title > a:hover {
+	color: var(--mednex-color-link-hover);
+}
+.mednex-info-box-style-1 .mednex-info-box-desc {
+    color: var(--mednex-color-dark);
+    display: inline-block;
+    font-size: 14px;
+    line-height: 24px;
+	position: relative;
+	padding-left: 30px;
+	-webkit-transition: all .5s ease-out;
+    -moz-transition: all .5s ease-out;
+    -o-transition: all .5s ease-out;
+    -ms-transition: all .5s ease-out;
+    transition: all .5s ease-out;
+}
+.mednex-info-box-style-1:hover .mednex-info-box-desc {
+	padding-left: 40px;
+}
+
+.mednex-info-box-style-1 .mednex-info-box-desc::before {
+    position: absolute;
+    content: '';
+    left: 0;
+    width: 20px;
+    height: 2px;
+    background-color: var(--mednex-color-global);
+    top: 10px;
+}
+.mednex-info-box-style-1 .mednex-info-box-btn {
+	display: inline-block;
+	align-self: flex-start;
+	margin-top: 10px;
+	padding: 10px 24px;
+	font-weight: 600;
+	color: var(--mednex-color-heading);
+	background-color: transparent;
+	border-radius: 50px;
+	text-decoration: none;
+	transition: color 0.3s ease-in-out, background-color 0.3s ease-in-out;
+}
+.mednex-info-box-style-1 .mednex-info-box-btn:hover {
+	color: var(--mednex-color-dark);
+	background-color: var(--mednex-color-global);
+}

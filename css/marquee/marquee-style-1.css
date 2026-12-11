@@ -1,0 +1,83 @@
+
+.mednex-marquee-style-1 {
+	overflow: hidden;
+	width: 100%;
+}
+.mednex-marquee-style-1 .mednex-marquee-track {
+	display: flex;
+	width: max-content;
+	animation: mednex-marquee-scroll var(--mednex-marquee-duration, 20s) linear infinite;
+}
+.mednex-marquee-style-1[data-direction="right"] .mednex-marquee-track {
+	animation-direction: reverse;
+}
+.mednex-marquee-style-1.mednex-marquee-pause-on-hover:hover .mednex-marquee-track {
+	animation-play-state: paused;
+}
+.mednex-marquee-style-1 .mednex-marquee-group {
+	display: flex;
+	align-items: center;
+	flex-shrink: 0;
+}
+.mednex-marquee-style-1 .mednex-marquee-item-wrap {
+	display: flex;
+	align-items: center;
+}
+.mednex-marquee-style-1 .mednex-marquee-item {
+    font-family: var(--mednex-font-heading);
+    font-size: 24px;
+    line-height: 32px;
+    text-transform: uppercase;
+    white-space: nowrap;
+    color: var(--mednex-color-dark);
+    font-weight: 600;
+    letter-spacing: 0.5px;
+}
+.mednex-marquee-style-1 .mednex-marquee-item-wrap i{
+	color: var(--mednex-color-dark);
+}
+.mednex-marquee-style-1 .mednex-marquee-separator {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	margin: 0 30px;
+	font-size: 1.5em;
+	color: var(--mednex-color-global);
+}
+.mednex-marquee-style-1 .mednex-marquee-separator.is-rotating i,
+.mednex-marquee-style-1 .mednex-marquee-separator.is-rotating svg {
+	animation: mednex-marquee-spin 6s linear infinite;
+	fill: var(--mednex-color-dark);
+	color: var(--mednex-color-dark);
+	height: 20px;
+	width: 20px;
+}
+
+@keyframes mednex-marquee-scroll {
+	from {
+		transform: translateX(0);
+	}
+	to {
+		transform: translateX(-50%);
+	}
+}
+
+@keyframes mednex-marquee-spin {
+	to {
+		transform: rotate(360deg);
+	}
+}
+
+@media (prefers-reduced-motion: reduce) {
+	.mednex-marquee-style-1 .mednex-marquee-track,
+	.mednex-marquee-style-1 .mednex-marquee-separator.is-rotating i,
+	.mednex-marquee-style-1 .mednex-marquee-separator.is-rotating svg {
+		animation: none;
+	}
+}
+
+@media (max-width: 767px) {
+	.mednex-marquee-style-1 .mednex-marquee-item {
+		font-size: 2.5em;
+	}
+}

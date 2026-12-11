@@ -1,0 +1,22 @@
+/*
+ * Mednex — Elementor editor panel widget icon.
+ *
+ * Split out of css/core.css: core.css has bare-tag selectors (button,
+ * input, h1-h6, a, ...) meant for the front end. Loading it on the
+ * Elementor editor's outer admin screen (not the iframed preview) applied
+ * those same rules to Elementor's own panel chrome — buttons, fields, and
+ * headings in the controls/properties panel — overriding Elementor's
+ * default styling. This file only carries the one rule the panel needs.
+ *
+ * Every other front-end rule, including the image-animation styles used by
+ * core.js, lives in css/core.css.
+ */
+i.pt-widget-icon {
+	background: url(../images/pt-small-green-logo.png);
+	width: 35px;
+	height: 30px;
+	display: inline-block;
+	background-position: center center;
+	background-repeat: no-repeat;
+	background-size: contain;
+}

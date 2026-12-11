@@ -1,0 +1,116 @@
+/*
+ * Static Box — Style 2 (Full Image Overlay).
+ * Loaded only when this style is selected on the widget.
+ */
+
+.mednex-static-box-style-2 .mednex-static-box-header {
+	margin-bottom: 32px;
+}
+
+.mednex-static-box-style-2 .mednex-static-box-eyebrow {
+	display: block;
+	font-size: 0.85em;
+	font-weight: 600;
+	letter-spacing: 0.08em;
+	text-transform: uppercase;
+	margin-bottom: 8px;
+	color: var(--mednex-color-global);
+}
+
+.mednex-static-box-style-2 .mednex-static-box-heading {
+	margin: 0;
+}
+
+.mednex-static-box-style-2 .mednex-static-box-desc {
+	margin-top: 12px;
+}
+
+.mednex-static-box-style-2 .swiper-slide {
+	height: auto;
+	display: flex;
+}
+
+.mednex-static-box-style-2 .static-box-grid {
+	display: grid;
+	grid-template-columns: repeat(var(--mednex-columns, 3), 1fr);
+	gap: 24px;
+}
+
+@media (max-width: 1024px) {
+	.mednex-static-box-style-2 .static-box-grid {
+		grid-template-columns: repeat(var(--mednex-columns-tablet, 2), 1fr);
+	}
+}
+
+@media (max-width: 767px) {
+	.mednex-static-box-style-2 .static-box-grid {
+		grid-template-columns: repeat(var(--mednex-columns-mobile, 1), 1fr);
+	}
+}
+
+.mednex-static-box-style-2 .static-box-grid-item {
+	display: flex;
+}
+
+.mednex-static-box-style-2 .mednex-static-plan-box {
+	position: relative;
+	display: flex;
+	align-items: flex-end;
+	width: 100%;
+	min-height: 340px;
+	padding: 32px;
+	background-color: var(--mednex-color-dark);
+	background-size: cover;
+	background-position: center;
+	border-radius: 12px;
+	overflow: hidden;
+}
+
+.mednex-static-box-style-2 .mednex-static-plan-box::before {
+	content: '';
+	position: absolute;
+	inset: 0;
+	background: linear-gradient(180deg, rgba(var(--mednex-color-dark-rgb), 0) 30%, rgba(var(--mednex-color-dark-rgb), 0.9) 100%);
+	pointer-events: none;
+}
+
+.mednex-static-box-style-2 .mednex-static-box-number {
+	position: absolute;
+	top: 24px;
+	right: 24px;
+	font-family: var(--mednex-font-heading);
+	font-size: 1.5em;
+	font-weight: 700;
+	color: var(--mednex-color-white);
+	opacity: 0.6;
+	z-index: 1;
+}
+
+.mednex-static-box-style-2 .mednex-static-box-content {
+	position: relative;
+	z-index: 1;
+	display: flex;
+	flex-direction: column;
+	gap: 10px;
+}
+
+.mednex-static-box-style-2 .mednex-static-box-icon {
+	display: inline-flex;
+	width: 1em;
+	height: 1em;
+	font-size: 36px;
+	line-height: 1;
+	color: var(--mednex-color-global);
+}
+
+.mednex-static-box-style-2 .mednex-static-box-title {
+	margin: 0;
+	font-size: 1.25em;
+	color: var(--mednex-color-white);
+}
+
+.mednex-static-box-style-2 .mednex-static-box-description {
+	line-height: 1.7;
+	color: var(--mednex-color-white);
+	opacity: 0.85;
+}

@@ -1,0 +1,84 @@
+/*
+ * Portfolio — archive (listing) page.
+ * Loaded only on the pt-portfolio post type archive.
+ */
+
+.mednex-portfolio-archive-grid {
+	display: grid;
+	grid-template-columns: repeat(3, 1fr);
+	gap: 24px;
+}
+
+@media (max-width: 1024px) {
+	.mednex-portfolio-archive-grid {
+		grid-template-columns: repeat(2, 1fr);
+	}
+}
+
+@media (max-width: 767px) {
+	.mednex-portfolio-archive-grid {
+		grid-template-columns: 1fr;
+	}
+}
+
+.mednex-portfolio-archive-card {
+	display: flex;
+	flex-direction: column;
+	border-radius: 20px;
+	overflow: hidden;
+	background-color: var(--mednex-color-white);
+	box-shadow: 0 10px 40px rgba(var(--mednex-color-dark-rgb), 0.08);
+}
+
+.mednex-portfolio-archive-thumb {
+	display: block;
+	aspect-ratio: 4 / 3;
+	overflow: hidden;
+}
+
+.mednex-portfolio-archive-thumb img {
+	width: 100%;
+	height: 100%;
+	object-fit: cover;
+	display: block;
+	transition: transform 0.4s ease-in-out;
+}
+
+.mednex-portfolio-archive-card:hover .mednex-portfolio-archive-thumb img {
+	transform: scale(1.08);
+}
+
+.mednex-portfolio-archive-info {
+	padding: 20px 24px 24px;
+}
+
+.mednex-portfolio-archive-category {
+	display: block;
+	margin-bottom: 8px;
+	font-size: 0.85em;
+	font-weight: 600;
+	letter-spacing: 0.04em;
+	text-transform: uppercase;
+	color: var(--mednex-color-global);
+}
+
+.mednex-portfolio-archive-category a {
+	color: inherit;
+}
+
+.mednex-portfolio-archive-title {
+	margin: 0 0 8px;
+	font-size: 1.25em;
+}
+
+.mednex-portfolio-archive-title a {
+	color: inherit;
+}
+
+.mednex-portfolio-archive-meta {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 12px;
+	font-size: 0.85em;
+	opacity: 0.85;
+}

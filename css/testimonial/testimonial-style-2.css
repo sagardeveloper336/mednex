@@ -1,0 +1,97 @@
+/*
+ * Testimonial Carousel — Style 2 (Minimal).
+ * Loaded only when this style is selected on the widget.
+ * Shared bits (avatar, name, role, rating stars) live in css/core.css.
+ */
+
+.mednex-testimonial-style-2 .mednex-testimonial-header {
+	margin-bottom: 24px;
+}
+
+.mednex-testimonial-style-2 .mednex-testimonial-eyebrow {
+	display: block;
+	font-size: 0.85em;
+	font-weight: 600;
+	letter-spacing: 0.08em;
+	text-transform: uppercase;
+	margin-bottom: 8px;
+	color: var(--mednex-color-global);
+}
+
+.mednex-testimonial-style-2 .mednex-testimonial-heading {
+	margin: 0;
+}
+
+.mednex-testimonial-style-2 .swiper-slide {
+	height: auto;
+	display: flex;
+}
+
+.mednex-testimonial-style-2 .testimonials-grid {
+	display: grid;
+	grid-template-columns: repeat(var(--mednex-columns, 3), 1fr);
+	gap: 24px;
+}
+
+.mednex-testimonial-style-2 .testimonial-grid-item {
+	display: flex;
+}
+
+@media (max-width: 1024px) {
+	.mednex-testimonial-style-2 .testimonials-grid {
+		grid-template-columns: repeat(var(--mednex-columns-tablet, 2), 1fr);
+	}
+}
+
+@media (max-width: 767px) {
+	.mednex-testimonial-style-2 .testimonials-grid {
+		grid-template-columns: repeat(var(--mednex-columns-mobile, 1), 1fr);
+	}
+}
+
+.mednex-testimonial-style-2 .mednex-testimonial-card {
+	display: flex;
+	flex-direction: column;
+	gap: 14px;
+	width: 100%;
+	padding: 24px 8px;
+	background-color: transparent;
+	border-bottom: 1px solid rgba(var(--mednex-color-dark-rgb), 0.1);
+}
+
+.mednex-testimonial-style-2 .mednex-testimonial-avatar img {
+	width: 48px;
+	height: 48px;
+}
+
+.mednex-testimonial-style-2 .mednex-testimonial-content {
+	font-size: 1.15em;
+	font-style: italic;
+	line-height: 1.6;
+	color: var(--mednex-color-heading);
+}
+
+.mednex-testimonial-style-2 .mednex-testimonial-source {
+	font-size: 0.9em;
+	color: var(--mednex-color-heading);
+	text-decoration: underline;
+}
+
+.mednex-testimonial-style-2 .mednex-testimonial-source:hover {
+	color: var(--mednex-color-link-hover);
+}
+
+.mednex-testimonial-style-2 .swiper-pagination {
+	text-align: start;
+}
+
+.mednex-testimonial-style-2 .swiper-button-prev,
+.mednex-testimonial-style-2 .swiper-button-next {
+	width: 32px;
+	height: 32px;
+}
+
+.mednex-testimonial-style-2 .swiper-button-prev::after,
+.mednex-testimonial-style-2 .swiper-button-next::after {
+	font-size: 14px;
+}

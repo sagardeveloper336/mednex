@@ -1,0 +1,429 @@
+/*
+ * Mednex — Header/Footer Builder Elements.
+ *
+ * Shared styles for the Elementor widgets used to build custom
+ * header/footer templates (Logo, Navigation, Mobile Menu, Search,
+ * Cart Icon, Page Title, Breadcrumb).
+ * See inc/elementor/header-footer/ and inc/elementor/header-footer-widget-loader.php.
+ */
+
+/*----------------------------------------*/
+/* Logo
+/*----------------------------------------*/
+.mednex-hf-logo {
+	display: inline-block;
+	line-height: 0;
+	margin: 0;
+}
+
+.mednex-hf-logo-img {
+	display: block;
+	max-width: 100%;
+	height: auto;
+}
+
+/*----------------------------------------*/
+/* Navigation (desktop)
+/*----------------------------------------*/
+.mednex-hf-nav-wrapper {
+	display: flex;
+}
+
+.mednex-hf-nav-menu {
+	display: flex;
+	align-items: center;
+	flex-wrap: wrap;
+	gap: 4px;
+	margin: 0;
+	padding: 0;
+	list-style: none;
+}
+
+.mednex-hf-nav-menu li {
+	position: relative;
+}
+
+.mednex-hf-nav-menu > li > a {
+	display: block;
+	padding: 10px 16px;
+	font-family: var(--mednex-font-heading);
+	font-weight: 500;
+	color: var(--mednex-color-heading);
+	text-decoration: none;
+	white-space: nowrap;
+}
+
+.mednex-hf-nav-menu > li > a:hover,
+.mednex-hf-nav-menu > li > a:focus {
+	color: var(--mednex-color-dark);
+}
+
+.mednex-hf-nav-menu .sub-menu {
+	position: absolute;
+	top: 100%;
+	left: 0;
+	z-index: 100;
+	min-width: 220px;
+	margin: 0;
+	padding: 8px 0;
+	list-style: none;
+	background-color: var(--mednex-color-white);
+	border-radius: 8px;
+	box-shadow: 0 12px 32px rgba(var(--mednex-color-dark-rgb), 0.12);
+	opacity: 0;
+	visibility: hidden;
+	transform: translateY(6px);
+	transition: opacity 0.2s ease, transform 0.2s ease, visibility 0.2s ease;
+}
+
+.mednex-hf-nav-menu .sub-menu .sub-menu {
+	top: 0;
+	left: 100%;
+}
+
+.mednex-hf-nav-menu li:hover > .sub-menu,
+.mednex-hf-nav-menu li:focus-within > .sub-menu {
+	opacity: 1;
+	visibility: visible;
+	transform: translateY(0);
+}
+
+.mednex-hf-nav-menu .sub-menu a {
+	display: block;
+	padding: 8px 20px;
+	color: var(--mednex-color-body);
+	text-decoration: none;
+	white-space: nowrap;
+}
+
+.mednex-hf-nav-menu .sub-menu a:hover,
+.mednex-hf-nav-menu .sub-menu a:focus {
+	color: var(--mednex-color-dark);
+	background-color: var(--mednex-color-light);
+}
+
+/*----------------------------------------*/
+/* Mobile Menu
+/*----------------------------------------*/
+.mednex-hf-mobile-menu-toggle {
+	display: inline-flex;
+	flex-direction: column;
+	justify-content: center;
+	gap: 5px;
+	width: 40px;
+	height: 40px;
+	padding: 0;
+	background: none;
+	border: none;
+	cursor: pointer;
+	color: var(--mednex-color-heading);
+}
+
+/*
+ * Header/footer icon buttons (toggle/close controls) are plain <button>
+ * elements, so they'd otherwise inherit the site's global CTA button
+ * chrome (pill shape, dark background, gold hover/focus fill — see
+ * css/core.css). Reset that back to a bare icon button on hover/focus.
+ */
+.mednex-hf-mobile-menu-toggle:hover,
+.mednex-hf-mobile-menu-toggle:focus,
+.mednex-hf-mobile-menu-close:hover,
+.mednex-hf-mobile-menu-close:focus,
+.mednex-hf-search-toggle:hover,
+.mednex-hf-search-toggle:focus,
+.mednex-hf-search-close:hover,
+.mednex-hf-search-close:focus {
+	background-color: transparent;
+	color: var(--mednex-color-heading);
+}
+
+.mednex-hf-burger-line {
+	display: block;
+	width: 100%;
+	height: 2px;
+	background-color: currentColor;
+	transition: transform 0.25s ease, opacity 0.25s ease;
+}
+
+.mednex-hf-mobile-menu-toggle[aria-expanded="true"] .mednex-hf-burger-line:nth-child(2) {
+	transform: translateY(7px) rotate(45deg);
+}
+
+.mednex-hf-mobile-menu-toggle[aria-expanded="true"] .mednex-hf-burger-line:nth-child(3) {
+	opacity: 0;
+}
+
+.mednex-hf-mobile-menu-toggle[aria-expanded="true"] .mednex-hf-burger-line:nth-child(4) {
+	transform: translateY(-7px) rotate(-45deg);
+}
+
+.mednex-hf-mobile-menu-panel {
+	position: fixed;
+	top: 0;
+	right: 0;
+	z-index: 1000;
+	width: min(320px, 85vw);
+	height: 100vh;
+	overflow-y: auto;
+	background-color: var(--mednex-color-white);
+	box-shadow: -12px 0 32px rgba(var(--mednex-color-dark-rgb), 0.12);
+	padding: 24px;
+	transform: translateX(100%);
+	transition: transform 0.3s ease;
+}
+
+.mednex-hf-mobile-menu-panel-left .mednex-hf-mobile-menu-panel {
+	right: auto;
+	left: 0;
+	box-shadow: 12px 0 32px rgba(var(--mednex-color-dark-rgb), 0.12);
+	transform: translateX(-100%);
+}
+
+.mednex-hf-mobile-menu-panel.is-open {
+	transform: translateX(0);
+}
+
+.mednex-hf-mobile-menu-panel-header {
+	display: flex;
+	align-items: center;
+	justify-content: flex-end;
+	gap: 12px;
+	margin-bottom: 20px;
+}
+
+.mednex-hf-mobile-menu-search {
+	flex: 1;
+}
+
+.mednex-hf-mobile-menu-close {
+	width: 32px;
+	height: 32px;
+	padding: 0;
+	line-height: 1;
+	font-size: 1.5rem;
+	background: none;
+	border: none;
+	cursor: pointer;
+	color: var(--mednex-color-heading);
+}
+
+.mednex-hf-mobile-menu-list {
+	margin: 0;
+	padding: 0;
+	list-style: none;
+}
+
+.mednex-hf-mobile-menu-list li {
+	border-bottom: 1px solid var(--mednex-color-light);
+}
+
+.mednex-hf-mobile-menu-list a {
+	display: block;
+	padding: 12px 4px;
+	color: var(--mednex-color-heading);
+	text-decoration: none;
+	font-family: var(--mednex-font-heading);
+	font-weight: 500;
+}
+
+.mednex-hf-mobile-menu-list .sub-menu {
+	margin: 0 0 0 12px;
+	padding: 0;
+	list-style: none;
+}
+
+.mednex-hf-mobile-menu-cart {
+	margin-top: 20px;
+}
+
+.mednex-hf-mobile-menu-cart a {
+	display: inline-block;
+	padding: 10px 16px;
+	background-color: var(--mednex-color-dark);
+	color: var(--mednex-color-white);
+	border-radius: 8px;
+	text-decoration: none;
+}
+
+.mednex-hf-mobile-menu-overlay {
+	position: fixed;
+	inset: 0;
+	z-index: 999;
+	background-color: rgba(var(--mednex-color-dark-rgb), 0.5);
+	opacity: 0;
+	visibility: hidden;
+	transition: opacity 0.3s ease, visibility 0.3s ease;
+}
+
+.mednex-hf-mobile-menu-overlay.is-open {
+	opacity: 1;
+	visibility: visible;
+}
+
+/*----------------------------------------*/
+/* Search Toggle
+/*----------------------------------------*/
+.mednex-hf-search {
+	position: relative;
+	display: inline-block;
+}
+
+.mednex-hf-search-toggle {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	width: 40px;
+	height: 40px;
+	padding: 0;
+	background: none;
+	border: none;
+	cursor: pointer;
+	color: var(--mednex-color-heading);
+}
+
+.mednex-hf-search-icon {
+	position: relative;
+	display: block;
+	width: 16px;
+	height: 16px;
+	border: 2px solid currentColor;
+	border-radius: 50%;
+}
+
+.mednex-hf-search-icon::after {
+	content: "";
+	position: absolute;
+	right: -6px;
+	bottom: -6px;
+	width: 8px;
+	height: 2px;
+	background-color: currentColor;
+	transform: rotate(45deg);
+}
+
+.mednex-hf-search-panel {
+	position: absolute;
+	top: 100%;
+	right: 0;
+	z-index: 100;
+	width: max(280px, 100%);
+	margin-top: 12px;
+	background-color: var(--mednex-color-white);
+	border-radius: 8px;
+	box-shadow: 0 12px 32px rgba(var(--mednex-color-dark-rgb), 0.12);
+	opacity: 0;
+	visibility: hidden;
+	transform: translateY(6px);
+	transition: opacity 0.2s ease, transform 0.2s ease, visibility 0.2s ease;
+}
+
+.mednex-hf-search-panel.is-open {
+	opacity: 1;
+	visibility: visible;
+	transform: translateY(0);
+}
+
+.mednex-hf-search-panel-inner {
+	display: flex;
+	align-items: center;
+	gap: 8px;
+	padding: 12px;
+}
+
+.mednex-hf-search-panel-inner .search-form {
+	flex: 1;
+}
+
+.mednex-hf-search-panel-inner .search-field {
+	width: 100%;
+	padding: 8px 12px;
+	border: 1px solid var(--mednex-color-light);
+	border-radius: 6px;
+}
+
+.mednex-hf-search-close {
+	padding: 0;
+	background: none;
+	border: none;
+	font-size: 1.25rem;
+	line-height: 1;
+	cursor: pointer;
+	color: var(--mednex-color-body);
+}
+
+/*----------------------------------------*/
+/* Cart Icon
+/*----------------------------------------*/
+.mednex-hf-cart-link {
+	position: relative;
+	display: inline-flex;
+	align-items: center;
+	gap: 6px;
+	color: var(--mednex-color-heading);
+	text-decoration: none;
+}
+
+.mednex-hf-cart-icon {
+	position: relative;
+	display: inline-block;
+	width: 18px;
+	height: 16px;
+	border: 2px solid currentColor;
+	border-top: none;
+	border-radius: 0 0 4px 4px;
+}
+
+.mednex-hf-cart-count {
+	font-size: 0.8rem;
+	font-weight: 600;
+}
+
+/*----------------------------------------*/
+/* Page Title
+/*----------------------------------------*/
+.mednex-hf-page-title-wrapper {
+	display: flex;
+	flex-direction: column;
+	gap: 4px;
+}
+
+.mednex-hf-page-title-text {
+	margin: 0;
+}
+
+.mednex-hf-page-subtitle-text {
+	display: block;
+	font-family: var(--mednex-font-body);
+	font-size: 0.95rem;
+	font-weight: 500;
+	text-transform: uppercase;
+	letter-spacing: 0.04em;
+	color: var(--mednex-color-body);
+}
+
+/*----------------------------------------*/
+/* Breadcrumb
+/*----------------------------------------*/
+.mednex-hf-breadcrumb {
+	font-size: 0.9rem;
+	color: var(--mednex-color-body);
+}
+
+.mednex-hf-breadcrumb a {
+	color: var(--mednex-color-body);
+	text-decoration: none;
+}
+
+.mednex-hf-breadcrumb a:hover {
+	color: var(--mednex-color-dark);
+	text-decoration: underline;
+}
+
+.mednex-hf-breadcrumb-current {
+	color: var(--mednex-color-heading);
+	font-weight: 500;
+}
+
+.mednex-hf-breadcrumb-sep {
+	margin: 0 4px;
+}

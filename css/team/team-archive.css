@@ -1,0 +1,97 @@
+/*
+ * Team Member — archive (listing) page.
+ * Loaded only on the pt-team-member post type archive.
+ */
+
+.mednex-team-archive-grid {
+	display: grid;
+	grid-template-columns: repeat(3, 1fr);
+	gap: 24px;
+}
+
+@media (max-width: 1024px) {
+	.mednex-team-archive-grid {
+		grid-template-columns: repeat(2, 1fr);
+	}
+}
+
+@media (max-width: 767px) {
+	.mednex-team-archive-grid {
+		grid-template-columns: 1fr;
+	}
+}
+
+.mednex-team-archive-card {
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	padding: 32px 24px;
+	background-color: var(--mednex-color-white);
+	border-radius: 20px;
+	box-shadow: 0 10px 40px rgba(var(--mednex-color-dark-rgb), 0.08);
+	text-align: center;
+}
+
+.mednex-team-archive-photo {
+	display: block;
+	width: 140px;
+	height: 140px;
+	margin-bottom: 20px;
+	border-radius: 50%;
+	overflow: hidden;
+}
+
+.mednex-team-archive-photo img {
+	width: 100%;
+	height: 100%;
+	object-fit: cover;
+	display: block;
+}
+
+.mednex-team-archive-name {
+	margin: 0 0 4px;
+	font-size: 1.25em;
+}
+
+.mednex-team-archive-name a {
+	color: inherit;
+}
+
+.mednex-team-archive-designation {
+	margin-bottom: 12px;
+	font-size: 0.85em;
+	font-weight: 600;
+	letter-spacing: 0.05em;
+	text-transform: uppercase;
+	color: var(--mednex-color-global);
+}
+
+.mednex-team-archive-bio {
+	margin-bottom: 20px;
+	font-size: 0.95em;
+	line-height: 1.6;
+	opacity: 0.85;
+}
+
+.mednex-team-archive-social {
+	display: flex;
+	justify-content: center;
+	gap: 10px;
+}
+
+.mednex-team-archive-social-link {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	width: 34px;
+	height: 34px;
+	border-radius: 50%;
+	font-size: 0.75em;
+	background-color: var(--mednex-color-light);
+	color: var(--mednex-color-heading);
+}
+
+.mednex-team-archive-social-link:hover {
+	background-color: var(--mednex-color-dark);
+	color: var(--mednex-color-global);
+}

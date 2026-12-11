@@ -1,0 +1,98 @@
+.mednex-team-single-photo {
+	width: 100%;
+	height: 600px;
+    border-radius: 10px;
+    overflow: hidden;
+}
+.mednex-team-single-photo img {
+	width: 100%;
+	height: 100%;
+	object-fit: cover;
+	display: block;
+}
+.mednex-team-single-intro {
+	flex: 1 1 320px;
+}
+.mednex-team-single .mednex-team-single-header-content{
+	padding: 0 0 0 60px;
+}
+.mednex-team-single-name {
+	margin: 0 0 25px;
+}
+.mednex-team-single-designation {
+    margin-bottom: 16px;
+    font-size: 13px;
+    line-height: 24px;
+    font-weight: 600;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    color: var(--mednex-color-global);
+    background: var(--mednex-color-dark);
+    display: inline-block;
+    border-radius: 30px;
+    padding: 2px 15px;
+}
+.mednex-team-single-meta {
+	list-style: none;
+	margin: 0 0 20px;
+	padding: 0;
+}
+.mednex-team-single-meta li {
+    margin-bottom: 15px;
+	font-size: 16px;
+	line-height: 24px;
+}
+.mednex-team-single-meta-label {
+	display: inline-block;
+	min-width: 130px;
+	font-weight: 600;
+	color: var(--mednex-color-heading);
+}
+.mednex-team-single-social {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 5px;
+	padding: 20px 0 0 0;
+}
+.mednex-team-single-social-link {
+	display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 5px 15px;
+    border-radius: 10px;
+    font-size: 14px;
+    background-color: var(--mednex-color-light);
+    color: var(--mednex-color-heading);
+}
+.mednex-team-single-social-link:hover {
+	background-color: var(--mednex-color-dark);
+	color: var(--mednex-color-global);
+}
+.mednex-team-single-content {
+	margin-top: 8px;
+}
+
+@media (max-width: 1366px) {
+	.mednex-team-single-header{
+		padding: 0 30px;
+	}
+	.mednex-team-single-photo {
+		height: 500px;
+	}
+}
+@media (max-width: 1200px) {
+	.mednex-team-single .mednex-team-single-header-content {
+		padding: 0 0 0 30px;
+	}
+}
+@media (max-width: 991px) {
+	.mednex-team-single-header{
+		display: block;
+	}
+	.mednex-team-single .mednex-team-single-header-content {
+		padding: 60px 0 0 0px;
+	}
+	.mednex-team-single-photo {
+        height: auto;
+    }
+}

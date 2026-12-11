@@ -1,0 +1,138 @@
+/*
+ * Portfolio Carousel — Style 1 (Image Cards).
+ * Loaded only when this style is selected on the widget.
+ */
+
+.mednex-portfolio-style-1 .mednex-portfolio-header {
+	margin-bottom: 32px;
+}
+
+.mednex-portfolio-style-1 .mednex-portfolio-eyebrow {
+	display: block;
+	font-size: 0.85em;
+	font-weight: 600;
+	letter-spacing: 0.08em;
+	text-transform: uppercase;
+	margin-bottom: 8px;
+	color: var(--mednex-color-global);
+}
+
+.mednex-portfolio-style-1 .mednex-portfolio-heading {
+	margin: 0;
+}
+
+.mednex-portfolio-style-1 .swiper-slide {
+	height: auto;
+	display: flex;
+}
+
+.mednex-portfolio-style-1 .portfolio-grid {
+	display: grid;
+	grid-template-columns: repeat(var(--mednex-columns, 3), 1fr);
+	gap: 24px;
+}
+
+.mednex-portfolio-style-1 .portfolio-grid-item {
+	display: flex;
+}
+
+@media (max-width: 1024px) {
+	.mednex-portfolio-style-1 .portfolio-grid {
+		grid-template-columns: repeat(var(--mednex-columns-tablet, 2), 1fr);
+	}
+}
+
+@media (max-width: 767px) {
+	.mednex-portfolio-style-1 .portfolio-grid {
+		grid-template-columns: repeat(var(--mednex-columns-mobile, 1), 1fr);
+	}
+}
+
+.mednex-portfolio-style-1 .mednex-portfolio-card {
+	display: flex;
+	flex-direction: column;
+	width: 100%;
+}
+
+.mednex-portfolio-style-1 .mednex-portfolio-thumb {
+	position: relative;
+	display: block;
+	overflow: hidden;
+	border-radius: 16px;
+	aspect-ratio: 4 / 3;
+}
+
+.mednex-portfolio-style-1 .mednex-portfolio-thumb img {
+	width: 100%;
+	height: 100%;
+	object-fit: cover;
+	transition: transform 0.4s ease-in-out;
+}
+
+.mednex-portfolio-style-1 .mednex-portfolio-card:hover .mednex-portfolio-thumb img {
+	transform: scale(1.08);
+}
+
+.mednex-portfolio-style-1 .mednex-portfolio-overlay {
+	position: absolute;
+	inset: 0;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	background-color: rgba(var(--mednex-color-dark-rgb), 0.55);
+	opacity: 0;
+	transition: opacity 0.3s ease-in-out;
+}
+
+.mednex-portfolio-style-1 .mednex-portfolio-card:hover .mednex-portfolio-overlay {
+	opacity: 1;
+}
+
+.mednex-portfolio-style-1 .mednex-portfolio-icon {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	width: 56px;
+	height: 56px;
+	border-radius: 50%;
+	background-color: var(--mednex-color-global);
+	color: var(--mednex-color-dark);
+	font-size: 1.5em;
+	transform: scale(0.8);
+	transition: transform 0.3s ease-in-out;
+}
+
+.mednex-portfolio-style-1 .mednex-portfolio-card:hover .mednex-portfolio-icon {
+	transform: scale(1);
+}
+
+.mednex-portfolio-style-1 .mednex-portfolio-info {
+	padding-top: 20px;
+}
+
+.mednex-portfolio-style-1 .mednex-portfolio-category {
+	display: block;
+	font-size: 0.85em;
+	font-weight: 600;
+	letter-spacing: 0.04em;
+	text-transform: uppercase;
+	margin-bottom: 8px;
+	color: var(--mednex-color-global);
+}
+
+.mednex-portfolio-style-1 .mednex-portfolio-category a {
+	color: inherit;
+}
+
+.mednex-portfolio-style-1 .mednex-portfolio-title {
+	margin: 0;
+	font-size: 1.375em;
+}
+
+.mednex-portfolio-style-1 .mednex-portfolio-title a {
+	color: var(--mednex-color-heading);
+}
+
+.mednex-portfolio-style-1 .mednex-portfolio-title a:hover {
+	color: var(--mednex-color-link-hover);
+}

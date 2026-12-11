@@ -1,0 +1,62 @@
+/*
+ * Counter — Style 1 (Circle).
+ * Loaded only when this style is selected on the widget.
+ */
+
+.mednex-counter-style-1 {
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	gap: 20px;
+	text-align: center;
+}
+
+.mednex-counter-style-1 .mednex-counter-circle {
+	position: relative;
+	width: 140px;
+	height: 140px;
+}
+
+.mednex-counter-style-1 .mednex-counter-circle-svg {
+	width: 100%;
+	height: 100%;
+	transform: rotate(-90deg);
+}
+
+.mednex-counter-style-1 .mednex-counter-circle-track {
+	stroke: var(--mednex-color-light);
+	stroke-width: 6;
+}
+
+.mednex-counter-style-1 .mednex-counter-circle-bar {
+	stroke: var(--mednex-color-global);
+	stroke-width: 6;
+	stroke-linecap: round;
+	transition: stroke-dashoffset 0.2s linear;
+}
+
+.mednex-counter-style-1 .mednex-counter-circle-inner {
+	position: absolute;
+	top: 0;
+	left: 0;
+	width: 100%;
+	height: 100%;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	line-height: 1;
+}
+
+.mednex-counter-style-1 .mednex-counter-number,
+.mednex-counter-style-1 .mednex-counter-prefix,
+.mednex-counter-style-1 .mednex-counter-suffix {
+	font-family: var(--mednex-font-heading);
+	font-size: 1.75em;
+	font-weight: 700;
+	color: var(--mednex-color-heading);
+}
+
+.mednex-counter-style-1 .mednex-counter-title {
+	margin: 0;
+	color: var(--mednex-color-heading);
+}

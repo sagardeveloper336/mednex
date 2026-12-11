@@ -1,0 +1,117 @@
+/*
+ * Mednex — admin notices.
+ *
+ * Card design for the theme's own notices:
+ *  - the TGMPA "install / activate plugins" notice (`.pt-notice-massage`),
+ *  - the setup wizard notice (`.mednex-admin-notice`).
+ *
+ * Enqueued in inc/required-plugins.php on admin_enqueue_scripts. Notices from
+ * other plugins keep their own design: the theme does not restyle them.
+ */
+
+.pt-notice-massage,
+.notice.mednex-admin-notice {
+	position: relative;
+	margin: 16px 20px 16px 2px;
+	padding: 22px 24px 22px 78px;
+	border: 1px solid #e2e8f0;
+	border-left: 1px solid #e2e8f0;
+	border-radius: 14px;
+	background-color: #fff;
+	box-shadow: 0 10px 30px rgba(9, 36, 60, 0.06);
+}
+
+/* Round accent badge with a dashicon, drawn with CSS. */
+.pt-notice-massage::before,
+.notice.mednex-admin-notice::before {
+	position: absolute;
+	top: 22px;
+	left: 24px;
+	width: 36px;
+	height: 36px;
+	border-radius: 50%;
+	background-color: #ffd152;
+	font-family: dashicons;
+	font-size: 20px;
+	line-height: 36px;
+	text-align: center;
+	color: #0e0e0e;
+}
+
+/* Plug icon: "required plugins". */
+.pt-notice-massage::before {
+	content: "\f106";
+}
+
+/* Checklist icon: "finish the setup". */
+.notice.mednex-admin-notice::before {
+	content: "\f147";
+}
+
+.pt-notice-massage p,
+.notice.mednex-admin-notice p {
+	margin: 0 0 12px;
+	font-size: 14px;
+	line-height: 1.6;
+	color: #0e0e0e;
+}
+
+.pt-notice-massage p:last-child,
+.notice.mednex-admin-notice p:last-child {
+	margin-bottom: 0;
+}
+
+.pt-notice-massage .mednex-notice-title,
+.notice.mednex-admin-notice .mednex-notice-title {
+	margin-bottom: 6px;
+	font-size: 16px;
+	font-weight: 600;
+	line-height: 1.4;
+	color: #09243c;
+}
+
+.pt-notice-massage .mednex-notice-actions,
+.notice.mednex-admin-notice .mednex-notice-actions {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 10px;
+	margin-top: 16px;
+}
+
+.pt-notice-massage .button,
+.notice.mednex-admin-notice .button {
+	margin: 0;
+	border-radius: 8px;
+	font-size: 13px;
+}
+
+.pt-notice-massage .button-primary,
+.notice.mednex-admin-notice .button-primary {
+	border-color: #ffd152;
+	background-color: #ffd152;
+	color: #0e0e0e;
+}
+
+.pt-notice-massage .button-primary:hover,
+.pt-notice-massage .button-primary:focus,
+.notice.mednex-admin-notice .button-primary:hover,
+.notice.mednex-admin-notice .button-primary:focus {
+	border-color: #0e0e0e;
+	background-color: #0e0e0e;
+	color: #fff;
+}
+
+@media screen and (max-width: 782px) {
+
+	.pt-notice-massage,
+	.notice.mednex-admin-notice {
+		padding: 18px 18px 18px 18px;
+	}
+
+	.pt-notice-massage::before,
+	.notice.mednex-admin-notice::before {
+		position: static;
+		display: block;
+		margin-bottom: 12px;
+	}
+}

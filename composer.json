@@ -1,0 +1,38 @@
+{
+    "name": "prathinfotech/mednex",
+    "type": "wordpress-theme",
+    "description": "Mednex is a modern, conversion-focused WordPress theme for gyms, fitness studios, and personal trainers, built on Elementor with a dedicated widget library for services, trainers, pricing, and portfolios.",
+    "keywords": [
+        "WordPress",
+        "Themes",
+        "Gym",
+        "Fitness",
+        "Elementor"
+    ],
+    "homepage": "https://prathinfotech.com/mednex/",
+    "license": "GPL-2.0-or-later",
+    "authors": [
+        {
+            "name": "Prath Infotech",
+            "homepage": "https://prathinfotech.com/"
+        }
+    ],
+    "require": {
+        "php": ">=7.4"
+    },
+    "require-dev": {
+        "dealerdirect/phpcodesniffer-composer-installer": "^0.7.0",
+        "wptrt/wpthemereview": "^0.2.1",
+        "php-parallel-lint/php-parallel-lint": "^1.2.0",
+        "wp-cli/i18n-command": "^2.2.5"
+    },
+    "scripts": {
+        "lint:wpcs": "@php ./vendor/squizlabs/php_codesniffer/bin/phpcs",
+        "lint:php": "@php ./vendor/bin/parallel-lint --exclude .git --exclude vendor .",
+        "make-pot": "wp i18n make-pot . languages/mednex.pot"
+    },
+    "support": {
+        "issues": "https://prathinfotech.com/support/",
+        "source": "https://prathinfotech.com/mednex/"
+    }
+}

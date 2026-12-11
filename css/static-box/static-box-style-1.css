@@ -1,0 +1,96 @@
+/*
+ * Static Box — Style 1 (Split Image).
+ * Loaded only when this style is selected on the widget.
+ */
+
+.mednex-static-box-style-1 .mednex-static-box-header {
+	margin-bottom: 32px;
+}
+
+.mednex-static-box-style-1 .mednex-static-box-eyebrow {
+	display: block;
+	font-size: 0.85em;
+	font-weight: 600;
+	letter-spacing: 0.08em;
+	text-transform: uppercase;
+	margin-bottom: 8px;
+	color: var(--mednex-color-global);
+}
+
+.mednex-static-box-style-1 .mednex-static-box-heading {
+	margin: 0;
+}
+
+.mednex-static-box-style-1 .mednex-static-box-desc {
+	margin-top: 12px;
+}
+
+.mednex-static-box-style-1 .swiper-slide {
+	height: auto;
+	display: flex;
+}
+
+.mednex-static-box-style-1 .static-box-grid {
+	display: grid;
+	grid-template-columns: repeat(var(--mednex-columns, 3), 1fr);
+	gap: 24px;
+}
+
+@media (max-width: 1024px) {
+	.mednex-static-box-style-1 .static-box-grid {
+		grid-template-columns: repeat(var(--mednex-columns-tablet, 2), 1fr);
+	}
+}
+
+@media (max-width: 767px) {
+	.mednex-static-box-style-1 .static-box-grid {
+		grid-template-columns: repeat(var(--mednex-columns-mobile, 1), 1fr);
+	}
+}
+
+.mednex-static-box-style-1 .static-box-grid-item {
+	display: flex;
+}
+
+.mednex-static-box-style-1 .mednex-static-plan-box {
+	display: flex;
+	flex-direction: column;
+	width: 100%;
+	overflow: hidden;
+	background-color: var(--mednex-color-white);
+	border-radius: 12px;
+	box-shadow: 0 10px 40px rgba(var(--mednex-color-dark-rgb), 0.08);
+}
+
+.mednex-static-box-style-1 .mednex-static-box-image {
+	height: 200px;
+	background-size: cover;
+	background-position: center;
+}
+
+.mednex-static-box-style-1 .mednex-static-box-content {
+	display: flex;
+	flex-direction: column;
+	gap: 12px;
+	padding: 28px;
+}
+
+.mednex-static-box-style-1 .mednex-static-box-icon {
+	display: inline-flex;
+	width: 1em;
+	height: 1em;
+	font-size: 36px;
+	line-height: 1;
+	color: var(--mednex-color-global);
+}
+
+.mednex-static-box-style-1 .mednex-static-box-title {
+	margin: 0;
+	font-size: 1.25em;
+	color: var(--mednex-color-heading);
+}
+
+.mednex-static-box-style-1 .mednex-static-box-description {
+	line-height: 1.7;
+	opacity: 0.85;
+}

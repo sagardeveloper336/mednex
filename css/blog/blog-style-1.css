@@ -1,0 +1,128 @@
+/*
+ * Blog Carousel — Style 1 (Image Cards).
+ * Loaded only when this style is selected on the widget.
+ */
+
+.mednex-blog-style-1 .mednex-blog-header {
+	margin-bottom: 32px;
+}
+
+.mednex-blog-style-1 .mednex-blog-eyebrow {
+	display: block;
+	font-size: 0.85em;
+	font-weight: 600;
+	letter-spacing: 0.08em;
+	text-transform: uppercase;
+	margin-bottom: 8px;
+	color: var(--mednex-color-global);
+}
+
+.mednex-blog-style-1 .mednex-blog-heading {
+	margin: 0;
+}
+
+.mednex-blog-style-1 .mednex-blog-desc {
+	margin-top: 12px;
+}
+
+.mednex-blog-style-1 .swiper-slide {
+	height: auto;
+	display: flex;
+}
+
+.mednex-blog-style-1 .blog-grid {
+	display: grid;
+	grid-template-columns: repeat(var(--mednex-columns, 3), 1fr);
+	gap: 24px;
+}
+
+.mednex-blog-style-1 .blog-grid-item {
+	display: flex;
+}
+
+@media (max-width: 1024px) {
+	.mednex-blog-style-1 .blog-grid {
+		grid-template-columns: repeat(var(--mednex-columns-tablet, 2), 1fr);
+	}
+}
+
+@media (max-width: 767px) {
+	.mednex-blog-style-1 .blog-grid {
+		grid-template-columns: repeat(var(--mednex-columns-mobile, 1), 1fr);
+	}
+}
+
+.mednex-blog-style-1 .mednex-blog-card {
+	display: flex;
+	flex-direction: column;
+	width: 100%;
+	background-color: var(--mednex-color-white);
+	border-radius: 16px;
+	overflow: hidden;
+	box-shadow: 0 10px 40px rgba(var(--mednex-color-dark-rgb), 0.08);
+}
+
+.mednex-blog-style-1 .mednex-blog-thumb {
+	display: block;
+	overflow: hidden;
+	aspect-ratio: 16 / 10;
+}
+
+.mednex-blog-style-1 .mednex-blog-thumb img {
+	width: 100%;
+	height: 100%;
+	object-fit: cover;
+	transition: transform 0.4s ease-in-out;
+}
+
+.mednex-blog-style-1 .mednex-blog-card:hover .mednex-blog-thumb img {
+	transform: scale(1.08);
+}
+
+.mednex-blog-style-1 .mednex-blog-info {
+	padding: 24px;
+}
+
+.mednex-blog-style-1 .mednex-blog-meta {
+	display: flex;
+	align-items: center;
+	flex-wrap: wrap;
+	gap: 8px 14px;
+	margin-bottom: 10px;
+}
+
+.mednex-blog-style-1 .mednex-blog-category {
+	font-size: 0.8em;
+	font-weight: 600;
+	letter-spacing: 0.04em;
+	text-transform: uppercase;
+	color: var(--mednex-color-global);
+}
+
+.mednex-blog-style-1 .mednex-blog-category a {
+	color: inherit;
+}
+
+.mednex-blog-style-1 .mednex-blog-date {
+	font-size: 0.85em;
+	color: var(--mednex-color-body);
+	opacity: 0.75;
+}
+
+.mednex-blog-style-1 .mednex-blog-title {
+	margin: 0 0 10px;
+	font-size: 1.375em;
+}
+
+.mednex-blog-style-1 .mednex-blog-title a {
+	color: var(--mednex-color-heading);
+}
+
+.mednex-blog-style-1 .mednex-blog-title a:hover {
+	color: var(--mednex-color-link-hover);
+}
+
+.mednex-blog-style-1 .mednex-blog-excerpt {
+	line-height: 1.7;
+	opacity: 0.85;
+}

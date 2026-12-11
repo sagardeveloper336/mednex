@@ -1,0 +1,168 @@
+/*
+ * Pricing Table — Style 1 (Cards).
+ * Loaded only when this style is selected on the widget.
+ */
+
+.mednex-pricing-table-style-1 .mednex-pricing-table-header {
+	margin-bottom: 32px;
+}
+
+.mednex-pricing-table-style-1 .mednex-pricing-table-eyebrow {
+	display: block;
+	font-size: 0.85em;
+	font-weight: 600;
+	letter-spacing: 0.08em;
+	text-transform: uppercase;
+	margin-bottom: 8px;
+	color: var(--mednex-color-global);
+}
+
+.mednex-pricing-table-style-1 .mednex-pricing-table-heading {
+	margin: 0;
+}
+
+.mednex-pricing-table-style-1 .mednex-pricing-table-desc {
+	margin-top: 12px;
+}
+
+.mednex-pricing-table-style-1 .pricing-grid {
+	display: grid;
+	grid-template-columns: repeat(var(--mednex-columns, 3), 1fr);
+	gap: 24px;
+	align-items: stretch;
+}
+
+@media (max-width: 1024px) {
+	.mednex-pricing-table-style-1 .pricing-grid {
+		grid-template-columns: repeat(var(--mednex-columns-tablet, 2), 1fr);
+	}
+}
+
+@media (max-width: 767px) {
+	.mednex-pricing-table-style-1 .pricing-grid {
+		grid-template-columns: repeat(var(--mednex-columns-mobile, 1), 1fr);
+	}
+}
+
+.mednex-pricing-table-style-1 .pricing-grid-item {
+	display: flex;
+}
+
+.mednex-pricing-table-style-1 .mednex-pricing-plan {
+	position: relative;
+	display: flex;
+	flex-direction: column;
+	width: 100%;
+	padding: 40px 32px;
+	background-color: var(--mednex-color-white);
+	border: 1px solid var(--mednex-color-light);
+	border-radius: 12px;
+	transition: transform 0.3s ease-in-out, box-shadow 0.3s ease-in-out;
+}
+
+.mednex-pricing-table-style-1 .mednex-pricing-plan.is-featured {
+	border-color: var(--mednex-color-global);
+	box-shadow: 0 20px 50px rgba(var(--mednex-color-dark-rgb), 0.1);
+	transform: scale(1.03);
+	z-index: 1;
+}
+
+.mednex-pricing-table-style-1 .mednex-pricing-plan-badge {
+	position: absolute;
+	top: 20px;
+	right: 20px;
+	padding: 4px 14px;
+	font-size: 0.75em;
+	font-weight: 600;
+	letter-spacing: 0.04em;
+	text-transform: uppercase;
+	color: var(--mednex-color-dark);
+	background-color: var(--mednex-color-global);
+	border-radius: 50px;
+}
+
+.mednex-pricing-table-style-1 .mednex-pricing-plan-heading {
+	margin: 0 0 8px;
+	font-size: 1.25em;
+	color: var(--mednex-color-heading);
+}
+
+.mednex-pricing-table-style-1 .mednex-pricing-plan-desc {
+	opacity: 0.8;
+}
+
+.mednex-pricing-table-style-1 .mednex-pricing-plan-price-wrap {
+	display: flex;
+	align-items: baseline;
+	gap: 4px;
+	margin: 24px 0;
+}
+
+.mednex-pricing-table-style-1 .mednex-pricing-plan-currency {
+	font-size: 1.25em;
+	font-weight: 700;
+	color: var(--mednex-color-heading);
+}
+
+.mednex-pricing-table-style-1 .mednex-pricing-plan-price {
+	font-family: var(--mednex-font-heading);
+	font-size: 3em;
+	font-weight: 700;
+	line-height: 1;
+	color: var(--mednex-color-heading);
+}
+
+.mednex-pricing-table-style-1 .mednex-pricing-plan-frequency {
+	margin-left: 4px;
+	opacity: 0.7;
+}
+
+.mednex-pricing-table-style-1 .mednex-pricing-plan-features {
+	flex-grow: 1;
+	margin: 0 0 24px;
+	padding: 0;
+	list-style: none;
+}
+
+.mednex-pricing-table-style-1 .mednex-pricing-plan-feature {
+	display: flex;
+	align-items: center;
+	gap: 10px;
+	padding: 10px 0;
+	border-top: 1px solid var(--mednex-color-light);
+}
+
+.mednex-pricing-table-style-1 .mednex-pricing-plan-feature:first-child {
+	border-top: none;
+}
+
+.mednex-pricing-table-style-1 .mednex-pricing-plan-feature i,
+.mednex-pricing-table-style-1 .mednex-pricing-plan-feature svg {
+	flex-shrink: 0;
+	color: var(--mednex-color-global);
+	width: 16px;
+	height: 16px;
+}
+
+.mednex-pricing-table-style-1 .mednex-pricing-plan-btn {
+	display: block;
+	margin-top: auto;
+	padding: 14px 28px;
+	font-weight: 600;
+	text-align: center;
+	color: var(--mednex-color-heading);
+	background-color: var(--mednex-color-light);
+	border-radius: 50px;
+	text-decoration: none;
+	transition: color 0.3s ease-in-out, background-color 0.3s ease-in-out;
+}
+
+.mednex-pricing-table-style-1 .mednex-pricing-plan-btn:hover {
+	color: var(--mednex-color-dark);
+	background-color: var(--mednex-color-global);
+}
+
+.mednex-pricing-table-style-1 .mednex-pricing-plan.is-featured .mednex-pricing-plan-btn {
+	color: var(--mednex-color-dark);
+	background-color: var(--mednex-color-global);
+}

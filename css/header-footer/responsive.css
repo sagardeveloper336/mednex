@@ -1,0 +1,219 @@
+@media (min-width: 1201px) {
+	.pt_nav-toggle,
+	.pt_nav-close,
+	.pt_nav-overlay {
+		display: none;
+	}
+}
+@media (max-width: 1366px) {
+
+}
+@media (max-width: 1200px) {
+	/*----------------------------------------*/
+	/* Nav toggle (burger)
+	/*----------------------------------------*/
+	.pt_nav-toggle {
+		position: relative;
+		display: inline-flex;
+		flex-direction: column;
+		justify-content: center;
+		gap: 5px;
+		width: 40px;
+		height: 40px;
+		padding: 0;
+		background: none;
+		border: none;
+		cursor: pointer;
+		color: var(--mednex-color-heading);
+		z-index: 1001;
+	}
+
+	.pt_nav-toggle-bar {
+		display: block;
+		width: 100%;
+		height: 2px;
+		background-color: currentColor;
+		transition: transform 0.25s ease, opacity 0.25s ease;
+	}
+
+	.pt_nav-toggle[aria-expanded="true"] .pt_nav-toggle-bar:nth-child(2) {
+		transform: translateY(7px) rotate(45deg);
+	}
+
+	.pt_nav-toggle[aria-expanded="true"] .pt_nav-toggle-bar:nth-child(3) {
+		opacity: 0;
+	}
+
+	.pt_nav-toggle[aria-expanded="true"] .pt_nav-toggle-bar:nth-child(4) {
+		transform: translateY(-7px) rotate(-45deg);
+	}
+
+	/*----------------------------------------*/
+	/* Off-canvas nav panel
+	/*----------------------------------------*/
+	.mednex-hf-nav {
+		position: fixed;
+		top: 0;
+		right: 0;
+		z-index: 1000;
+		width: min(320px, 85vw);
+		height: 100vh;
+		overflow-y: auto;
+		background-color: var(--mednex-color-white);
+		box-shadow: -12px 0 32px rgba(var(--mednex-color-dark-rgb), 0.12);
+		padding: 80px 24px 24px;
+		transform: translateX(100%);
+		transition: transform 0.3s ease;
+	}
+
+	.mednex-hf-nav.is-open {
+		transform: translateX(0);
+	}
+	.mednex-hf-nav-menu {
+		display: block;
+		flex-wrap: nowrap;
+		gap: 0;
+	}
+	.mednex-hf-nav-menu > li > a {
+		padding: 12px 4px;
+		border-bottom: 1px solid var(--mednex-color-light);
+	}
+	.mednex-hf-nav-menu .sub-menu {
+		position: static;
+		top: auto;
+		left: auto;
+		z-index: auto;
+		min-width: 0;
+		margin: 0 0 0 12px;
+		padding: 0;
+		background-color: transparent;
+		border-radius: 0;
+		box-shadow: none;
+		opacity: 1;
+		visibility: visible;
+		transform: none;
+		max-height: 0;
+		overflow: hidden;
+		transition: max-height 0.3s ease;
+	}
+	.mednex-hf-nav-menu .sub-menu.pt_submenu-open {
+		max-height: 800px;
+	}
+	.mednex-hf-nav-menu .sub-menu .sub-menu {
+		left: auto;
+	}
+	.pt_nav-close {
+		position: fixed;
+		top: 24px;
+		right: 24px;
+		z-index: 1001;
+		width: 32px;
+		height: 32px;
+		padding: 0;
+		line-height: 1;
+		font-size: 1.5rem;
+		background: none;
+		border: none;
+		cursor: pointer;
+		color: var(--mednex-color-heading);
+	}
+	.mednex-hf-nav:not(.is-open) ~ .pt_nav-close {
+		visibility: hidden;
+		pointer-events: none;
+	}
+	.pt_nav-toggle:hover,
+	.pt_nav-toggle:focus,
+	.pt_nav-close:hover,
+	.pt_nav-close:focus {
+		background-color: transparent;
+		color: var(--mednex-color-heading);
+	}
+	.pt_nav-overlay {
+		position: fixed;
+		inset: 0;
+		z-index: 999;
+		background-color: rgba(var(--mednex-color-dark-rgb), 0.5);
+		opacity: 0;
+		visibility: hidden;
+		transition: opacity 0.3s ease, visibility 0.3s ease;
+	}
+	.pt_nav-overlay.is-open {
+		opacity: 1;
+		visibility: visible;
+	}
+	/*----------------------------------------*/
+	/* Submenu accordion (Navigation Menu panel + Mobile Menu widget)
+	/*----------------------------------------*/
+	.mednex-hf-mobile-menu-list .sub-menu {
+		max-height: 0;
+		overflow: hidden;
+		transition: max-height 0.3s ease;
+	}
+
+	.mednex-hf-mobile-menu-list .sub-menu.pt_submenu-open {
+		max-height: 800px;
+	}
+
+	.pt_submenu-toggle {
+		position: absolute;
+		top: 4px;
+		right: 0;
+		width: 32px;
+		height: 32px;
+		cursor: pointer;
+	}
+
+	.pt_submenu-toggle::before,
+	.pt_submenu-toggle::after {
+		content: "";
+		position: absolute;
+		top: 50%;
+		left: 50%;
+		background-color: currentColor;
+		transition: transform 0.25s ease;
+	}
+
+	.pt_submenu-toggle::before {
+		width: 10px;
+		height: 2px;
+		transform: translate(-50%, -50%);
+	}
+	.pt_submenu-toggle::after {
+		width: 2px;
+		height: 10px;
+		transform: translate(-50%, -50%);
+	}
+	.pt_submenu-toggle.pt_submenu-toggle-open::after {
+		transform: translate(-50%, -50%) rotate(90deg);
+		opacity: 0;
+	}
+	.mednex-hf-nav-menu li,
+	.mednex-hf-mobile-menu-list li {
+		position: relative;
+	}
+	.mednex-hf-mobile-menu-panel {
+		transition: transform 0.3s ease;
+	}
+	.pt-has-mobile-header-template .pt-template-header-wrapper {
+		display: none;
+	}
+
+	.pt-has-mobile-header-template .pt-ele-mobile-header-template {
+		display: block;
+	}
+	
+}
+
+@media (max-width: 991px) {
+	 .site-content>.row {
+        display: block;
+    }
+	#secondary.widget-area,
+	#primary.content-area {
+        display: block;
+        -ms-flex: 0 0 100%;
+        flex: 0 0 100%;
+        max-width: 100%;
+        width: 100%;
+    }
+}

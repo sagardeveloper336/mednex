@@ -1,0 +1,144 @@
+/*
+ * Timeline — Style 2 (Vertical Alternating).
+ * Loaded only when this style is selected on the widget.
+ */
+
+.mednex-timeline-style-2 .mednex-timeline-header {
+	margin-bottom: 32px;
+	text-align: center;
+}
+
+.mednex-timeline-style-2 .mednex-timeline-eyebrow {
+	display: block;
+	font-size: 0.85em;
+	font-weight: 600;
+	letter-spacing: 0.08em;
+	text-transform: uppercase;
+	margin-bottom: 8px;
+	color: var(--mednex-color-global);
+}
+
+.mednex-timeline-style-2 .mednex-timeline-heading {
+	margin: 0;
+}
+
+.mednex-timeline-style-2 .mednex-timeline-desc {
+	margin-top: 12px;
+}
+
+.mednex-timeline-style-2 .mednex-timeline-vertical {
+	position: relative;
+	display: flex;
+	flex-direction: column;
+	gap: 40px;
+}
+
+.mednex-timeline-style-2 .mednex-timeline-vertical > .mednex-timeline-line {
+	position: absolute;
+	top: 0;
+	bottom: 0;
+	left: 50%;
+	width: 2px;
+	background-color: var(--mednex-color-light);
+	transform: translateX(-50%);
+}
+
+.mednex-timeline-style-2 .mednex-timeline-row {
+	position: relative;
+	display: flex;
+	align-items: center;
+	gap: 40px;
+}
+
+.mednex-timeline-style-2 .mednex-timeline-row:nth-child(even) {
+	flex-direction: row-reverse;
+}
+
+.mednex-timeline-style-2 .mednex-timeline-side {
+	flex: 1 1 0;
+	min-width: 0;
+}
+
+.mednex-timeline-style-2 .mednex-timeline-side-content {
+	text-align: right;
+}
+
+.mednex-timeline-style-2 .mednex-timeline-row:nth-child(even) .mednex-timeline-side-content {
+	text-align: left;
+}
+
+.mednex-timeline-style-2 .mednex-timeline-content {
+	display: inline-block;
+	padding: 24px;
+	background-color: var(--mednex-color-white);
+	border-radius: 12px;
+	box-shadow: 0 10px 40px rgba(var(--mednex-color-dark-rgb), 0.08);
+}
+
+.mednex-timeline-style-2 .mednex-timeline-year {
+	margin: 0 0 6px;
+	font-family: var(--mednex-font-heading);
+	font-weight: 700;
+	color: var(--mednex-color-global);
+}
+
+.mednex-timeline-style-2 .mednex-timeline-title {
+	margin: 0 0 8px;
+	font-size: 1.125em;
+	color: var(--mednex-color-heading);
+}
+
+.mednex-timeline-style-2 .mednex-timeline-item-desc {
+	line-height: 1.7;
+	opacity: 0.85;
+}
+
+.mednex-timeline-style-2 .mednex-timeline-dot {
+	position: absolute;
+	top: 50%;
+	left: 50%;
+	width: 16px;
+	height: 16px;
+	background-color: var(--mednex-color-global);
+	border: 3px solid var(--mednex-color-white);
+	border-radius: 50%;
+	box-shadow: 0 0 0 2px var(--mednex-color-global);
+	transform: translate(-50%, -50%);
+	z-index: 1;
+}
+
+.mednex-timeline-style-2 .mednex-timeline-image {
+	border-radius: 12px;
+	overflow: hidden;
+}
+
+.mednex-timeline-style-2 .mednex-timeline-image img {
+	width: 100%;
+	height: 180px;
+	object-fit: cover;
+	display: block;
+}
+
+@media (max-width: 767px) {
+	.mednex-timeline-style-2 .mednex-timeline-vertical > .mednex-timeline-line {
+		left: 20px;
+	}
+
+	.mednex-timeline-style-2 .mednex-timeline-row,
+	.mednex-timeline-style-2 .mednex-timeline-row:nth-child(even) {
+		flex-direction: column;
+		align-items: flex-start;
+		gap: 16px;
+		padding-left: 48px;
+	}
+
+	.mednex-timeline-style-2 .mednex-timeline-side-content,
+	.mednex-timeline-style-2 .mednex-timeline-row:nth-child(even) .mednex-timeline-side-content {
+		text-align: left;
+	}
+
+	.mednex-timeline-style-2 .mednex-timeline-dot {
+		top: 10px;
+		left: 20px;
+	}
+}
